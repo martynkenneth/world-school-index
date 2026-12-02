@@ -1,0 +1,22 @@
+{
+  "id": "th-phuket-international-school-of-phuket",
+  "status": "unverified",
+  "fetch_log": "data/raw/thailand/international-school-of-phuket/2026-09-27.fetch.json",
+  "output": "data/schools/thailand/international-school-of-phuket.json",
+  "claims": [
+    { "path": "name", "value": "International School of Phuket", "source_url": "https://ispphuket.com/", "retrieved_date": "2026-09-27", "evidence": "International School of Phuket (ISP)" },
+    { "path": "location.city", "value": "Phuket", "source_url": "https://ispphuket.com/contact_us_eng", "retrieved_date": "2026-09-27", "evidence": "79/6 Moo 4, Soi Sermsuk, Viset Road, Rawai, Amphoe Muang, 83130 Phuket" },
+    { "path": "location.district", "value": "Rawai", "source_url": "https://ispphuket.com/contact_us_eng", "retrieved_date": "2026-09-27", "evidence": "79/6 Moo 4, Soi Sermsuk, Viset Road, Rawai, Amphoe Muang, 83130 Phuket" },
+    { "path": "location.address", "value": "79/6 Moo 4, Soi Sermsuk, Viset Road, Rawai, Amphoe Muang, 83130 Phuket", "source_url": "https://ispphuket.com/contact_us_eng", "retrieved_date": "2026-09-27", "evidence": "79/6 Moo 4, Soi Sermsuk, Viset Road, Rawai, Amphoe Muang, 83130 Phuket" },
+    { "path": "curricula[0]", "value": "Cambridge Program based on the UK national curriculum", "source_url": "https://ispphuket.com/", "retrieved_date": "2026-09-27", "evidence": "we follow the Cambridge Program based on the UK national curriculum" },
+    { "path": "fees.by_year_group[0].label", "value": "Key Stage 1 (Year 1-2)", "source_url": "https://ispphuket.com/", "retrieved_date": "2026-09-27", "evidence": "Key Stage 1 (Year 1-2) Monthly: THB 19,400" },
+    { "path": "fees.by_year_group[0].tuition", "value": "174,600", "source_url": "https://ispphuket.com/", "retrieved_date": "2026-09-27", "evidence": "Term 3: THB 36,860 Annually: THB 174,600" },
+    { "path": "fees.by_year_group[1].label", "value": "Key Stage 2 (Year 3-6)", "source_url": "https://ispphuket.com/", "retrieved_date": "2026-09-27", "evidence": "Key Stage 2 (Year 3-6) Monthly: THB 20,360" },
+    { "path": "fees.by_year_group[1].tuition", "value": "183,240", "source_url": "https://ispphuket.com/", "retrieved_date": "2026-09-27", "evidence": "Term 3: THB 38,684 Annually: THB 183,240" },
+    { "path": "fees.by_year_group[2].label", "value": "Key Stage 3 (Year 7-9)", "source_url": "https://ispphuket.com/", "retrieved_date": "2026-09-27", "evidence": "Key Stage 3 (Year 7-9) Monthly: THB 21,980" },
+    { "path": "fees.by_year_group[2].tuition", "value": "197,820", "source_url": "https://ispphuket.com/", "retrieved_date": "2026-09-27", "evidence": "Term 3: THB 41,762 Annually: THB 197,820" },
+    { "path": "contact.website", "value": "https://ispphuket.com/" },
+    { "path": "contact.phone", "value": "+66 (76) 383772", "source_url": "https://ispphuket.com/contact_us_eng", "retrieved_date": "2026-09-27", "evidence": "Main Office Number: +66 (76) 383772" },
+    { "path": "contact.email", "value": "info@internationalschoolphuket.com", "source_url": "https://ispphuket.com/contact_us_eng", "retrieved_date": "2026-09-27", "evidence": "info@internationalschoolphuket.com" }
+  ]
+}

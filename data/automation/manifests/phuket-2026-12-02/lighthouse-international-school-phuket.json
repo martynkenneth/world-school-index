@@ -1,0 +1,173 @@
+{
+  "id": "th-phuket-lighthouse-international-school-phuket",
+  "status": "unverified",
+  "fetch_log": "data/raw/thailand/lighthouse-international-school-phuket/2026-12-02.fetch.json",
+  "output": "data/schools/thailand/lighthouse-international-school-phuket.json",
+  "claims": [
+    {
+      "path": "contact.website",
+      "value": "https://lighthousephuket.com/"
+    },
+    {
+      "path": "name",
+      "value": "Lighthouse International School Phuket",
+      "source_url": "https://lighthousephuket.com/contact/",
+      "retrieved_date": "2026-12-02",
+      "evidence": "Lighthouse International School Phuket"
+    },
+    {
+      "path": "location.country",
+      "value": "Thailand",
+      "source_url": "https://lighthousephuket.com/contact/",
+      "retrieved_date": "2026-12-02",
+      "evidence": "Phuket 83130, Thailand"
+    },
+    {
+      "path": "location.city",
+      "value": "Phuket",
+      "source_url": "https://lighthousephuket.com/contact/",
+      "retrieved_date": "2026-12-02",
+      "evidence": "Phuket 83130, Thailand"
+    },
+    {
+      "path": "curricula[0]",
+      "value": "British National Curriculum",
+      "source_url": "https://lighthousephuket.com/curriculum/",
+      "retrieved_date": "2026-12-02",
+      "evidence": "British National Curriculum"
+    },
+    {
+      "path": "curricula[1]",
+      "value": "Alberta (Canadian) Curriculum",
+      "source_url": "https://lighthousephuket.com/curriculum/",
+      "retrieved_date": "2026-12-02",
+      "evidence": "Alberta (Canadian) Curriculum"
+    },
+    {
+      "path": "age_range.min",
+      "value": 1,
+      "source_url": "https://lighthousephuket.com/accreditation/",
+      "retrieved_date": "2026-12-02",
+      "evidence": "to teach students 1-18 yrs"
+    },
+    {
+      "path": "age_range.max",
+      "value": 18,
+      "source_url": "https://lighthousephuket.com/accreditation/",
+      "retrieved_date": "2026-12-02",
+      "evidence": "to teach students 1-18 yrs"
+    },
+    {
+      "path": "accreditations[0].body",
+      "value": "Cambridge International Education",
+      "source_url": "https://lighthousephuket.com/curriculum/",
+      "retrieved_date": "2026-12-02",
+      "evidence": "the Cambridge International Education accreditation"
+    },
+    {
+      "path": "accreditations[0].status",
+      "value": "accredited",
+      "source_url": "https://lighthousephuket.com/curriculum/",
+      "retrieved_date": "2026-12-02",
+      "evidence": "a Cambridge (UK) accredited school"
+    },
+    {
+      "path": "fees.academic_year",
+      "value": "2026/2027",
+      "source_url": "https://lighthousephuket.com/fees/",
+      "retrieved_date": "2026-12-02",
+      "evidence": "2026/2027 school year"
+    },
+    {
+      "path": "fees.currency",
+      "value": "THB",
+      "source_url": "https://lighthousephuket.com/fees/",
+      "retrieved_date": "2026-12-02",
+      "evidence": "1 year payment THB 210,000"
+    },
+    {
+      "path": "fees.fee_basis",
+      "value": "year",
+      "source_url": "https://lighthousephuket.com/fees/",
+      "retrieved_date": "2026-12-02",
+      "evidence": "1 year payment THB 210,000"
+    },
+    {
+      "path": "fees.payment_plan",
+      "value": "1 year payment",
+      "source_url": "https://lighthousephuket.com/fees/",
+      "retrieved_date": "2026-12-02",
+      "evidence": "1 year payment THB 210,000"
+    },
+    {
+      "path": "fees.by_year_group[0].label",
+      "value": "Kindergarten",
+      "source_url": "https://lighthousephuket.com/fees/",
+      "retrieved_date": "2026-12-02",
+      "evidence": "Kindergarten Payment 1 THB 55,000"
+    },
+    {
+      "path": "fees.by_year_group[0].tuition",
+      "value": "210,000",
+      "source_url": "https://lighthousephuket.com/fees/",
+      "retrieved_date": "2026-12-02",
+      "evidence": "1 year payment THB 210,000"
+    },
+    {
+      "path": "fees.by_year_group[1].label",
+      "value": "Grade 1-3",
+      "source_url": "https://lighthousephuket.com/fees/",
+      "retrieved_date": "2026-12-02",
+      "evidence": "Grade 1-3"
+    },
+    {
+      "path": "fees.by_year_group[1].tuition",
+      "value": "270,000",
+      "source_url": "https://lighthousephuket.com/fees/",
+      "retrieved_date": "2026-12-02",
+      "evidence": "1 year payment THB 270,000"
+    },
+    {
+      "path": "fees.by_year_group[2].label",
+      "value": "Grade 4-6",
+      "source_url": "https://lighthousephuket.com/fees/",
+      "retrieved_date": "2026-12-02",
+      "evidence": "Grade 4-6"
+    },
+    {
+      "path": "fees.by_year_group[2].tuition",
+      "value": "290,000",
+      "source_url": "https://lighthousephuket.com/fees/",
+      "retrieved_date": "2026-12-02",
+      "evidence": "1 year payment THB 290,000"
+    },
+    {
+      "path": "fees.by_year_group[3].label",
+      "value": "Grades 6-9",
+      "source_url": "https://lighthousephuket.com/fees/",
+      "retrieved_date": "2026-12-02",
+      "evidence": "Grades 6-9"
+    },
+    {
+      "path": "fees.by_year_group[3].tuition",
+      "value": "313,000",
+      "source_url": "https://lighthousephuket.com/fees/",
+      "retrieved_date": "2026-12-02",
+      "evidence": "Annually THB 313,000"
+    },
+    {
+      "path": "fees.by_year_group[4].label",
+      "value": "Grade 10-12",
+      "source_url": "https://lighthousephuket.com/fees/",
+      "retrieved_date": "2026-12-02",
+      "evidence": "Grade 10-12"
+    },
+    {
+      "path": "fees.by_year_group[4].tuition",
+      "value": "348,000",
+      "source_url": "https://lighthousephuket.com/fees/",
+      "retrieved_date": "2026-12-02",
+      "evidence": "Annually THB 348,000"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "th-phuket-montessori-house-phuket-international-school",
+  "status": "unverified",
+  "fetch_log": "data/raw/thailand/montessori-house-phuket-international-school/2026-09-27.fetch.json",
+  "output": "data/schools/thailand/montessori-house-phuket-international-school.json",
+  "claims": [
+    { "path": "name", "value": "Montessori House Phuket International School", "source_url": "https://www.montessori-thailand.com/", "retrieved_date": "2026-09-27", "evidence": "Montessori House Phuket International School" },
+    { "path": "location.country", "value": "Thailand", "source_url": "https://www.montessori-thailand.com/", "retrieved_date": "2026-09-27", "evidence": "on the island of Phuket, Thailand" },
+    { "path": "location.city", "value": "Phuket", "source_url": "https://www.montessori-thailand.com/", "retrieved_date": "2026-09-27", "evidence": "on the island of Phuket, Thailand" },
+    { "path": "curricula[0]", "value": "Montessori", "source_url": "https://www.montessori-thailand.com/", "retrieved_date": "2026-09-27", "evidence": "Montessori education is child-centred" },
+    { "path": "age_range.min", "value": 2, "source_url": "https://www.montessori-thailand.com/", "retrieved_date": "2026-09-27", "evidence": "Toddlers to Upper Elementary (Ages 2-12) and Secondary (Ages 12-18)" },
+    { "path": "age_range.max", "value": 18, "source_url": "https://www.montessori-thailand.com/", "retrieved_date": "2026-09-27", "evidence": "Toddlers to Upper Elementary (Ages 2-12) and Secondary (Ages 12-18)" },
+    { "path": "languages.instruction[0]", "value": "English", "source_url": "https://www.montessori-thailand.com/", "retrieved_date": "2026-09-27", "evidence": "well-rounded, English-language education" },
+    { "path": "contact.website", "value": "https://www.montessori-thailand.com/" }
+  ]
+}

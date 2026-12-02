@@ -1,0 +1,187 @@
+{
+  "id": "th-phuket-ruamrudee-international-school-phuket",
+  "status": "unverified",
+  "fetch_log": "data/raw/thailand/ruamrudee-international-school-phuket/2026-12-02.fetch.json",
+  "output": "data/schools/thailand/ruamrudee-international-school-phuket.json",
+  "claims": [
+    {
+      "path": "contact.website",
+      "value": "https://risphuket.ac.th/"
+    },
+    {
+      "path": "name",
+      "value": "Ruamrudee International School Phuket",
+      "source_url": "https://risphuket.ac.th/",
+      "retrieved_date": "2026-12-02",
+      "evidence": "Ruamrudee International School Phuket"
+    },
+    {
+      "path": "location.country",
+      "value": "Thailand",
+      "source_url": "https://risphuket.ac.th/contact",
+      "retrieved_date": "2026-12-02",
+      "evidence": "22/28 Moo 3, Chalong Mueang Phuket District Phuket 83130, Thailand"
+    },
+    {
+      "path": "location.city",
+      "value": "Phuket",
+      "source_url": "https://risphuket.ac.th/contact",
+      "retrieved_date": "2026-12-02",
+      "evidence": "22/28 Moo 3, Chalong Mueang Phuket District Phuket 83130, Thailand"
+    },
+    {
+      "path": "location.district",
+      "value": "Chalong",
+      "source_url": "https://risphuket.ac.th/contact",
+      "retrieved_date": "2026-12-02",
+      "evidence": "22/28 Moo 3, Chalong Mueang Phuket District Phuket 83130, Thailand"
+    },
+    {
+      "path": "location.address",
+      "value": "22/28 Moo 3, Chalong Mueang Phuket District Phuket 83130, Thailand",
+      "source_url": "https://risphuket.ac.th/contact",
+      "retrieved_date": "2026-12-02",
+      "evidence": "22/28 Moo 3, Chalong Mueang Phuket District Phuket 83130, Thailand"
+    },
+    {
+      "path": "curricula[0]",
+      "value": "American curriculum",
+      "source_url": "https://risphuket.ac.th/",
+      "retrieved_date": "2026-12-02",
+      "evidence": "RIS Phuket offers a rigorous American curriculum and IB Diploma pathway"
+    },
+    {
+      "path": "age_range.min",
+      "value": 2,
+      "source_url": "https://risphuket.ac.th/admissions",
+      "retrieved_date": "2026-12-02",
+      "evidence": "Pre-K 2 2 years"
+    },
+    {
+      "path": "age_range.max",
+      "value": 17,
+      "source_url": "https://risphuket.ac.th/admissions",
+      "retrieved_date": "2026-12-02",
+      "evidence": "Grade 12 17 years"
+    },
+    {
+      "path": "contact.email",
+      "value": "admissions@risphuket.ac.th",
+      "source_url": "https://risphuket.ac.th/contact",
+      "retrieved_date": "2026-12-02",
+      "evidence": "admissions@risphuket.ac.th"
+    },
+    {
+      "path": "contact.phone",
+      "value": "+66 (0)99-192-3624",
+      "source_url": "https://risphuket.ac.th/contact",
+      "retrieved_date": "2026-12-02",
+      "evidence": "+66 (0)99-192-3624"
+    },
+    {
+      "path": "fees.academic_year",
+      "value": "2026–2027",
+      "source_url": "https://risphuket.ac.th/admissions/tuition",
+      "retrieved_date": "2026-12-02",
+      "evidence": "Tuition & Fees 2026–2027"
+    },
+    {
+      "path": "fees.currency",
+      "value": "THB",
+      "source_url": "https://risphuket.ac.th/admissions/tuition",
+      "retrieved_date": "2026-12-02",
+      "evidence": "All amounts in Thai Baht (THB) per semester."
+    },
+    {
+      "path": "fees.payment_plan",
+      "value": "per semester",
+      "source_url": "https://risphuket.ac.th/admissions/tuition",
+      "retrieved_date": "2026-12-02",
+      "evidence": "All amounts in Thai Baht (THB) per semester."
+    },
+    {
+      "path": "fees.additional.application",
+      "value": "5,000",
+      "source_url": "https://risphuket.ac.th/admissions/tuition",
+      "retrieved_date": "2026-12-02",
+      "evidence": "Application Fee 5,000 THB"
+    },
+    {
+      "path": "fees.additional.enrolment",
+      "value": "200,000",
+      "source_url": "https://risphuket.ac.th/admissions/tuition",
+      "retrieved_date": "2026-12-02",
+      "evidence": "Registration Fee 200,000 THB"
+    },
+    {
+      "path": "fees.by_year_group[0].label",
+      "value": "Pre-K 2–4",
+      "source_url": "https://risphuket.ac.th/admissions/tuition",
+      "retrieved_date": "2026-12-02",
+      "evidence": "Semester 1 Fee Pre-K 2–4 KG Grade 1–4 Grade 5–8 Grade 9–12"
+    },
+    {
+      "path": "fees.by_year_group[0].tuition",
+      "value": "243,000",
+      "source_url": "https://risphuket.ac.th/admissions/tuition",
+      "retrieved_date": "2026-12-02",
+      "evidence": "Tuition 243,000 243,000 330,000 348,000 383,000"
+    },
+    {
+      "path": "fees.by_year_group[1].label",
+      "value": "KG",
+      "source_url": "https://risphuket.ac.th/admissions/tuition",
+      "retrieved_date": "2026-12-02",
+      "evidence": "Semester 1 Fee Pre-K 2–4 KG Grade 1–4 Grade 5–8 Grade 9–12"
+    },
+    {
+      "path": "fees.by_year_group[1].tuition",
+      "value": "243,000",
+      "source_url": "https://risphuket.ac.th/admissions/tuition",
+      "retrieved_date": "2026-12-02",
+      "evidence": "Tuition 243,000 243,000 330,000 348,000 383,000"
+    },
+    {
+      "path": "fees.by_year_group[2].label",
+      "value": "Grade 1–4",
+      "source_url": "https://risphuket.ac.th/admissions/tuition",
+      "retrieved_date": "2026-12-02",
+      "evidence": "Semester 1 Fee Pre-K 2–4 KG Grade 1–4 Grade 5–8 Grade 9–12"
+    },
+    {
+      "path": "fees.by_year_group[2].tuition",
+      "value": "330,000",
+      "source_url": "https://risphuket.ac.th/admissions/tuition",
+      "retrieved_date": "2026-12-02",
+      "evidence": "Tuition 243,000 243,000 330,000 348,000 383,000"
+    },
+    {
+      "path": "fees.by_year_group[3].label",
+      "value": "Grade 5–8",
+      "source_url": "https://risphuket.ac.th/admissions/tuition",
+      "retrieved_date": "2026-12-02",
+      "evidence": "Semester 1 Fee Pre-K 2–4 KG Grade 1–4 Grade 5–8 Grade 9–12"
+    },
+    {
+      "path": "fees.by_year_group[3].tuition",
+      "value": "348,000",
+      "source_url": "https://risphuket.ac.th/admissions/tuition",
+      "retrieved_date": "2026-12-02",
+      "evidence": "Tuition 243,000 243,000 330,000 348,000 383,000"
+    },
+    {
+      "path": "fees.by_year_group[4].label",
+      "value": "Grade 9–12",
+      "source_url": "https://risphuket.ac.th/admissions/tuition",
+      "retrieved_date": "2026-12-02",
+      "evidence": "Semester 1 Fee Pre-K 2–4 KG Grade 1–4 Grade 5–8 Grade 9–12"
+    },
+    {
+      "path": "fees.by_year_group[4].tuition",
+      "value": "383,000",
+      "source_url": "https://risphuket.ac.th/admissions/tuition",
+      "retrieved_date": "2026-12-02",
+      "evidence": "Tuition 243,000 243,000 330,000 348,000 383,000"
+    }
+  ]
+}

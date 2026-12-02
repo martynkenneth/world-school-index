@@ -1,0 +1,124 @@
+{
+  "id": "th-phuket-kinderville-nova-international-school",
+  "status": "unverified",
+  "fetch_log": "data/raw/thailand/kinderville-nova-international-school/2026-12-02.fetch.json",
+  "output": "data/schools/thailand/kinderville-nova-international-school.json",
+  "claims": [
+    {
+      "path": "contact.website",
+      "value": "https://kindervilleschool.com/"
+    },
+    {
+      "path": "name",
+      "value": "Kinderville Nova International School",
+      "source_url": "https://kindervilleschool.com/en/families/",
+      "retrieved_date": "2026-12-02",
+      "evidence": "Kinderville Nova International School"
+    },
+    {
+      "path": "location.country",
+      "value": "Thailand",
+      "source_url": "https://kindervilleschool.com/vacancies",
+      "retrieved_date": "2026-12-02",
+      "evidence": "Chalong, Phuket, 83000, Thailand"
+    },
+    {
+      "path": "location.city",
+      "value": "Phuket",
+      "source_url": "https://kindervilleschool.com/en/admissions/",
+      "retrieved_date": "2026-12-02",
+      "evidence": "a licensed international school in Phuket"
+    },
+    {
+      "path": "curricula[0]",
+      "value": "British",
+      "source_url": "https://kindervilleschool.com/en/admissions/",
+      "retrieved_date": "2026-12-02",
+      "evidence": "British and Russian programmes inside one school"
+    },
+    {
+      "path": "curricula[1]",
+      "value": "Russian",
+      "source_url": "https://kindervilleschool.com/en/admissions/",
+      "retrieved_date": "2026-12-02",
+      "evidence": "British and Russian programmes inside one school"
+    },
+    {
+      "path": "age_range.min",
+      "value": 2,
+      "source_url": "https://kindervilleschool.com/en/admissions/",
+      "retrieved_date": "2026-12-02",
+      "evidence": "We take children aged 2 to 11"
+    },
+    {
+      "path": "age_range.max",
+      "value": 11,
+      "source_url": "https://kindervilleschool.com/en/admissions/",
+      "retrieved_date": "2026-12-02",
+      "evidence": "We take children aged 2 to 11"
+    },
+    {
+      "path": "languages.instruction[0]",
+      "value": "Russian",
+      "source_url": "https://kindervilleschool.com/en/prices/",
+      "retrieved_date": "2026-12-02",
+      "evidence": "Science in Russian"
+    },
+    {
+      "path": "languages.instruction[1]",
+      "value": "English",
+      "source_url": "https://kindervilleschool.com/en/prices/",
+      "retrieved_date": "2026-12-02",
+      "evidence": "Maths in English."
+    },
+    {
+      "path": "contact.phone",
+      "value": "+66 82 370 1242",
+      "source_url": "https://kindervilleschool.com/en/families/",
+      "retrieved_date": "2026-12-02",
+      "evidence": "+66 82 370 1242"
+    },
+    {
+      "path": "fees.academic_year",
+      "value": "2026/27",
+      "source_url": "https://kindervilleschool.com/en/prices/",
+      "retrieved_date": "2026-12-02",
+      "evidence": "school year 2026/27"
+    },
+    {
+      "path": "fees.fee_basis",
+      "value": "year",
+      "source_url": "https://kindervilleschool.com/en/admissions/",
+      "retrieved_date": "2026-12-02",
+      "evidence": "394 700 ฿ per year"
+    },
+    {
+      "path": "fees.by_year_group[0].label",
+      "value": "Year 2",
+      "source_url": "https://kindervilleschool.com/en/admissions/",
+      "retrieved_date": "2026-12-02",
+      "evidence": "Year 2 · Chalong 349 000 ฿ per year"
+    },
+    {
+      "path": "fees.by_year_group[0].tuition",
+      "value": "349 000 ฿",
+      "source_url": "https://kindervilleschool.com/en/admissions/",
+      "retrieved_date": "2026-12-02",
+      "evidence": "Year 2 · Chalong 349 000 ฿ per year"
+    },
+    {
+      "path": "fees.by_year_group[1].label",
+      "value": "Year 3–6",
+      "source_url": "https://kindervilleschool.com/en/admissions/",
+      "retrieved_date": "2026-12-02",
+      "evidence": "Year 3–6 394 700 ฿ per year"
+    },
+    {
+      "path": "fees.by_year_group[1].tuition",
+      "value": "394 700 ฿",
+      "source_url": "https://kindervilleschool.com/en/admissions/",
+      "retrieved_date": "2026-12-02",
+      "evidence": "Year 3–6 394 700 ฿ per year"
+    }
+  ]
+}

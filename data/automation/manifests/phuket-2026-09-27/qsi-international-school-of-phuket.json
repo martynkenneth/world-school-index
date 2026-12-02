@@ -1,0 +1,21 @@
+{
+  "id": "th-phuket-qsi-international-school-of-phuket",
+  "status": "unverified",
+  "fetch_log": "data/raw/thailand/qsi-international-school-of-phuket/2026-09-27.fetch.json",
+  "output": "data/schools/thailand/qsi-international-school-of-phuket.json",
+  "claims": [
+    { "path": "name", "value": "QSI International School of Phuket", "source_url": "https://phuket.qsi.org/", "retrieved_date": "2026-09-27", "evidence": "QSI International School of Phuket" },
+    { "path": "location.country", "value": "Thailand", "source_url": "https://phuket.qsi.org/", "retrieved_date": "2026-09-27", "evidence": "81/4 Moo 1 Chaloem Phra Kiat Ratchakan Thi 9 Road, Kathu Phuket 83120, Thailand" },
+    { "path": "location.city", "value": "Phuket", "source_url": "https://phuket.qsi.org/", "retrieved_date": "2026-09-27", "evidence": "81/4 Moo 1 Chaloem Phra Kiat Ratchakan Thi 9 Road, Kathu Phuket 83120, Thailand" },
+    { "path": "location.district", "value": "Kathu", "source_url": "https://phuket.qsi.org/", "retrieved_date": "2026-09-27", "evidence": "81/4 Moo 1 Chaloem Phra Kiat Ratchakan Thi 9 Road, Kathu Phuket 83120, Thailand" },
+    { "path": "location.address", "value": "81/4 Moo 1 Chaloem Phra Kiat Ratchakan Thi 9 Road, Kathu Phuket 83120, Thailand", "source_url": "https://phuket.qsi.org/", "retrieved_date": "2026-09-27", "evidence": "81/4 Moo 1 Chaloem Phra Kiat Ratchakan Thi 9 Road, Kathu Phuket 83120, Thailand" },
+    { "path": "curricula[0]", "value": "American", "source_url": "https://phuket.qsi.org/about-us/welcome", "retrieved_date": "2026-09-27", "evidence": "QSI Phuket is a not-for-profit American school." },
+    { "path": "age_range.min", "value": 3, "source_url": "https://phuket.qsi.org/admissions", "retrieved_date": "2026-09-27", "evidence": "Admission is open to students ages 3 to 18" },
+    { "path": "age_range.max", "value": 18, "source_url": "https://phuket.qsi.org/admissions", "retrieved_date": "2026-09-27", "evidence": "Admission is open to students ages 3 to 18" },
+    { "path": "accreditations[0].body", "value": "Middle States Association", "source_url": "https://phuket.qsi.org/about-us/welcome", "retrieved_date": "2026-09-27", "evidence": "Middle States Association invests a lot of time and resources to examine schools" },
+    { "path": "accreditations[0].status", "value": "fully accredited", "source_url": "https://phuket.qsi.org/about-us/welcome", "retrieved_date": "2026-09-27", "evidence": "We are a fully accredited school and have been since 2005." },
+    { "path": "languages.instruction[0]", "value": "English", "source_url": "https://phuket.qsi.org/admissions", "retrieved_date": "2026-09-27", "evidence": "students ages 3 to 18 who are invested in learning in English language classrooms" },
+    { "path": "contact.website", "value": "https://phuket.qsi.org/" },
+    { "path": "contact.phone", "value": "+66-093-582-5068", "source_url": "https://phuket.qsi.org/admissions", "retrieved_date": "2026-09-27", "evidence": "+66-093-582-5068" }
+  ]
+}

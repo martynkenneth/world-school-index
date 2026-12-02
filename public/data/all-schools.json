@@ -1,7 +1,7 @@
 {
   "schemaVersion": "2.0",
-  "generatedOn": "2026-10-02",
-  "recordCount": 106,
+  "generatedOn": "2026-12-02",
+  "recordCount": 118,
   "entities": {
     "schools": [
       {
@@ -812,6 +812,114 @@
         "status": "operating",
         "ownership": "Independent",
         "founded": 2005
+      },
+      {
+        "id": "school:th:kajonkiet-international-school-phuket",
+        "canonicalName": "Kajonkiet International School Phuket",
+        "shortName": "KIS Phuket",
+        "slug": "kajonkiet-international-school-phuket",
+        "countryCode": "TH",
+        "status": "operating",
+        "ownership": "Not published by the school"
+      },
+      {
+        "id": "school:th:international-school-of-phuket",
+        "canonicalName": "International School of Phuket",
+        "shortName": "ISP",
+        "slug": "international-school-of-phuket",
+        "countryCode": "TH",
+        "status": "operating",
+        "ownership": "Not published by the school"
+      },
+      {
+        "id": "school:th:montessori-house-phuket-international-school",
+        "canonicalName": "Montessori House Phuket International School",
+        "shortName": "MHP",
+        "slug": "montessori-house-phuket-international-school",
+        "countryCode": "TH",
+        "status": "operating",
+        "ownership": "Not published by the school"
+      },
+      {
+        "id": "school:th:buds-international-school-phuket",
+        "canonicalName": "Buds International School Phuket",
+        "shortName": "Buds Phuket",
+        "slug": "buds-international-school-phuket",
+        "countryCode": "TH",
+        "status": "operating",
+        "ownership": "Not published by the school"
+      },
+      {
+        "id": "school:th:finnway-international-school-phuket",
+        "canonicalName": "Finnway International School Phuket",
+        "shortName": "Finnway Phuket",
+        "slug": "finnway-international-school-phuket",
+        "countryCode": "TH",
+        "status": "operating",
+        "ownership": "Not published by the school"
+      },
+      {
+        "id": "school:th:qsi-international-school-of-phuket",
+        "canonicalName": "QSI International School of Phuket",
+        "shortName": "QSI Phuket",
+        "slug": "qsi-international-school-of-phuket",
+        "countryCode": "TH",
+        "status": "operating",
+        "ownership": "Not published by the school"
+      },
+      {
+        "id": "school:th:oak-meadow-international-school-phuket",
+        "canonicalName": "Oak Meadow International School Phuket",
+        "shortName": "Oak Meadow Phuket",
+        "slug": "oak-meadow-international-school-phuket",
+        "countryCode": "TH",
+        "status": "operating",
+        "ownership": "Not published by the school"
+      },
+      {
+        "id": "school:th:bcis-international-school-phuket",
+        "canonicalName": "BCIS International School Phuket",
+        "shortName": "BCIS Phuket",
+        "slug": "bcis-international-school-phuket",
+        "countryCode": "TH",
+        "status": "operating",
+        "ownership": "Not published by the school"
+      },
+      {
+        "id": "school:th:hei-schools-phuket-international-school",
+        "canonicalName": "HEI Schools Phuket",
+        "shortName": "HEI Schools Phuket",
+        "slug": "hei-schools-phuket-international-school",
+        "countryCode": "TH",
+        "status": "operating",
+        "ownership": "Not published by the school"
+      },
+      {
+        "id": "school:th:kinderville-nova-international-school",
+        "canonicalName": "Kinderville Nova International School",
+        "shortName": "Kinderville Nova",
+        "slug": "kinderville-nova-international-school",
+        "countryCode": "TH",
+        "status": "operating",
+        "ownership": "Not published by the school"
+      },
+      {
+        "id": "school:th:lighthouse-international-school-phuket",
+        "canonicalName": "Lighthouse International School Phuket",
+        "shortName": "Lighthouse Phuket",
+        "slug": "lighthouse-international-school-phuket",
+        "countryCode": "TH",
+        "status": "operating",
+        "ownership": "Not published by the school"
+      },
+      {
+        "id": "school:th:ruamrudee-international-school-phuket",
+        "canonicalName": "Ruamrudee International School Phuket",
+        "shortName": "RIS Phuket",
+        "slug": "ruamrudee-international-school-phuket",
+        "countryCode": "TH",
+        "status": "operating",
+        "ownership": "Not published by the school"
       },
       {
         "id": "school:th:rugby-school-thailand",
@@ -1859,6 +1967,126 @@
         "citySlug": "phuket",
         "region": "Southern Thailand",
         "campusType": "day"
+      },
+      {
+        "id": "campus:th:kajonkiet-international-school-phuket:main",
+        "schoolId": "school:th:kajonkiet-international-school-phuket",
+        "name": "KIS Phuket main campus",
+        "countryCode": "TH",
+        "city": "Phuket",
+        "citySlug": "phuket",
+        "region": "Southern Thailand",
+        "campusType": "unknown"
+      },
+      {
+        "id": "campus:th:international-school-of-phuket:main",
+        "schoolId": "school:th:international-school-of-phuket",
+        "name": "ISP main campus",
+        "countryCode": "TH",
+        "city": "Phuket",
+        "citySlug": "phuket",
+        "region": "Southern Thailand",
+        "campusType": "unknown"
+      },
+      {
+        "id": "campus:th:montessori-house-phuket-international-school:main",
+        "schoolId": "school:th:montessori-house-phuket-international-school",
+        "name": "MHP main campus",
+        "countryCode": "TH",
+        "city": "Phuket",
+        "citySlug": "phuket",
+        "region": "Southern Thailand",
+        "campusType": "unknown"
+      },
+      {
+        "id": "campus:th:buds-international-school-phuket:main",
+        "schoolId": "school:th:buds-international-school-phuket",
+        "name": "Buds Phuket main campus",
+        "countryCode": "TH",
+        "city": "Phuket",
+        "citySlug": "phuket",
+        "region": "Southern Thailand",
+        "campusType": "unknown"
+      },
+      {
+        "id": "campus:th:finnway-international-school-phuket:main",
+        "schoolId": "school:th:finnway-international-school-phuket",
+        "name": "Finnway Phuket main campus",
+        "countryCode": "TH",
+        "city": "Phuket",
+        "citySlug": "phuket",
+        "region": "Southern Thailand",
+        "campusType": "unknown"
+      },
+      {
+        "id": "campus:th:qsi-international-school-of-phuket:main",
+        "schoolId": "school:th:qsi-international-school-of-phuket",
+        "name": "QSI Phuket main campus",
+        "countryCode": "TH",
+        "city": "Phuket",
+        "citySlug": "phuket",
+        "region": "Southern Thailand",
+        "campusType": "unknown"
+      },
+      {
+        "id": "campus:th:oak-meadow-international-school-phuket:main",
+        "schoolId": "school:th:oak-meadow-international-school-phuket",
+        "name": "Oak Meadow Phuket main campus",
+        "countryCode": "TH",
+        "city": "Phuket",
+        "citySlug": "phuket",
+        "region": "Southern Thailand",
+        "campusType": "unknown"
+      },
+      {
+        "id": "campus:th:bcis-international-school-phuket:main",
+        "schoolId": "school:th:bcis-international-school-phuket",
+        "name": "BCIS Phuket main campus",
+        "countryCode": "TH",
+        "city": "Phuket",
+        "citySlug": "phuket",
+        "region": "Southern Thailand",
+        "campusType": "unknown"
+      },
+      {
+        "id": "campus:th:hei-schools-phuket-international-school:main",
+        "schoolId": "school:th:hei-schools-phuket-international-school",
+        "name": "HEI Schools Phuket main campus",
+        "countryCode": "TH",
+        "city": "Phuket",
+        "citySlug": "phuket",
+        "region": "Southern Thailand",
+        "campusType": "unknown"
+      },
+      {
+        "id": "campus:th:kinderville-nova-international-school:main",
+        "schoolId": "school:th:kinderville-nova-international-school",
+        "name": "Kinderville Nova main campus",
+        "countryCode": "TH",
+        "city": "Phuket",
+        "citySlug": "phuket",
+        "region": "Southern Thailand",
+        "campusType": "unknown"
+      },
+      {
+        "id": "campus:th:lighthouse-international-school-phuket:main",
+        "schoolId": "school:th:lighthouse-international-school-phuket",
+        "name": "Lighthouse Phuket main campus",
+        "countryCode": "TH",
+        "city": "Phuket",
+        "citySlug": "phuket",
+        "region": "Southern Thailand",
+        "campusType": "unknown"
+      },
+      {
+        "id": "campus:th:ruamrudee-international-school-phuket:main",
+        "schoolId": "school:th:ruamrudee-international-school-phuket",
+        "name": "RIS Phuket main campus",
+        "countryCode": "TH",
+        "city": "Phuket",
+        "citySlug": "phuket",
+        "region": "Southern Thailand",
+        "campusType": "unknown"
       },
       {
         "id": "campus:th:rugby-school-thailand:main",
@@ -3463,6 +3691,111 @@
         "sourceId": "source:th:headstart-international-school-phuket:official"
       },
       {
+        "id": "programme:th:kajonkiet-international-school-phuket:1",
+        "schoolId": "school:th:kajonkiet-international-school-phuket",
+        "campusId": "campus:th:kajonkiet-international-school-phuket:main",
+        "programme": "National curriculum for England",
+        "sourceId": "source:th:kajonkiet-international-school-phuket:official"
+      },
+      {
+        "id": "programme:th:international-school-of-phuket:1",
+        "schoolId": "school:th:international-school-of-phuket",
+        "campusId": "campus:th:international-school-of-phuket:main",
+        "programme": "Cambridge Program based on the UK national curriculum",
+        "sourceId": "source:th:international-school-of-phuket:official"
+      },
+      {
+        "id": "programme:th:montessori-house-phuket-international-school:1",
+        "schoolId": "school:th:montessori-house-phuket-international-school",
+        "campusId": "campus:th:montessori-house-phuket-international-school:main",
+        "programme": "Montessori",
+        "sourceId": "source:th:montessori-house-phuket-international-school:official"
+      },
+      {
+        "id": "programme:th:buds-international-school-phuket:1",
+        "schoolId": "school:th:buds-international-school-phuket",
+        "campusId": "campus:th:buds-international-school-phuket:main",
+        "programme": "Common Core standard (American) curriculum",
+        "sourceId": "source:th:buds-international-school-phuket:official"
+      },
+      {
+        "id": "programme:th:finnway-international-school-phuket:1",
+        "schoolId": "school:th:finnway-international-school-phuket",
+        "campusId": "campus:th:finnway-international-school-phuket:main",
+        "programme": "Not published by the school",
+        "sourceId": "source:th:finnway-international-school-phuket:official"
+      },
+      {
+        "id": "programme:th:qsi-international-school-of-phuket:1",
+        "schoolId": "school:th:qsi-international-school-of-phuket",
+        "campusId": "campus:th:qsi-international-school-of-phuket:main",
+        "programme": "American",
+        "sourceId": "source:th:qsi-international-school-of-phuket:official"
+      },
+      {
+        "id": "programme:th:oak-meadow-international-school-phuket:1",
+        "schoolId": "school:th:oak-meadow-international-school-phuket",
+        "campusId": "campus:th:oak-meadow-international-school-phuket:main",
+        "programme": "American-curriculum",
+        "sourceId": "source:th:oak-meadow-international-school-phuket:official"
+      },
+      {
+        "id": "programme:th:bcis-international-school-phuket:1",
+        "schoolId": "school:th:bcis-international-school-phuket",
+        "campusId": "campus:th:bcis-international-school-phuket:main",
+        "programme": "Cambridge International Curriculum",
+        "sourceId": "source:th:bcis-international-school-phuket:official"
+      },
+      {
+        "id": "programme:th:bcis-international-school-phuket:2",
+        "schoolId": "school:th:bcis-international-school-phuket",
+        "campusId": "campus:th:bcis-international-school-phuket:main",
+        "programme": "French National Curriculum",
+        "sourceId": "source:th:bcis-international-school-phuket:official"
+      },
+      {
+        "id": "programme:th:hei-schools-phuket-international-school:1",
+        "schoolId": "school:th:hei-schools-phuket-international-school",
+        "campusId": "campus:th:hei-schools-phuket-international-school:main",
+        "programme": "Primary Years Programme (PYP)",
+        "sourceId": "source:th:hei-schools-phuket-international-school:official"
+      },
+      {
+        "id": "programme:th:kinderville-nova-international-school:1",
+        "schoolId": "school:th:kinderville-nova-international-school",
+        "campusId": "campus:th:kinderville-nova-international-school:main",
+        "programme": "British",
+        "sourceId": "source:th:kinderville-nova-international-school:official"
+      },
+      {
+        "id": "programme:th:kinderville-nova-international-school:2",
+        "schoolId": "school:th:kinderville-nova-international-school",
+        "campusId": "campus:th:kinderville-nova-international-school:main",
+        "programme": "Russian",
+        "sourceId": "source:th:kinderville-nova-international-school:official"
+      },
+      {
+        "id": "programme:th:lighthouse-international-school-phuket:1",
+        "schoolId": "school:th:lighthouse-international-school-phuket",
+        "campusId": "campus:th:lighthouse-international-school-phuket:main",
+        "programme": "British National Curriculum",
+        "sourceId": "source:th:lighthouse-international-school-phuket:official"
+      },
+      {
+        "id": "programme:th:lighthouse-international-school-phuket:2",
+        "schoolId": "school:th:lighthouse-international-school-phuket",
+        "campusId": "campus:th:lighthouse-international-school-phuket:main",
+        "programme": "Alberta (Canadian) Curriculum",
+        "sourceId": "source:th:lighthouse-international-school-phuket:official"
+      },
+      {
+        "id": "programme:th:ruamrudee-international-school-phuket:1",
+        "schoolId": "school:th:ruamrudee-international-school-phuket",
+        "campusId": "campus:th:ruamrudee-international-school-phuket:main",
+        "programme": "American curriculum",
+        "sourceId": "source:th:ruamrudee-international-school-phuket:official"
+      },
+      {
         "id": "programme:th:rugby-school-thailand:1",
         "schoolId": "school:th:rugby-school-thailand",
         "campusId": "campus:th:rugby-school-thailand:main",
@@ -4232,6 +4565,34 @@
         "schoolId": "school:th:headstart-international-school-phuket",
         "accreditation": "Cambridge International",
         "sourceId": "source:th:headstart-international-school-phuket:official",
+        "status": "recorded"
+      },
+      {
+        "id": "accreditation:th:qsi-international-school-of-phuket:1",
+        "schoolId": "school:th:qsi-international-school-of-phuket",
+        "accreditation": "Middle States Association",
+        "sourceId": "source:th:qsi-international-school-of-phuket:official",
+        "status": "recorded"
+      },
+      {
+        "id": "accreditation:th:bcis-international-school-phuket:1",
+        "schoolId": "school:th:bcis-international-school-phuket",
+        "accreditation": "AEFE",
+        "sourceId": "source:th:bcis-international-school-phuket:official",
+        "status": "recorded"
+      },
+      {
+        "id": "accreditation:th:hei-schools-phuket-international-school:1",
+        "schoolId": "school:th:hei-schools-phuket-international-school",
+        "accreditation": "International Baccalaureate (IB)",
+        "sourceId": "source:th:hei-schools-phuket-international-school:official",
+        "status": "recorded"
+      },
+      {
+        "id": "accreditation:th:lighthouse-international-school-phuket:1",
+        "schoolId": "school:th:lighthouse-international-school-phuket",
+        "accreditation": "Cambridge International Education",
+        "sourceId": "source:th:lighthouse-international-school-phuket:official",
         "status": "recorded"
       },
       {
@@ -5583,6 +5944,186 @@
         ]
       },
       {
+        "id": "source:th:kajonkiet-international-school-phuket:official",
+        "schoolId": "school:th:kajonkiet-international-school-phuket",
+        "type": "official-school",
+        "publisher": "Kajonkiet International School Phuket",
+        "url": "https://www.kisp.academy/",
+        "observedOn": "2026-09-27",
+        "supports": [
+          "identity",
+          "location",
+          "curriculum",
+          "age-range",
+          "language"
+        ]
+      },
+      {
+        "id": "source:th:international-school-of-phuket:official",
+        "schoolId": "school:th:international-school-of-phuket",
+        "type": "official-school",
+        "publisher": "International School of Phuket",
+        "url": "https://ispphuket.com/",
+        "observedOn": "2026-09-27",
+        "supports": [
+          "identity",
+          "location",
+          "curriculum",
+          "age-range",
+          "language"
+        ]
+      },
+      {
+        "id": "source:th:montessori-house-phuket-international-school:official",
+        "schoolId": "school:th:montessori-house-phuket-international-school",
+        "type": "official-school",
+        "publisher": "Montessori House Phuket International School",
+        "url": "https://www.montessori-thailand.com/",
+        "observedOn": "2026-09-27",
+        "supports": [
+          "identity",
+          "location",
+          "curriculum",
+          "age-range",
+          "language"
+        ]
+      },
+      {
+        "id": "source:th:buds-international-school-phuket:official",
+        "schoolId": "school:th:buds-international-school-phuket",
+        "type": "official-school",
+        "publisher": "Buds International School Phuket",
+        "url": "https://www.buds-phuket.com/",
+        "observedOn": "2026-09-27",
+        "supports": [
+          "identity",
+          "location",
+          "curriculum",
+          "age-range",
+          "language"
+        ]
+      },
+      {
+        "id": "source:th:finnway-international-school-phuket:official",
+        "schoolId": "school:th:finnway-international-school-phuket",
+        "type": "official-school",
+        "publisher": "Finnway International School Phuket",
+        "url": "https://finnwayphuket.com/",
+        "observedOn": "2026-09-27",
+        "supports": [
+          "identity",
+          "location",
+          "curriculum",
+          "age-range",
+          "language"
+        ]
+      },
+      {
+        "id": "source:th:qsi-international-school-of-phuket:official",
+        "schoolId": "school:th:qsi-international-school-of-phuket",
+        "type": "official-school",
+        "publisher": "QSI International School of Phuket",
+        "url": "https://phuket.qsi.org/",
+        "observedOn": "2026-09-27",
+        "supports": [
+          "identity",
+          "location",
+          "curriculum",
+          "age-range",
+          "language"
+        ]
+      },
+      {
+        "id": "source:th:oak-meadow-international-school-phuket:official",
+        "schoolId": "school:th:oak-meadow-international-school-phuket",
+        "type": "official-school",
+        "publisher": "Oak Meadow International School Phuket",
+        "url": "https://oakmeadow.ac.th/",
+        "observedOn": "2026-09-27",
+        "supports": [
+          "identity",
+          "location",
+          "curriculum",
+          "age-range",
+          "language"
+        ]
+      },
+      {
+        "id": "source:th:bcis-international-school-phuket:official",
+        "schoolId": "school:th:bcis-international-school-phuket",
+        "type": "official-school",
+        "publisher": "BCIS International School Phuket",
+        "url": "https://www.bcisphuket.ac.th/contact-us",
+        "observedOn": "2026-12-02",
+        "supports": [
+          "identity",
+          "location",
+          "curriculum",
+          "age-range",
+          "language"
+        ]
+      },
+      {
+        "id": "source:th:hei-schools-phuket-international-school:official",
+        "schoolId": "school:th:hei-schools-phuket-international-school",
+        "type": "official-school",
+        "publisher": "HEI Schools Phuket",
+        "url": "https://phuket.heischools.com/",
+        "observedOn": "2026-12-02",
+        "supports": [
+          "identity",
+          "location",
+          "curriculum",
+          "age-range",
+          "language"
+        ]
+      },
+      {
+        "id": "source:th:kinderville-nova-international-school:official",
+        "schoolId": "school:th:kinderville-nova-international-school",
+        "type": "official-school",
+        "publisher": "Kinderville Nova International School",
+        "url": "https://kindervilleschool.com/en/families/",
+        "observedOn": "2026-12-02",
+        "supports": [
+          "identity",
+          "location",
+          "curriculum",
+          "age-range",
+          "language"
+        ]
+      },
+      {
+        "id": "source:th:lighthouse-international-school-phuket:official",
+        "schoolId": "school:th:lighthouse-international-school-phuket",
+        "type": "official-school",
+        "publisher": "Lighthouse International School Phuket",
+        "url": "https://lighthousephuket.com/contact/",
+        "observedOn": "2026-12-02",
+        "supports": [
+          "identity",
+          "location",
+          "curriculum",
+          "age-range",
+          "language"
+        ]
+      },
+      {
+        "id": "source:th:ruamrudee-international-school-phuket:official",
+        "schoolId": "school:th:ruamrudee-international-school-phuket",
+        "type": "official-school",
+        "publisher": "Ruamrudee International School Phuket",
+        "url": "https://risphuket.ac.th/",
+        "observedOn": "2026-12-02",
+        "supports": [
+          "identity",
+          "location",
+          "curriculum",
+          "age-range",
+          "language"
+        ]
+      },
+      {
         "id": "source:th:rugby-school-thailand:official",
         "schoolId": "school:th:rugby-school-thailand",
         "type": "official-school",
@@ -6656,6 +7197,114 @@
         "verifiedOn": "2026-07-23",
         "sourceIds": [
           "source:th:headstart-international-school-phuket:official"
+        ]
+      },
+      {
+        "id": "verification:th:kajonkiet-international-school-phuket:2026-09-27",
+        "schoolId": "school:th:kajonkiet-international-school-phuket",
+        "level": "core",
+        "verifiedOn": "2026-09-27",
+        "sourceIds": [
+          "source:th:kajonkiet-international-school-phuket:official"
+        ]
+      },
+      {
+        "id": "verification:th:international-school-of-phuket:2026-09-27",
+        "schoolId": "school:th:international-school-of-phuket",
+        "level": "core",
+        "verifiedOn": "2026-09-27",
+        "sourceIds": [
+          "source:th:international-school-of-phuket:official"
+        ]
+      },
+      {
+        "id": "verification:th:montessori-house-phuket-international-school:2026-09-27",
+        "schoolId": "school:th:montessori-house-phuket-international-school",
+        "level": "core",
+        "verifiedOn": "2026-09-27",
+        "sourceIds": [
+          "source:th:montessori-house-phuket-international-school:official"
+        ]
+      },
+      {
+        "id": "verification:th:buds-international-school-phuket:2026-09-27",
+        "schoolId": "school:th:buds-international-school-phuket",
+        "level": "core",
+        "verifiedOn": "2026-09-27",
+        "sourceIds": [
+          "source:th:buds-international-school-phuket:official"
+        ]
+      },
+      {
+        "id": "verification:th:finnway-international-school-phuket:2026-09-27",
+        "schoolId": "school:th:finnway-international-school-phuket",
+        "level": "core",
+        "verifiedOn": "2026-09-27",
+        "sourceIds": [
+          "source:th:finnway-international-school-phuket:official"
+        ]
+      },
+      {
+        "id": "verification:th:qsi-international-school-of-phuket:2026-09-27",
+        "schoolId": "school:th:qsi-international-school-of-phuket",
+        "level": "core",
+        "verifiedOn": "2026-09-27",
+        "sourceIds": [
+          "source:th:qsi-international-school-of-phuket:official"
+        ]
+      },
+      {
+        "id": "verification:th:oak-meadow-international-school-phuket:2026-09-27",
+        "schoolId": "school:th:oak-meadow-international-school-phuket",
+        "level": "core",
+        "verifiedOn": "2026-09-27",
+        "sourceIds": [
+          "source:th:oak-meadow-international-school-phuket:official"
+        ]
+      },
+      {
+        "id": "verification:th:bcis-international-school-phuket:2026-12-02",
+        "schoolId": "school:th:bcis-international-school-phuket",
+        "level": "core",
+        "verifiedOn": "2026-12-02",
+        "sourceIds": [
+          "source:th:bcis-international-school-phuket:official"
+        ]
+      },
+      {
+        "id": "verification:th:hei-schools-phuket-international-school:2026-12-02",
+        "schoolId": "school:th:hei-schools-phuket-international-school",
+        "level": "core",
+        "verifiedOn": "2026-12-02",
+        "sourceIds": [
+          "source:th:hei-schools-phuket-international-school:official"
+        ]
+      },
+      {
+        "id": "verification:th:kinderville-nova-international-school:2026-12-02",
+        "schoolId": "school:th:kinderville-nova-international-school",
+        "level": "core",
+        "verifiedOn": "2026-12-02",
+        "sourceIds": [
+          "source:th:kinderville-nova-international-school:official"
+        ]
+      },
+      {
+        "id": "verification:th:lighthouse-international-school-phuket:2026-12-02",
+        "schoolId": "school:th:lighthouse-international-school-phuket",
+        "level": "core",
+        "verifiedOn": "2026-12-02",
+        "sourceIds": [
+          "source:th:lighthouse-international-school-phuket:official"
+        ]
+      },
+      {
+        "id": "verification:th:ruamrudee-international-school-phuket:2026-12-02",
+        "schoolId": "school:th:ruamrudee-international-school-phuket",
+        "level": "core",
+        "verifiedOn": "2026-12-02",
+        "sourceIds": [
+          "source:th:ruamrudee-international-school-phuket:official"
         ]
       },
       {
@@ -9044,6 +9693,281 @@
       "sourceUrl": "https://headstartphuket.com/",
       "verifiedOn": "2026-07-23",
       "founded": 2005
+    },
+    {
+      "name": "Kajonkiet International School Phuket",
+      "shortName": "KIS Phuket",
+      "slug": "kajonkiet-international-school-phuket",
+      "country": "Thailand",
+      "countrySlug": "thailand",
+      "countryCode": "TH",
+      "city": "Phuket",
+      "citySlug": "phuket",
+      "region": "Southern Thailand",
+      "curricula": [
+        "National curriculum for England"
+      ],
+      "ageRange": "2–18",
+      "language": "English",
+      "schoolType": "Not published by the school",
+      "ownership": "Not published by the school",
+      "accreditation": [],
+      "website": "https://www.kisp.academy/",
+      "sourceUrl": "https://www.kisp.academy/",
+      "verifiedOn": "2026-09-27"
+    },
+    {
+      "name": "International School of Phuket",
+      "shortName": "ISP",
+      "slug": "international-school-of-phuket",
+      "country": "Thailand",
+      "countrySlug": "thailand",
+      "countryCode": "TH",
+      "city": "Phuket",
+      "citySlug": "phuket",
+      "region": "Southern Thailand",
+      "curricula": [
+        "Cambridge Program based on the UK national curriculum"
+      ],
+      "ageRange": "Not published by the school",
+      "language": "Not published by the school",
+      "schoolType": "Not published by the school",
+      "ownership": "Not published by the school",
+      "accreditation": [],
+      "website": "https://ispphuket.com/",
+      "sourceUrl": "https://ispphuket.com/",
+      "verifiedOn": "2026-09-27"
+    },
+    {
+      "name": "Montessori House Phuket International School",
+      "shortName": "MHP",
+      "slug": "montessori-house-phuket-international-school",
+      "country": "Thailand",
+      "countrySlug": "thailand",
+      "countryCode": "TH",
+      "city": "Phuket",
+      "citySlug": "phuket",
+      "region": "Southern Thailand",
+      "curricula": [
+        "Montessori"
+      ],
+      "ageRange": "2–18",
+      "language": "English",
+      "schoolType": "Not published by the school",
+      "ownership": "Not published by the school",
+      "accreditation": [],
+      "website": "https://www.montessori-thailand.com/",
+      "sourceUrl": "https://www.montessori-thailand.com/",
+      "verifiedOn": "2026-09-27"
+    },
+    {
+      "name": "Buds International School Phuket",
+      "shortName": "Buds Phuket",
+      "slug": "buds-international-school-phuket",
+      "country": "Thailand",
+      "countrySlug": "thailand",
+      "countryCode": "TH",
+      "city": "Phuket",
+      "citySlug": "phuket",
+      "region": "Southern Thailand",
+      "curricula": [
+        "Common Core standard (American) curriculum"
+      ],
+      "ageRange": "Not published by the school",
+      "language": "Not published by the school",
+      "schoolType": "Not published by the school",
+      "ownership": "Not published by the school",
+      "accreditation": [],
+      "website": "https://www.buds-phuket.com/",
+      "sourceUrl": "https://www.buds-phuket.com/",
+      "verifiedOn": "2026-09-27"
+    },
+    {
+      "name": "Finnway International School Phuket",
+      "shortName": "Finnway Phuket",
+      "slug": "finnway-international-school-phuket",
+      "country": "Thailand",
+      "countrySlug": "thailand",
+      "countryCode": "TH",
+      "city": "Phuket",
+      "citySlug": "phuket",
+      "region": "Southern Thailand",
+      "curricula": [
+        "Not published by the school"
+      ],
+      "ageRange": "Not published by the school",
+      "language": "Not published by the school",
+      "schoolType": "Not published by the school",
+      "ownership": "Not published by the school",
+      "accreditation": [],
+      "website": "https://finnwayphuket.com/",
+      "sourceUrl": "https://finnwayphuket.com/",
+      "verifiedOn": "2026-09-27"
+    },
+    {
+      "name": "QSI International School of Phuket",
+      "shortName": "QSI Phuket",
+      "slug": "qsi-international-school-of-phuket",
+      "country": "Thailand",
+      "countrySlug": "thailand",
+      "countryCode": "TH",
+      "city": "Phuket",
+      "citySlug": "phuket",
+      "region": "Southern Thailand",
+      "curricula": [
+        "American"
+      ],
+      "ageRange": "3–18",
+      "language": "English",
+      "schoolType": "Not published by the school",
+      "ownership": "Not published by the school",
+      "accreditation": [
+        "Middle States Association"
+      ],
+      "website": "https://phuket.qsi.org/",
+      "sourceUrl": "https://phuket.qsi.org/",
+      "verifiedOn": "2026-09-27"
+    },
+    {
+      "name": "Oak Meadow International School Phuket",
+      "shortName": "Oak Meadow Phuket",
+      "slug": "oak-meadow-international-school-phuket",
+      "country": "Thailand",
+      "countrySlug": "thailand",
+      "countryCode": "TH",
+      "city": "Phuket",
+      "citySlug": "phuket",
+      "region": "Southern Thailand",
+      "curricula": [
+        "American-curriculum"
+      ],
+      "ageRange": "Not published by the school",
+      "language": "Not published by the school",
+      "schoolType": "Not published by the school",
+      "ownership": "Not published by the school",
+      "accreditation": [],
+      "website": "https://oakmeadow.ac.th/",
+      "sourceUrl": "https://oakmeadow.ac.th/",
+      "verifiedOn": "2026-09-27"
+    },
+    {
+      "name": "BCIS International School Phuket",
+      "shortName": "BCIS Phuket",
+      "slug": "bcis-international-school-phuket",
+      "country": "Thailand",
+      "countrySlug": "thailand",
+      "countryCode": "TH",
+      "city": "Phuket",
+      "citySlug": "phuket",
+      "region": "Southern Thailand",
+      "curricula": [
+        "Cambridge International Curriculum",
+        "French National Curriculum"
+      ],
+      "ageRange": "Not published by the school",
+      "language": "English, French",
+      "schoolType": "Not published by the school",
+      "ownership": "Not published by the school",
+      "accreditation": [
+        "AEFE"
+      ],
+      "website": "https://www.bcisphuket.ac.th/",
+      "sourceUrl": "https://www.bcisphuket.ac.th/contact-us",
+      "verifiedOn": "2026-12-02"
+    },
+    {
+      "name": "HEI Schools Phuket",
+      "shortName": "HEI Schools Phuket",
+      "slug": "hei-schools-phuket-international-school",
+      "country": "Thailand",
+      "countrySlug": "thailand",
+      "countryCode": "TH",
+      "city": "Phuket",
+      "citySlug": "phuket",
+      "region": "Southern Thailand",
+      "curricula": [
+        "Primary Years Programme (PYP)"
+      ],
+      "ageRange": "Not published by the school",
+      "language": "Not published by the school",
+      "schoolType": "Not published by the school",
+      "ownership": "Not published by the school",
+      "accreditation": [
+        "International Baccalaureate (IB)"
+      ],
+      "website": "https://phuket.heischools.com/",
+      "sourceUrl": "https://phuket.heischools.com/",
+      "verifiedOn": "2026-12-02"
+    },
+    {
+      "name": "Kinderville Nova International School",
+      "shortName": "Kinderville Nova",
+      "slug": "kinderville-nova-international-school",
+      "country": "Thailand",
+      "countrySlug": "thailand",
+      "countryCode": "TH",
+      "city": "Phuket",
+      "citySlug": "phuket",
+      "region": "Southern Thailand",
+      "curricula": [
+        "British",
+        "Russian"
+      ],
+      "ageRange": "2–11",
+      "language": "Russian, English",
+      "schoolType": "Not published by the school",
+      "ownership": "Not published by the school",
+      "accreditation": [],
+      "website": "https://kindervilleschool.com/",
+      "sourceUrl": "https://kindervilleschool.com/en/families/",
+      "verifiedOn": "2026-12-02"
+    },
+    {
+      "name": "Lighthouse International School Phuket",
+      "shortName": "Lighthouse Phuket",
+      "slug": "lighthouse-international-school-phuket",
+      "country": "Thailand",
+      "countrySlug": "thailand",
+      "countryCode": "TH",
+      "city": "Phuket",
+      "citySlug": "phuket",
+      "region": "Southern Thailand",
+      "curricula": [
+        "British National Curriculum",
+        "Alberta (Canadian) Curriculum"
+      ],
+      "ageRange": "1–18",
+      "language": "Not published by the school",
+      "schoolType": "Not published by the school",
+      "ownership": "Not published by the school",
+      "accreditation": [
+        "Cambridge International Education"
+      ],
+      "website": "https://lighthousephuket.com/",
+      "sourceUrl": "https://lighthousephuket.com/contact/",
+      "verifiedOn": "2026-12-02"
+    },
+    {
+      "name": "Ruamrudee International School Phuket",
+      "shortName": "RIS Phuket",
+      "slug": "ruamrudee-international-school-phuket",
+      "country": "Thailand",
+      "countrySlug": "thailand",
+      "countryCode": "TH",
+      "city": "Phuket",
+      "citySlug": "phuket",
+      "region": "Southern Thailand",
+      "curricula": [
+        "American curriculum"
+      ],
+      "ageRange": "2–17",
+      "language": "Not published by the school",
+      "schoolType": "Not published by the school",
+      "ownership": "Not published by the school",
+      "accreditation": [],
+      "website": "https://risphuket.ac.th/",
+      "sourceUrl": "https://risphuket.ac.th/",
+      "verifiedOn": "2026-12-02"
     },
     {
       "name": "Rugby School Thailand",

@@ -1,0 +1,20 @@
+{
+  "id": "th-phuket-kajonkiet-international-school-phuket",
+  "status": "unverified",
+  "fetch_log": "data/raw/thailand/kajonkiet-international-school-phuket/2026-09-27.fetch.json",
+  "output": "data/schools/thailand/kajonkiet-international-school-phuket.json",
+  "claims": [
+    { "path": "name", "value": "Kajonkiet International School Phuket", "source_url": "https://www.kisp.academy/", "retrieved_date": "2026-09-27", "evidence": "Kajonkiet International School Phuket" },
+    { "path": "location.country", "value": "Thailand", "source_url": "https://www.kisp.academy/contact/", "retrieved_date": "2026-09-27", "evidence": "125/1 Soi The Valley 1 Pra phuket Kaew Road Kathu, Phuket, 83120 Thailand" },
+    { "path": "location.city", "value": "Phuket", "source_url": "https://www.kisp.academy/contact/", "retrieved_date": "2026-09-27", "evidence": "125/1 Soi The Valley 1 Pra phuket Kaew Road Kathu, Phuket, 83120 Thailand" },
+    { "path": "location.district", "value": "Kathu", "source_url": "https://www.kisp.academy/contact/", "retrieved_date": "2026-09-27", "evidence": "125/1 Soi The Valley 1 Pra phuket Kaew Road Kathu, Phuket, 83120 Thailand" },
+    { "path": "location.address", "value": "125/1 Soi The Valley 1 Pra phuket Kaew Road Kathu, Phuket, 83120 Thailand", "source_url": "https://www.kisp.academy/contact/", "retrieved_date": "2026-09-27", "evidence": "125/1 Soi The Valley 1 Pra phuket Kaew Road Kathu, Phuket, 83120 Thailand" },
+    { "path": "curricula[0]", "value": "national curriculum for England", "source_url": "https://www.kisp.academy/curriculum/", "retrieved_date": "2026-09-27", "evidence": "Students at KIS follow the national curriculum for England, with all subjects taught in English." },
+    { "path": "age_range.min", "value": 2, "source_url": "https://www.kisp.academy/", "retrieved_date": "2026-09-27", "evidence": "children aged 2 to 18" },
+    { "path": "age_range.max", "value": 18, "source_url": "https://www.kisp.academy/", "retrieved_date": "2026-09-27", "evidence": "children aged 2 to 18" },
+    { "path": "languages.instruction[0]", "value": "English", "source_url": "https://www.kisp.academy/curriculum/", "retrieved_date": "2026-09-27", "evidence": "with all subjects taught in English" },
+    { "path": "contact.website", "value": "https://www.kisp.academy/" },
+    { "path": "contact.phone", "value": "+66 76 684445", "source_url": "https://www.kisp.academy/contact/", "retrieved_date": "2026-09-27", "evidence": "Tel: +66 76 684445" },
+    { "path": "contact.email", "value": "admissions@kisp.academy", "source_url": "https://www.kisp.academy/contact/", "retrieved_date": "2026-09-27", "evidence": "admissions@kisp.academy" }
+  ]
+}

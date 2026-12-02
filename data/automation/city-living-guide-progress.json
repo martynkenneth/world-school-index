@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-09-26",
+  "updated_at": "2026-12-03",
   "topic_rotation": [
     "living-in-the-city-orientation",
     "culture-and-etiquette",
@@ -121,6 +121,14 @@
       "country": "Singapore",
       "city": "Singapore",
       "city_slug": "singapore",
+      "completed_articles": [],
+      "unresolved_questions": [],
+      "next_recommended_topic": "living-in-the-city-orientation"
+    },
+    {
+      "country": "Thailand",
+      "city": "Phuket",
+      "city_slug": "phuket",
       "completed_articles": [],
       "unresolved_questions": [],
       "next_recommended_topic": "living-in-the-city-orientation"

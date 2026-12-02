@@ -1,0 +1,365 @@
+{
+  "id": "th-phuket-bcis-international-school-phuket",
+  "name": "BCIS International School Phuket",
+  "former_names": [],
+  "status": "unverified",
+  "location": {
+    "country": null,
+    "city": "Phuket",
+    "district": "Chalong",
+    "address": "28/89 Moo 4, T. Chalong, A. Muang Phuket, TH",
+    "lat": null,
+    "lng": null
+  },
+  "founded": null,
+  "school_type": null,
+  "curricula": [
+    "Cambridge International Curriculum",
+    "French National Curriculum"
+  ],
+  "age_range": {
+    "min": 2,
+    "max": null
+  },
+  "year_groups": [],
+  "accreditations": [
+    {
+      "body": "AEFE",
+      "status": "licensed",
+      "granted": null,
+      "expires": null
+    }
+  ],
+  "fees": {
+    "published": true,
+    "currency": "THB",
+    "academic_year": "2026-27",
+    "fee_basis": null,
+    "by_year_group": [
+      {
+        "label": "Nursery - Reception",
+        "tuition": "302,000"
+      },
+      {
+        "label": "Year 1 - Year 2",
+        "tuition": "362,000"
+      },
+      {
+        "label": "Year 3 - Year 6",
+        "tuition": "403,500"
+      },
+      {
+        "label": "Year 7 - 9",
+        "tuition": "488,000"
+      },
+      {
+        "label": "Year 10 - Year 11",
+        "tuition": "497,000"
+      },
+      {
+        "label": "Year 12 - Year 13",
+        "tuition": "502,500"
+      }
+    ],
+    "additional": {
+      "application": null,
+      "enrolment": null,
+      "capital_levy": null,
+      "bus": null,
+      "lunch": null,
+      "uniform": null
+    },
+    "sibling_discount": null,
+    "early_payment_discount": null,
+    "payment_plan": "Annual fee"
+  },
+  "enrolment": {
+    "nationalities_count": null,
+    "largest_nationality": null,
+    "largest_nationality_pct": null
+  },
+  "staffing": {
+    "avg_class_size": null,
+    "expat_teacher_pct": null
+  },
+  "languages": {
+    "instruction": [
+      "English",
+      "French"
+    ],
+    "offered": [],
+    "eal_provision": {
+      "offered": null,
+      "model": null,
+      "additional_cost": null
+    }
+  },
+  "outcomes": {
+    "ib_average": null,
+    "ib_year": null,
+    "igcse_a_star_a_pct": null,
+    "university_destinations": []
+  },
+  "admissions": {
+    "application_deadline": null,
+    "assessment_required": null,
+    "waitlist": null
+  },
+  "facilities": [],
+  "contact": {
+    "website": "https://www.bcisphuket.ac.th/",
+    "admissions_url": null,
+    "phone": "+66 76 606 204",
+    "email": "info@bcisphuket.ac.th"
+  },
+  "provenance": {
+    "name": {
+      "source_url": "https://www.bcisphuket.ac.th/contact-us",
+      "retrieved_date": "2026-12-02",
+      "evidence": "BCIS International School Phuket",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "location.city": {
+      "source_url": "https://www.bcisphuket.ac.th/contact-us",
+      "retrieved_date": "2026-12-02",
+      "evidence": "28/89 Moo 4, T. Chalong, A. Muang Phuket, TH",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "location.address": {
+      "source_url": "https://www.bcisphuket.ac.th/contact-us",
+      "retrieved_date": "2026-12-02",
+      "evidence": "28/89 Moo 4, T. Chalong, A. Muang Phuket, TH",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "location.district": {
+      "source_url": "https://www.bcisphuket.ac.th/contact-us",
+      "retrieved_date": "2026-12-02",
+      "evidence": "28/89 Moo 4, T. Chalong, A. Muang Phuket, TH",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "curricula[0]": {
+      "source_url": "https://www.bcisphuket.ac.th/admissions/tuition-fees",
+      "retrieved_date": "2026-12-02",
+      "evidence": "Cambridge International Curriculum",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "curricula[1]": {
+      "source_url": "https://www.bcisphuket.ac.th/faq",
+      "retrieved_date": "2026-12-02",
+      "evidence": "French National Curriculum",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "age_range.min": {
+      "source_url": "https://www.bcisphuket.ac.th/admissions/tuition-fees",
+      "retrieved_date": "2026-12-02",
+      "evidence": "Ages 2-5",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "age_range.max": {
+      "source_url": "https://www.bcisphuket.ac.th/faq",
+      "retrieved_date": "2026-12-02",
+      "evidence": "for students aged 2–18 years.",
+      "method": "conflict",
+      "conflict": true,
+      "candidates": [
+        {
+          "value": 18,
+          "source_url": "https://www.bcisphuket.ac.th/faq",
+          "retrieved_date": "2026-12-02",
+          "evidence": "for students aged 2–18 years."
+        },
+        {
+          "value": 19,
+          "source_url": "https://www.bcisphuket.ac.th/admissions/tuition-fees",
+          "retrieved_date": "2026-12-02",
+          "evidence": "Ages 16-19"
+        }
+      ]
+    },
+    "accreditations[0].body": {
+      "source_url": "https://www.bcisphuket.ac.th/learning-journey/french-secondary-school",
+      "retrieved_date": "2026-12-02",
+      "evidence": "fully AEFE-licensed French Programme",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "accreditations[0].status": {
+      "source_url": "https://www.bcisphuket.ac.th/learning-journey/french-secondary-school",
+      "retrieved_date": "2026-12-02",
+      "evidence": "fully AEFE-licensed French Programme",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "languages.instruction[0]": {
+      "source_url": "https://www.bcisphuket.ac.th/learning-journey",
+      "retrieved_date": "2026-12-02",
+      "evidence": "two internationally accredited pathways - English or French",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "languages.instruction[1]": {
+      "source_url": "https://www.bcisphuket.ac.th/learning-journey",
+      "retrieved_date": "2026-12-02",
+      "evidence": "two internationally accredited pathways - English or French",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "contact.email": {
+      "source_url": "https://www.bcisphuket.ac.th/contact-us",
+      "retrieved_date": "2026-12-02",
+      "evidence": "info@bcisphuket.ac.th",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "contact.phone": {
+      "source_url": "https://www.bcisphuket.ac.th/contact-us",
+      "retrieved_date": "2026-12-02",
+      "evidence": "+66 76 606 204",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.academic_year": {
+      "source_url": "https://www.bcisphuket.ac.th/admissions/tuition-fees",
+      "retrieved_date": "2026-12-02",
+      "evidence": "Tuition fees for 2026-27",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.currency": {
+      "source_url": "https://www.bcisphuket.ac.th/admissions/tuition-fees",
+      "retrieved_date": "2026-12-02",
+      "evidence": "Nursery - Reception 302,000 THB",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.payment_plan": {
+      "source_url": "https://www.bcisphuket.ac.th/admissions/tuition-fees",
+      "retrieved_date": "2026-12-02",
+      "evidence": "Year group Annual fee Term 1 Term 2 Term 3",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[0].label": {
+      "source_url": "https://www.bcisphuket.ac.th/admissions/tuition-fees",
+      "retrieved_date": "2026-12-02",
+      "evidence": "Nursery - Reception 302,000 THB",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[0].tuition": {
+      "source_url": "https://www.bcisphuket.ac.th/admissions/tuition-fees",
+      "retrieved_date": "2026-12-02",
+      "evidence": "Nursery - Reception 302,000 THB",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[1].label": {
+      "source_url": "https://www.bcisphuket.ac.th/admissions/tuition-fees",
+      "retrieved_date": "2026-12-02",
+      "evidence": "Year 1 - Year 2 362,000 THB",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[1].tuition": {
+      "source_url": "https://www.bcisphuket.ac.th/admissions/tuition-fees",
+      "retrieved_date": "2026-12-02",
+      "evidence": "Year 1 - Year 2 362,000 THB",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[2].label": {
+      "source_url": "https://www.bcisphuket.ac.th/admissions/tuition-fees",
+      "retrieved_date": "2026-12-02",
+      "evidence": "Year 3 - Year 6 403,500 THB",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[2].tuition": {
+      "source_url": "https://www.bcisphuket.ac.th/admissions/tuition-fees",
+      "retrieved_date": "2026-12-02",
+      "evidence": "Year 3 - Year 6 403,500 THB",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[3].label": {
+      "source_url": "https://www.bcisphuket.ac.th/admissions/tuition-fees",
+      "retrieved_date": "2026-12-02",
+      "evidence": "Year 7 - 9 488,000 THB",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[3].tuition": {
+      "source_url": "https://www.bcisphuket.ac.th/admissions/tuition-fees",
+      "retrieved_date": "2026-12-02",
+      "evidence": "Year 7 - 9 488,000 THB",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[4].label": {
+      "source_url": "https://www.bcisphuket.ac.th/admissions/tuition-fees",
+      "retrieved_date": "2026-12-02",
+      "evidence": "Year 10 - Year 11 497,000 THB",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[4].tuition": {
+      "source_url": "https://www.bcisphuket.ac.th/admissions/tuition-fees",
+      "retrieved_date": "2026-12-02",
+      "evidence": "Year 10 - Year 11 497,000 THB",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[5].label": {
+      "source_url": "https://www.bcisphuket.ac.th/admissions/tuition-fees",
+      "retrieved_date": "2026-12-02",
+      "evidence": "Year 12 - Year 13 502,500 THB",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[5].tuition": {
+      "source_url": "https://www.bcisphuket.ac.th/admissions/tuition-fees",
+      "retrieved_date": "2026-12-02",
+      "evidence": "Year 12 - Year 13 502,500 THB",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    }
+  },
+  "completeness_score": 8,
+  "indexable": true,
+  "last_verified": "2026-12-02"
+}

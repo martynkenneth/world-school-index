@@ -1,0 +1,18 @@
+{
+  "id": "th-phuket-buds-international-school-phuket",
+  "status": "unverified",
+  "fetch_log": "data/raw/thailand/buds-international-school-phuket/2026-09-27.fetch.json",
+  "output": "data/schools/thailand/buds-international-school-phuket.json",
+  "claims": [
+    { "path": "name", "value": "Buds International School Phuket", "source_url": "https://www.buds-phuket.com/", "retrieved_date": "2026-09-27", "evidence": "Buds International School Phuket" },
+    { "path": "location.city", "value": "Phuket", "source_url": "https://www.buds-phuket.com/contact-us/", "retrieved_date": "2026-09-27", "evidence": "4/6 Moo 2, Soi Palai 2, Chaofa east Rd, Chalong, Muang, Phuket 83130" },
+    { "path": "location.district", "value": "Chalong", "source_url": "https://www.buds-phuket.com/contact-us/", "retrieved_date": "2026-09-27", "evidence": "4/6 Moo 2, Soi Palai 2, Chaofa east Rd, Chalong, Muang, Phuket 83130" },
+    { "path": "location.address", "value": "4/6 Moo 2, Soi Palai 2, Chaofa east Rd, Chalong, Muang, Phuket 83130", "source_url": "https://www.buds-phuket.com/contact-us/", "retrieved_date": "2026-09-27", "evidence": "4/6 Moo 2, Soi Palai 2, Chaofa east Rd, Chalong, Muang, Phuket 83130" },
+    { "path": "curricula[0]", "value": "common core standard (American) curriculum", "source_url": "https://www.buds-phuket.com/", "retrieved_date": "2026-09-27", "evidence": "common core standard (American) curriculum" },
+    { "path": "year_groups[0]", "value": "Nursery", "source_url": "https://www.buds-phuket.com/", "retrieved_date": "2026-09-27", "evidence": "Primary, Kindergarten & Nursery at Buds" },
+    { "path": "year_groups[1]", "value": "Kindergarten", "source_url": "https://www.buds-phuket.com/", "retrieved_date": "2026-09-27", "evidence": "Primary, Kindergarten & Nursery at Buds" },
+    { "path": "year_groups[2]", "value": "Primary", "source_url": "https://www.buds-phuket.com/", "retrieved_date": "2026-09-27", "evidence": "Primary, Kindergarten & Nursery at Buds" },
+    { "path": "contact.website", "value": "https://www.buds-phuket.com/" },
+    { "path": "contact.phone", "value": "+66(0) 80 926 3265", "source_url": "https://www.buds-phuket.com/contact-us/", "retrieved_date": "2026-09-27", "evidence": "+66(0) 80 926 3265" }
+  ]
+}

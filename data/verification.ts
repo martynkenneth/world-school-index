@@ -75,6 +75,19 @@ import premInternationalSchoolChiangMai from "./schools/thailand/prem-internatio
 import singaporeInternationalSchoolChiangmai from "./schools/thailand/singapore-international-school-chiangmai.json";
 import unityConcordInternationalSchool from "./schools/thailand/unity-concord-international-school.json";
 import vareeChiangmaiInternationalSchool from "./schools/thailand/varee-chiangmai-international-school.json";
+import britishInternationalSchoolPhuket from "./schools/thailand/british-international-school-phuket.json";
+import uwcThailandInternationalSchool from "./schools/thailand/uwc-thailand-international-school.json";
+import kajonkietInternationalSchoolPhuket from "./schools/thailand/kajonkiet-international-school-phuket.json";
+import internationalSchoolOfPhuket from "./schools/thailand/international-school-of-phuket.json";
+import montessoriHousePhuketInternationalSchool from "./schools/thailand/montessori-house-phuket-international-school.json";
+import budsInternationalSchoolPhuket from "./schools/thailand/buds-international-school-phuket.json";
+import qsiInternationalSchoolOfPhuket from "./schools/thailand/qsi-international-school-of-phuket.json";
+import oakMeadowInternationalSchoolPhuket from "./schools/thailand/oak-meadow-international-school-phuket.json";
+import bcisInternationalSchoolPhuket from "./schools/thailand/bcis-international-school-phuket.json";
+import heiSchoolsPhuketInternationalSchool from "./schools/thailand/hei-schools-phuket-international-school.json";
+import kindervilleNovaInternationalSchool from "./schools/thailand/kinderville-nova-international-school.json";
+import lighthouseInternationalSchoolPhuket from "./schools/thailand/lighthouse-international-school-phuket.json";
+import ruamrudeeInternationalSchoolPhuket from "./schools/thailand/ruamrudee-international-school-phuket.json";
 
 type ProvenanceEntry = {
   conflict: boolean;
@@ -185,6 +198,19 @@ const strictRecords: Record<string, StrictSchoolRecord> = {
   "singapore-international-school-chiangmai": singaporeInternationalSchoolChiangmai as StrictSchoolRecord,
   "unity-concord-international-school": unityConcordInternationalSchool as StrictSchoolRecord,
   "varee-chiangmai-international-school": vareeChiangmaiInternationalSchool as StrictSchoolRecord,
+  "british-international-school-phuket": britishInternationalSchoolPhuket as StrictSchoolRecord,
+  "uwc-thailand-international-school": uwcThailandInternationalSchool as StrictSchoolRecord,
+  "kajonkiet-international-school-phuket": kajonkietInternationalSchoolPhuket as StrictSchoolRecord,
+  "international-school-of-phuket": internationalSchoolOfPhuket as StrictSchoolRecord,
+  "montessori-house-phuket-international-school": montessoriHousePhuketInternationalSchool as StrictSchoolRecord,
+  "buds-international-school-phuket": budsInternationalSchoolPhuket as StrictSchoolRecord,
+  "qsi-international-school-of-phuket": qsiInternationalSchoolOfPhuket as StrictSchoolRecord,
+  "oak-meadow-international-school-phuket": oakMeadowInternationalSchoolPhuket as StrictSchoolRecord,
+  "bcis-international-school-phuket": bcisInternationalSchoolPhuket as StrictSchoolRecord,
+  "hei-schools-phuket-international-school": heiSchoolsPhuketInternationalSchool as StrictSchoolRecord,
+  "kinderville-nova-international-school": kindervilleNovaInternationalSchool as StrictSchoolRecord,
+  "lighthouse-international-school-phuket": lighthouseInternationalSchoolPhuket as StrictSchoolRecord,
+  "ruamrudee-international-school-phuket": ruamrudeeInternationalSchoolPhuket as StrictSchoolRecord,
 };
 
 export function getStrictRecord(slug: string) {

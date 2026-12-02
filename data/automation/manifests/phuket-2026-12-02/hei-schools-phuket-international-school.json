@@ -1,0 +1,54 @@
+{
+  "id": "th-phuket-hei-schools-phuket-international-school",
+  "status": "unverified",
+  "fetch_log": "data/raw/thailand/hei-schools-phuket-international-school/2026-12-02.fetch.json",
+  "output": "data/schools/thailand/hei-schools-phuket-international-school.json",
+  "claims": [
+    {
+      "path": "contact.website",
+      "value": "https://phuket.heischools.com/"
+    },
+    {
+      "path": "name",
+      "value": "HEI Schools Phuket",
+      "source_url": "https://phuket.heischools.com/",
+      "retrieved_date": "2026-12-02",
+      "evidence": "HEI Schools Phuket"
+    },
+    {
+      "path": "location.country",
+      "value": "Thailand",
+      "source_url": "https://phuket.heischools.com/",
+      "retrieved_date": "2026-12-02",
+      "evidence": "in Phuket, Thailand"
+    },
+    {
+      "path": "location.city",
+      "value": "Phuket",
+      "source_url": "https://phuket.heischools.com/",
+      "retrieved_date": "2026-12-02",
+      "evidence": "in Phuket, Thailand"
+    },
+    {
+      "path": "curricula[0]",
+      "value": "Primary Years Programme (PYP)",
+      "source_url": "https://phuket.heischools.com/",
+      "retrieved_date": "2026-12-02",
+      "evidence": "International Baccalaureate (IB) Primary Years Programme (PYP)"
+    },
+    {
+      "path": "accreditations[0].body",
+      "value": "International Baccalaureate (IB)",
+      "source_url": "https://phuket.heischools.com/",
+      "retrieved_date": "2026-12-02",
+      "evidence": "International Baccalaureate (IB) Primary Years Programme (PYP)"
+    },
+    {
+      "path": "accreditations[0].status",
+      "value": "IB World School",
+      "source_url": "https://phuket.heischools.com/",
+      "retrieved_date": "2026-12-02",
+      "evidence": "proud to be an IB World School"
+    }
+  ]
+}

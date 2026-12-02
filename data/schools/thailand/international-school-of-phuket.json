@@ -1,0 +1,200 @@
+{
+  "id": "th-phuket-international-school-of-phuket",
+  "name": "International School of Phuket",
+  "former_names": [],
+  "status": "unverified",
+  "location": {
+    "country": null,
+    "city": "Phuket",
+    "district": "Rawai",
+    "address": "79/6 Moo 4, Soi Sermsuk, Viset Road, Rawai, Amphoe Muang, 83130 Phuket",
+    "lat": null,
+    "lng": null
+  },
+  "founded": null,
+  "school_type": null,
+  "curricula": [
+    "Cambridge Program based on the UK national curriculum"
+  ],
+  "age_range": {
+    "min": null,
+    "max": null
+  },
+  "year_groups": [],
+  "accreditations": [],
+  "fees": {
+    "published": true,
+    "currency": null,
+    "academic_year": null,
+    "fee_basis": null,
+    "by_year_group": [
+      {
+        "label": "Key Stage 1 (Year 1-2)",
+        "tuition": "174,600"
+      },
+      {
+        "label": "Key Stage 2 (Year 3-6)",
+        "tuition": "183,240"
+      },
+      {
+        "label": "Key Stage 3 (Year 7-9)",
+        "tuition": "197,820"
+      }
+    ],
+    "additional": {
+      "application": null,
+      "enrolment": null,
+      "capital_levy": null,
+      "bus": null,
+      "lunch": null,
+      "uniform": null
+    },
+    "sibling_discount": null,
+    "early_payment_discount": null
+  },
+  "enrolment": {
+    "nationalities_count": null,
+    "largest_nationality": null,
+    "largest_nationality_pct": null
+  },
+  "staffing": {
+    "avg_class_size": null,
+    "expat_teacher_pct": null
+  },
+  "languages": {
+    "instruction": [],
+    "offered": [],
+    "eal_provision": {
+      "offered": null,
+      "model": null,
+      "additional_cost": null
+    }
+  },
+  "outcomes": {
+    "ib_average": null,
+    "ib_year": null,
+    "igcse_a_star_a_pct": null,
+    "university_destinations": []
+  },
+  "admissions": {
+    "application_deadline": null,
+    "assessment_required": null,
+    "waitlist": null
+  },
+  "facilities": [],
+  "contact": {
+    "website": "https://ispphuket.com/",
+    "admissions_url": null,
+    "phone": "+66 (76) 383772",
+    "email": "info@internationalschoolphuket.com"
+  },
+  "provenance": {
+    "name": {
+      "source_url": "https://ispphuket.com/",
+      "retrieved_date": "2026-09-27",
+      "evidence": "International School of Phuket (ISP)",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "location.city": {
+      "source_url": "https://ispphuket.com/contact_us_eng",
+      "retrieved_date": "2026-09-27",
+      "evidence": "79/6 Moo 4, Soi Sermsuk, Viset Road, Rawai, Amphoe Muang, 83130 Phuket",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "location.district": {
+      "source_url": "https://ispphuket.com/contact_us_eng",
+      "retrieved_date": "2026-09-27",
+      "evidence": "79/6 Moo 4, Soi Sermsuk, Viset Road, Rawai, Amphoe Muang, 83130 Phuket",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "location.address": {
+      "source_url": "https://ispphuket.com/contact_us_eng",
+      "retrieved_date": "2026-09-27",
+      "evidence": "79/6 Moo 4, Soi Sermsuk, Viset Road, Rawai, Amphoe Muang, 83130 Phuket",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "curricula[0]": {
+      "source_url": "https://ispphuket.com/",
+      "retrieved_date": "2026-09-27",
+      "evidence": "we follow the Cambridge Program based on the UK national curriculum",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[0].label": {
+      "source_url": "https://ispphuket.com/",
+      "retrieved_date": "2026-09-27",
+      "evidence": "Key Stage 1 (Year 1-2) Monthly: THB 19,400",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[0].tuition": {
+      "source_url": "https://ispphuket.com/",
+      "retrieved_date": "2026-09-27",
+      "evidence": "Term 3: THB 36,860 Annually: THB 174,600",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[1].label": {
+      "source_url": "https://ispphuket.com/",
+      "retrieved_date": "2026-09-27",
+      "evidence": "Key Stage 2 (Year 3-6) Monthly: THB 20,360",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[1].tuition": {
+      "source_url": "https://ispphuket.com/",
+      "retrieved_date": "2026-09-27",
+      "evidence": "Term 3: THB 38,684 Annually: THB 183,240",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[2].label": {
+      "source_url": "https://ispphuket.com/",
+      "retrieved_date": "2026-09-27",
+      "evidence": "Key Stage 3 (Year 7-9) Monthly: THB 21,980",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[2].tuition": {
+      "source_url": "https://ispphuket.com/",
+      "retrieved_date": "2026-09-27",
+      "evidence": "Term 3: THB 41,762 Annually: THB 197,820",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "contact.phone": {
+      "source_url": "https://ispphuket.com/contact_us_eng",
+      "retrieved_date": "2026-09-27",
+      "evidence": "Main Office Number: +66 (76) 383772",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "contact.email": {
+      "source_url": "https://ispphuket.com/contact_us_eng",
+      "retrieved_date": "2026-09-27",
+      "evidence": "info@internationalschoolphuket.com",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    }
+  },
+  "completeness_score": 6,
+  "indexable": false,
+  "last_verified": "2026-09-27"
+}

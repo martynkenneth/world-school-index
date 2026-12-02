@@ -1,0 +1,262 @@
+{
+  "id": "th-phuket-british-international-school-phuket",
+  "name": "British International School, Phuket",
+  "former_names": [],
+  "status": "unverified",
+  "location": {
+    "country": "Thailand",
+    "city": "Phuket",
+    "district": null,
+    "address": "59 Moo 2, Thepkrasattri Road T. Koh Kaew, A. Muang Phuket 83000, Thailand",
+    "lat": null,
+    "lng": null
+  },
+  "founded": 1996,
+  "school_type": null,
+  "curricula": [
+    "IB Diploma Programme"
+  ],
+  "age_range": {
+    "min": 2,
+    "max": 18
+  },
+  "year_groups": [],
+  "accreditations": [],
+  "fees": {
+    "published": true,
+    "currency": null,
+    "academic_year": "2026-27",
+    "fee_basis": "year",
+    "by_year_group": [
+      {
+        "label": "Nursery",
+        "tuition": "489 000"
+      },
+      {
+        "label": "Reception",
+        "tuition": "489 000"
+      },
+      {
+        "label": "Year 7",
+        "tuition": "977 900"
+      },
+      {
+        "label": "Year 13",
+        "tuition": "960 200"
+      }
+    ],
+    "additional": {
+      "application": null,
+      "enrolment": null,
+      "capital_levy": null,
+      "bus": null,
+      "lunch": null,
+      "uniform": null
+    },
+    "sibling_discount": null,
+    "early_payment_discount": null
+  },
+  "enrolment": {
+    "nationalities_count": null,
+    "largest_nationality": null,
+    "largest_nationality_pct": null
+  },
+  "staffing": {
+    "avg_class_size": null,
+    "expat_teacher_pct": null
+  },
+  "languages": {
+    "instruction": [
+      "English"
+    ],
+    "offered": [],
+    "eal_provision": {
+      "offered": null,
+      "model": null,
+      "additional_cost": null
+    }
+  },
+  "outcomes": {
+    "ib_average": null,
+    "ib_year": null,
+    "igcse_a_star_a_pct": null,
+    "university_destinations": []
+  },
+  "admissions": {
+    "application_deadline": null,
+    "assessment_required": null,
+    "waitlist": null
+  },
+  "facilities": [],
+  "contact": {
+    "website": "https://www.bisphuket.ac.th/",
+    "admissions_url": null,
+    "phone": "+66 (0) 76 335 555",
+    "email": null
+  },
+  "provenance": {
+    "name": {
+      "source_url": "https://www.bisphuket.ac.th/",
+      "retrieved_date": "2026-09-27",
+      "evidence": "British International School, Phuket",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "location.country": {
+      "source_url": "https://www.bisphuket.ac.th/summer/contact-us/",
+      "retrieved_date": "2026-09-27",
+      "evidence": "Phuket 83000, Thailand",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "location.city": {
+      "source_url": "https://www.bisphuket.ac.th/summer/contact-us/",
+      "retrieved_date": "2026-09-27",
+      "evidence": "T. Koh Kaew, A. Muang Phuket 83000, Thailand",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "location.address": {
+      "source_url": "https://www.bisphuket.ac.th/summer/contact-us/",
+      "retrieved_date": "2026-09-27",
+      "evidence": "59 Moo 2, Thepkrasattri Road T. Koh Kaew, A. Muang Phuket 83000, Thailand",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "founded": {
+      "source_url": "https://www.bisphuket.ac.th/",
+      "retrieved_date": "2026-09-27",
+      "evidence": "established in 1996",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "curricula[0]": {
+      "source_url": "https://www.bisphuket.ac.th/",
+      "retrieved_date": "2026-09-27",
+      "evidence": "IB Diploma Programme",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "age_range.min": {
+      "source_url": "https://www.bisphuket.ac.th/",
+      "retrieved_date": "2026-09-27",
+      "evidence": "2-18 Student Ages",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "age_range.max": {
+      "source_url": "https://www.bisphuket.ac.th/",
+      "retrieved_date": "2026-09-27",
+      "evidence": "2-18 Student Ages",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.academic_year": {
+      "source_url": "https://www.bisphuket.ac.th/admissions/school-fees/",
+      "retrieved_date": "2026-09-27",
+      "evidence": "Tuition Fees (2026-27)",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.fee_basis": {
+      "source_url": "https://www.bisphuket.ac.th/admissions/school-fees/",
+      "retrieved_date": "2026-09-27",
+      "evidence": "All amounts given are for a full school year and are in Thai Baht.",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[0].label": {
+      "source_url": "https://www.bisphuket.ac.th/admissions/school-fees/",
+      "retrieved_date": "2026-09-27",
+      "evidence": "Nursery THB489 000",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[0].tuition": {
+      "source_url": "https://www.bisphuket.ac.th/admissions/school-fees/",
+      "retrieved_date": "2026-09-27",
+      "evidence": "Nursery THB489 000",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[1].label": {
+      "source_url": "https://www.bisphuket.ac.th/admissions/school-fees/",
+      "retrieved_date": "2026-09-27",
+      "evidence": "Reception THB489 000",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[1].tuition": {
+      "source_url": "https://www.bisphuket.ac.th/admissions/school-fees/",
+      "retrieved_date": "2026-09-27",
+      "evidence": "Reception THB489 000",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[2].label": {
+      "source_url": "https://www.bisphuket.ac.th/admissions/school-fees/",
+      "retrieved_date": "2026-09-27",
+      "evidence": "Year 7 THB977 900",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[2].tuition": {
+      "source_url": "https://www.bisphuket.ac.th/admissions/school-fees/",
+      "retrieved_date": "2026-09-27",
+      "evidence": "Year 7 THB977 900",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[3].label": {
+      "source_url": "https://www.bisphuket.ac.th/admissions/school-fees/",
+      "retrieved_date": "2026-09-27",
+      "evidence": "Year 13 THB960 200",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[3].tuition": {
+      "source_url": "https://www.bisphuket.ac.th/admissions/school-fees/",
+      "retrieved_date": "2026-09-27",
+      "evidence": "Year 13 THB960 200",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "languages.instruction[0]": {
+      "source_url": "https://www.bisphuket.ac.th/",
+      "retrieved_date": "2026-09-27",
+      "evidence": "British International School, Phuket is an English-medium, co-educational, day and boarding school",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "contact.phone": {
+      "source_url": "https://www.bisphuket.ac.th/summer/contact-us/",
+      "retrieved_date": "2026-09-27",
+      "evidence": "Telephone +66 (0) 76 335 555",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    }
+  },
+  "completeness_score": 8,
+  "indexable": true,
+  "last_verified": "2026-09-27"
+}

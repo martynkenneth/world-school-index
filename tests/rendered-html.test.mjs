@@ -164,11 +164,26 @@ test("ships the first source-checked Thailand collection", async () => {
   );
   const parsed = JSON.parse(dataExport);
   assert.equal(parsed.schemaVersion, "2.0");
-  assert.equal(parsed.recordCount, 53);
-  assert.equal(parsed.entities.schools.length, 53);
-  assert.equal(parsed.entities.campuses.length, 53);
-  assert.equal(parsed.entities.sources.length, 53);
-  assert.equal(parsed.entities.verifications.length, 53);
+  assert.equal(parsed.recordCount, parsed.records.length);
+  assert.equal(parsed.entities.schools.length, parsed.recordCount);
+  assert.equal(parsed.entities.campuses.length, parsed.recordCount);
+  assert.equal(parsed.entities.sources.length, parsed.recordCount);
+  assert.equal(parsed.entities.verifications.length, parsed.recordCount);
+});
+
+test("renders Phuket schools with their existing index gate", async () => {
+  const [bcis, kinderville, sitemap] = await Promise.all([
+    render("/schools/bcis-international-school-phuket"),
+    render("/schools/kinderville-nova-international-school"),
+    render("/sitemap.xml"),
+  ]);
+  assert.equal(bcis.status, 200);
+  assert.equal(kinderville.status, 200);
+  assert.match(await bcis.text(), /name="robots" content="index,\s*follow"/);
+  assert.match(await kinderville.text(), /name="robots" content="noindex,\s*follow"/);
+  const xml = await sitemap.text();
+  assert.match(xml, /\/schools\/bcis-international-school-phuket/);
+  assert.doesNotMatch(xml, /\/schools\/kinderville-nova-international-school/);
 });
 
 test("keeps the Vietnam country directory available", async () => {
@@ -194,7 +209,9 @@ test("renders the Thailand country directory and Thailand school records", async
 
   const countryHtml = await countryResponse.text();
   assert.match(countryHtml, /<title>International Schools in Thailand/);
-  assert.match(countryHtml, /38/);
+  const listedCount = countryHtml.match(/<strong>(\d+)<\/strong><span>school profiles<\/span>/)?.[1];
+  const thailandExport = JSON.parse(await readFile(new URL("../public/data/thailand-schools.json", import.meta.url), "utf8"));
+  assert.equal(Number(listedCount), thailandExport.recordCount);
   assert.match(countryHtml, /href="\/data\/thailand-schools\.json"/);
   assert.match(countryHtml, /Bangkok/);
   assert.match(countryHtml, /Chiang Mai/);

@@ -1,0 +1,174 @@
+{
+  "id": "th-phuket-uwc-thailand-international-school",
+  "name": "UWC Thailand International School",
+  "former_names": [],
+  "status": "unverified",
+  "location": {
+    "country": null,
+    "city": "Phuket",
+    "district": "Thalang",
+    "address": "115/15 Moo 7, Thepkasattri, Thalang, Phuket 83110",
+    "lat": null,
+    "lng": null
+  },
+  "founded": null,
+  "school_type": "non-profit",
+  "curricula": [
+    "International Baccalaureate (IB) continuum"
+  ],
+  "age_range": {
+    "min": null,
+    "max": null
+  },
+  "year_groups": [
+    "Pre-Kindergarten",
+    "Grade 12"
+  ],
+  "accreditations": [],
+  "fees": {
+    "published": false,
+    "currency": null,
+    "academic_year": null,
+    "fee_basis": null,
+    "by_year_group": [],
+    "additional": {
+      "application": null,
+      "enrolment": null,
+      "capital_levy": null,
+      "bus": null,
+      "lunch": null,
+      "uniform": null
+    },
+    "sibling_discount": null,
+    "early_payment_discount": null
+  },
+  "enrolment": {
+    "nationalities_count": null,
+    "largest_nationality": null,
+    "largest_nationality_pct": null
+  },
+  "staffing": {
+    "avg_class_size": "18",
+    "expat_teacher_pct": null
+  },
+  "languages": {
+    "instruction": [],
+    "offered": [],
+    "eal_provision": {
+      "offered": null,
+      "model": null,
+      "additional_cost": null
+    }
+  },
+  "outcomes": {
+    "ib_average": null,
+    "ib_year": null,
+    "igcse_a_star_a_pct": null,
+    "university_destinations": []
+  },
+  "admissions": {
+    "application_deadline": null,
+    "assessment_required": null,
+    "waitlist": null
+  },
+  "facilities": [],
+  "contact": {
+    "website": "https://www.uwcthailand.ac.th/",
+    "admissions_url": null,
+    "phone": "+66 (0) 76 540 871",
+    "email": "info@uwcthailand.ac.th"
+  },
+  "provenance": {
+    "name": {
+      "source_url": "https://www.uwcthailand.ac.th/admissions",
+      "retrieved_date": "2026-09-27",
+      "evidence": "Admissions - UWC Thailand International School Phuket",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "location.city": {
+      "source_url": "https://www.uwcthailand.ac.th/",
+      "retrieved_date": "2026-09-27",
+      "evidence": "Address : 115/15 Moo 7, Thepkasattri, Thalang, Phuket 83110",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "location.district": {
+      "source_url": "https://www.uwcthailand.ac.th/",
+      "retrieved_date": "2026-09-27",
+      "evidence": "Address : 115/15 Moo 7, Thepkasattri, Thalang, Phuket 83110",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "location.address": {
+      "source_url": "https://www.uwcthailand.ac.th/",
+      "retrieved_date": "2026-09-27",
+      "evidence": "Address : 115/15 Moo 7, Thepkasattri, Thalang, Phuket 83110",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "school_type": {
+      "source_url": "https://www.uwcthailand.ac.th/",
+      "retrieved_date": "2026-09-27",
+      "evidence": "UWC Thailand, a non-profit international school on the beautiful island of Phuket",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "curricula[0]": {
+      "source_url": "https://www.uwcthailand.ac.th/",
+      "retrieved_date": "2026-09-27",
+      "evidence": "International Baccalaureate (IB) continuum education from Pre-Kindergarten to Grade 12",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "year_groups[0]": {
+      "source_url": "https://www.uwcthailand.ac.th/",
+      "retrieved_date": "2026-09-27",
+      "evidence": "from Pre-Kindergarten to Grade 12",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "year_groups[1]": {
+      "source_url": "https://www.uwcthailand.ac.th/",
+      "retrieved_date": "2026-09-27",
+      "evidence": "from Pre-Kindergarten to Grade 12",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "staffing.avg_class_size": {
+      "source_url": "https://www.uwcthailand.ac.th/",
+      "retrieved_date": "2026-09-27",
+      "evidence": "18 Average Class Size",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "contact.phone": {
+      "source_url": "https://www.uwcthailand.ac.th/",
+      "retrieved_date": "2026-09-27",
+      "evidence": "Telephone : +66 (0) 76 540 871",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "contact.email": {
+      "source_url": "https://www.uwcthailand.ac.th/",
+      "retrieved_date": "2026-09-27",
+      "evidence": "Email : info@uwcthailand.ac.th",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    }
+  },
+  "completeness_score": 5,
+  "indexable": false,
+  "last_verified": "2026-09-27"
+}

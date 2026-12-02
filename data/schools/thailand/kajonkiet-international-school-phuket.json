@@ -1,0 +1,173 @@
+{
+  "id": "th-phuket-kajonkiet-international-school-phuket",
+  "name": "Kajonkiet International School Phuket",
+  "former_names": [],
+  "status": "unverified",
+  "location": {
+    "country": "Thailand",
+    "city": "Phuket",
+    "district": "Kathu",
+    "address": "125/1 Soi The Valley 1 Pra phuket Kaew Road Kathu, Phuket, 83120 Thailand",
+    "lat": null,
+    "lng": null
+  },
+  "founded": null,
+  "school_type": null,
+  "curricula": [
+    "national curriculum for England"
+  ],
+  "age_range": {
+    "min": 2,
+    "max": 18
+  },
+  "year_groups": [],
+  "accreditations": [],
+  "fees": {
+    "published": false,
+    "currency": null,
+    "academic_year": null,
+    "fee_basis": null,
+    "by_year_group": [],
+    "additional": {
+      "application": null,
+      "enrolment": null,
+      "capital_levy": null,
+      "bus": null,
+      "lunch": null,
+      "uniform": null
+    },
+    "sibling_discount": null,
+    "early_payment_discount": null
+  },
+  "enrolment": {
+    "nationalities_count": null,
+    "largest_nationality": null,
+    "largest_nationality_pct": null
+  },
+  "staffing": {
+    "avg_class_size": null,
+    "expat_teacher_pct": null
+  },
+  "languages": {
+    "instruction": [
+      "English"
+    ],
+    "offered": [],
+    "eal_provision": {
+      "offered": null,
+      "model": null,
+      "additional_cost": null
+    }
+  },
+  "outcomes": {
+    "ib_average": null,
+    "ib_year": null,
+    "igcse_a_star_a_pct": null,
+    "university_destinations": []
+  },
+  "admissions": {
+    "application_deadline": null,
+    "assessment_required": null,
+    "waitlist": null
+  },
+  "facilities": [],
+  "contact": {
+    "website": "https://www.kisp.academy/",
+    "admissions_url": null,
+    "phone": "+66 76 684445",
+    "email": "admissions@kisp.academy"
+  },
+  "provenance": {
+    "name": {
+      "source_url": "https://www.kisp.academy/",
+      "retrieved_date": "2026-09-27",
+      "evidence": "Kajonkiet International School Phuket",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "location.country": {
+      "source_url": "https://www.kisp.academy/contact/",
+      "retrieved_date": "2026-09-27",
+      "evidence": "125/1 Soi The Valley 1 Pra phuket Kaew Road Kathu, Phuket, 83120 Thailand",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "location.city": {
+      "source_url": "https://www.kisp.academy/contact/",
+      "retrieved_date": "2026-09-27",
+      "evidence": "125/1 Soi The Valley 1 Pra phuket Kaew Road Kathu, Phuket, 83120 Thailand",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "location.district": {
+      "source_url": "https://www.kisp.academy/contact/",
+      "retrieved_date": "2026-09-27",
+      "evidence": "125/1 Soi The Valley 1 Pra phuket Kaew Road Kathu, Phuket, 83120 Thailand",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "location.address": {
+      "source_url": "https://www.kisp.academy/contact/",
+      "retrieved_date": "2026-09-27",
+      "evidence": "125/1 Soi The Valley 1 Pra phuket Kaew Road Kathu, Phuket, 83120 Thailand",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "curricula[0]": {
+      "source_url": "https://www.kisp.academy/curriculum/",
+      "retrieved_date": "2026-09-27",
+      "evidence": "Students at KIS follow the national curriculum for England, with all subjects taught in English.",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "age_range.min": {
+      "source_url": "https://www.kisp.academy/",
+      "retrieved_date": "2026-09-27",
+      "evidence": "children aged 2 to 18",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "age_range.max": {
+      "source_url": "https://www.kisp.academy/",
+      "retrieved_date": "2026-09-27",
+      "evidence": "children aged 2 to 18",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "languages.instruction[0]": {
+      "source_url": "https://www.kisp.academy/curriculum/",
+      "retrieved_date": "2026-09-27",
+      "evidence": "with all subjects taught in English",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "contact.phone": {
+      "source_url": "https://www.kisp.academy/contact/",
+      "retrieved_date": "2026-09-27",
+      "evidence": "Tel: +66 76 684445",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "contact.email": {
+      "source_url": "https://www.kisp.academy/contact/",
+      "retrieved_date": "2026-09-27",
+      "evidence": "admissions@kisp.academy",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    }
+  },
+  "completeness_score": 7,
+  "indexable": false,
+  "last_verified": "2026-09-27"
+}

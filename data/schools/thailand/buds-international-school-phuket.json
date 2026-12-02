@@ -1,0 +1,159 @@
+{
+  "id": "th-phuket-buds-international-school-phuket",
+  "name": "Buds International School Phuket",
+  "former_names": [],
+  "status": "unverified",
+  "location": {
+    "country": null,
+    "city": "Phuket",
+    "district": "Chalong",
+    "address": "4/6 Moo 2, Soi Palai 2, Chaofa east Rd, Chalong, Muang, Phuket 83130",
+    "lat": null,
+    "lng": null
+  },
+  "founded": null,
+  "school_type": null,
+  "curricula": [
+    "common core standard (American) curriculum"
+  ],
+  "age_range": {
+    "min": null,
+    "max": null
+  },
+  "year_groups": [
+    "Nursery",
+    "Kindergarten",
+    "Primary"
+  ],
+  "accreditations": [],
+  "fees": {
+    "published": false,
+    "currency": null,
+    "academic_year": null,
+    "fee_basis": null,
+    "by_year_group": [],
+    "additional": {
+      "application": null,
+      "enrolment": null,
+      "capital_levy": null,
+      "bus": null,
+      "lunch": null,
+      "uniform": null
+    },
+    "sibling_discount": null,
+    "early_payment_discount": null
+  },
+  "enrolment": {
+    "nationalities_count": null,
+    "largest_nationality": null,
+    "largest_nationality_pct": null
+  },
+  "staffing": {
+    "avg_class_size": null,
+    "expat_teacher_pct": null
+  },
+  "languages": {
+    "instruction": [],
+    "offered": [],
+    "eal_provision": {
+      "offered": null,
+      "model": null,
+      "additional_cost": null
+    }
+  },
+  "outcomes": {
+    "ib_average": null,
+    "ib_year": null,
+    "igcse_a_star_a_pct": null,
+    "university_destinations": []
+  },
+  "admissions": {
+    "application_deadline": null,
+    "assessment_required": null,
+    "waitlist": null
+  },
+  "facilities": [],
+  "contact": {
+    "website": "https://www.buds-phuket.com/",
+    "admissions_url": null,
+    "phone": "+66(0) 80 926 3265",
+    "email": null
+  },
+  "provenance": {
+    "name": {
+      "source_url": "https://www.buds-phuket.com/",
+      "retrieved_date": "2026-09-27",
+      "evidence": "Buds International School Phuket",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "location.city": {
+      "source_url": "https://www.buds-phuket.com/contact-us/",
+      "retrieved_date": "2026-09-27",
+      "evidence": "4/6 Moo 2, Soi Palai 2, Chaofa east Rd, Chalong, Muang, Phuket 83130",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "location.district": {
+      "source_url": "https://www.buds-phuket.com/contact-us/",
+      "retrieved_date": "2026-09-27",
+      "evidence": "4/6 Moo 2, Soi Palai 2, Chaofa east Rd, Chalong, Muang, Phuket 83130",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "location.address": {
+      "source_url": "https://www.buds-phuket.com/contact-us/",
+      "retrieved_date": "2026-09-27",
+      "evidence": "4/6 Moo 2, Soi Palai 2, Chaofa east Rd, Chalong, Muang, Phuket 83130",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "curricula[0]": {
+      "source_url": "https://www.buds-phuket.com/",
+      "retrieved_date": "2026-09-27",
+      "evidence": "common core standard (American) curriculum",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "year_groups[0]": {
+      "source_url": "https://www.buds-phuket.com/",
+      "retrieved_date": "2026-09-27",
+      "evidence": "Primary, Kindergarten & Nursery at Buds",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "year_groups[1]": {
+      "source_url": "https://www.buds-phuket.com/",
+      "retrieved_date": "2026-09-27",
+      "evidence": "Primary, Kindergarten & Nursery at Buds",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "year_groups[2]": {
+      "source_url": "https://www.buds-phuket.com/",
+      "retrieved_date": "2026-09-27",
+      "evidence": "Primary, Kindergarten & Nursery at Buds",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "contact.phone": {
+      "source_url": "https://www.buds-phuket.com/contact-us/",
+      "retrieved_date": "2026-09-27",
+      "evidence": "+66(0) 80 926 3265",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    }
+  },
+  "completeness_score": 5,
+  "indexable": false,
+  "last_verified": "2026-09-27"
+}
