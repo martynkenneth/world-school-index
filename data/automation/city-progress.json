@@ -501,9 +501,9 @@
       "country": "Singapore",
       "city": "Singapore",
       "city_slug": "singapore",
-      "status": "in_progress",
+      "status": "complete",
       "schools_discovered": 19,
-      "schools_processed": 17,
+      "schools_processed": 19,
       "school_ids": [
         "school:sg:uwc-south-east-asia",
         "school:sg:singapore-american-school",
@@ -521,7 +521,9 @@
         "school:sg:astor-international-school",
         "school:sg:xcl-world-academy",
         "school:sg:gess-international-school",
-        "school:sg:chatsworth-international-school"
+        "school:sg:chatsworth-international-school",
+        "school:sg:nps-international-school",
+        "school:sg:dover-court-international-school"
       ],
       "school_results": [
         {
@@ -777,6 +779,40 @@
             "fees.by_year_group",
             "languages.instruction"
           ]
+        },
+        {
+          "school_id": "school:sg:nps-international-school",
+          "result": "crawl_blocked_no_record_added",
+          "completeness_score": 0,
+          "indexable": false,
+          "unresolved_fields": [
+            "name",
+            "location.city",
+            "location.address",
+            "curricula",
+            "age_range",
+            "accreditations",
+            "fees.by_year_group",
+            "languages.instruction",
+            "contact.website"
+          ]
+        },
+        {
+          "school_id": "school:sg:dover-court-international-school",
+          "result": "crawl_blocked_no_record_added",
+          "completeness_score": 0,
+          "indexable": false,
+          "unresolved_fields": [
+            "name",
+            "location.city",
+            "location.address",
+            "curricula",
+            "age_range",
+            "accreditations",
+            "fees.by_year_group",
+            "languages.instruction",
+            "contact.website"
+          ]
         }
       ],
       "source_urls": [
@@ -802,36 +838,29 @@
         "https://www.astor.edu.sg/",
         "https://www.xwa.edu.sg/",
         "https://www.gess.edu.sg/",
-        "https://www.chatsworth.com.sg/"
+        "https://www.chatsworth.com.sg/",
+        "https://www.npsinternational.edu.sg/",
+        "https://www.dovercourt.edu.sg/"
       ],
-      "last_run_date": "2026-10-03",
+      "last_run_date": "2026-12-04",
       "unresolved_conflicts": [],
       "source_access_blocks": [
         {
           "school_id": "school:sg:nps-international-school",
           "source_url": "https://www.npsinternational.edu.sg/",
-          "reason": "robots.txt fetch failed; crawler failed closed and no record was added."
+          "reason": "The 2026-12-04 robots.txt retry failed at the network fetch; the crawler failed closed and no record was added."
         },
         {
           "school_id": "school:sg:dover-court-international-school",
           "source_url": "https://www.dovercourt.edu.sg/",
-          "reason": "robots.txt returned HTTP 308; crawler failed closed and no record was added."
+          "reason": "The 2026-12-04 robots.txt retry returned HTTP 308; the crawler failed closed and no record was added."
         }
       ],
-      "pending_candidates": [
-        {
-          "name": "NPS International School",
-          "source_url": "https://www.npsinternational.edu.sg/"
-        },
-        {
-          "name": "Dover Court International School",
-          "source_url": "https://www.dovercourt.edu.sg/"
-        }
-      ],
+      "pending_candidates": [],
       "sheet_claims_ready": 0,
       "sheet_claims_imported": 0,
       "sheet_claims_blocked": 0,
-      "next_action": "Continue Singapore: verify addresses, curricula, age ranges, accreditation, fees, and language of instruction for the nine new provisional profiles; retry the two blocked candidate homepages only if their robots access can be resolved."
+      "next_action": "Select the next incomplete city in remaining Southeast Asia; retain the two Singapore crawl blocks and the provisional-profile evidence gaps in the manual verification backlog."
     },
     {
       "country": "Thailand",
