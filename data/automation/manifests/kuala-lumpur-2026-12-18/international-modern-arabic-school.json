@@ -1,0 +1,47 @@
+{
+  "id": "my-kuala-lumpur-international-modern-arabic-school",
+  "status": "active",
+  "fetch_log": "data/raw/malaysia/international-modern-arabic-school/2026-12-18.fetch.json",
+  "output": "data/schools/malaysia/international-modern-arabic-school.json",
+  "claims": [
+    {
+      "path": "contact.website",
+      "value": "https://kl.imas.edu.my/"
+    },
+    {
+      "path": "name",
+      "value": "IMAS Kuala Lumpur",
+      "source_url": "https://imas.edu.my/",
+      "retrieved_date": "2026-12-18",
+      "evidence": "Choose branch IMAS Kuala Lumpur Kindergarten to A Levels"
+    },
+    {
+      "path": "location.city",
+      "value": "Kuala Lumpur",
+      "source_url": "https://imas.edu.my/",
+      "retrieved_date": "2026-12-18",
+      "evidence": "Located in the heart of Kuala Lumpur, IMAS Kuala Lumpur"
+    },
+    {
+      "path": "curricula[0]",
+      "value": "Cambridge A Levels",
+      "source_url": "https://imas.edu.my/",
+      "retrieved_date": "2026-12-18",
+      "evidence": "Kindergarten, Primary, and Secondary to Cambridge A Levels."
+    },
+    {
+      "path": "languages.instruction[0]",
+      "value": "Arabic",
+      "source_url": "https://imas.edu.my/",
+      "retrieved_date": "2026-12-18",
+      "evidence": "bilingual Arabic & English education in Kuala Lumpur and Putrajaya"
+    },
+    {
+      "path": "languages.instruction[1]",
+      "value": "English",
+      "source_url": "https://imas.edu.my/",
+      "retrieved_date": "2026-12-18",
+      "evidence": "bilingual Arabic & English education in Kuala Lumpur and Putrajaya"
+    }
+  ]
+}

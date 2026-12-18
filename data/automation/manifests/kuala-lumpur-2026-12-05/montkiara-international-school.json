@@ -1,0 +1,17 @@
+{
+  "id": "my-kuala-lumpur-montkiara-international-school",
+  "status": "active",
+  "fetch_log": "data/raw/malaysia/montkiara-international-school/2026-12-05.fetch.json",
+  "output": "data/schools/malaysia/montkiara-international-school.json",
+  "claims": [
+    {"path":"contact.website","value":"https://www.mkis.edu.my/"},
+    {"path":"name","value":"Mont'Kiara International School","source_url":"https://www.mkis.edu.my/","retrieved_date":"2026-12-05","evidence":"Mont'Kiara International School empowers and prepares students"},
+    {"path":"location.country","value":"Malaysia","source_url":"https://www.mkis.edu.my/","retrieved_date":"2026-12-05","evidence":"one of the top international schools in Malaysia"},
+    {"path":"location.city","value":"Kuala Lumpur","source_url":"https://www.mkis.edu.my/","retrieved_date":"2026-12-05","evidence":"22 Jalan Kiara, Mont'Kiara, 50480 Kuala Lumpur, Malaysia."},
+    {"path":"location.address","value":"22 Jalan Kiara, Mont'Kiara, 50480 Kuala Lumpur, Malaysia.","source_url":"https://www.mkis.edu.my/","retrieved_date":"2026-12-05","evidence":"22 Jalan Kiara, Mont'Kiara, 50480 Kuala Lumpur, Malaysia."},
+    {"path":"curricula[0]","value":"International Baccalaureate (IB)","source_url":"https://www.mkis.edu.my/","retrieved_date":"2026-12-05","evidence":"An authorized International Baccalaureate (IB) World School since 2000"},
+    {"path":"accreditations[0].body","value":"International Baccalaureate (IB)","source_url":"https://www.mkis.edu.my/","retrieved_date":"2026-12-05","evidence":"An authorized International Baccalaureate (IB) World School since 2000"},
+    {"path":"accreditations[0].status","value":"authorized","source_url":"https://www.mkis.edu.my/","retrieved_date":"2026-12-05","evidence":"An authorized International Baccalaureate (IB) World School since 2000"},
+    {"path":"contact.phone","value":"+603-7800 0099","source_url":"https://www.mkis.edu.my/","retrieved_date":"2026-12-05","evidence":"+603-7800 0099"}
+  ]
+}

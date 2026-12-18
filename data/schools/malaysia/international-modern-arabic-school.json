@@ -1,0 +1,126 @@
+{
+  "id": "my-kuala-lumpur-international-modern-arabic-school",
+  "name": "IMAS Kuala Lumpur",
+  "former_names": [],
+  "status": "active",
+  "location": {
+    "country": null,
+    "city": "Kuala Lumpur",
+    "district": null,
+    "address": null,
+    "lat": null,
+    "lng": null
+  },
+  "founded": null,
+  "school_type": null,
+  "curricula": [
+    "Cambridge A Levels"
+  ],
+  "age_range": {
+    "min": null,
+    "max": null
+  },
+  "year_groups": [],
+  "accreditations": [],
+  "fees": {
+    "published": false,
+    "currency": null,
+    "academic_year": null,
+    "fee_basis": null,
+    "by_year_group": [],
+    "additional": {
+      "application": null,
+      "enrolment": null,
+      "capital_levy": null,
+      "bus": null,
+      "lunch": null,
+      "uniform": null
+    },
+    "sibling_discount": null,
+    "early_payment_discount": null
+  },
+  "enrolment": {
+    "nationalities_count": null,
+    "largest_nationality": null,
+    "largest_nationality_pct": null
+  },
+  "staffing": {
+    "avg_class_size": null,
+    "expat_teacher_pct": null
+  },
+  "languages": {
+    "instruction": [
+      "Arabic",
+      "English"
+    ],
+    "offered": [],
+    "eal_provision": {
+      "offered": null,
+      "model": null,
+      "additional_cost": null
+    }
+  },
+  "outcomes": {
+    "ib_average": null,
+    "ib_year": null,
+    "igcse_a_star_a_pct": null,
+    "university_destinations": []
+  },
+  "admissions": {
+    "application_deadline": null,
+    "assessment_required": null,
+    "waitlist": null
+  },
+  "facilities": [],
+  "contact": {
+    "website": "https://kl.imas.edu.my/",
+    "admissions_url": null,
+    "phone": null,
+    "email": null
+  },
+  "provenance": {
+    "name": {
+      "source_url": "https://imas.edu.my/",
+      "retrieved_date": "2026-12-18",
+      "evidence": "Choose branch IMAS Kuala Lumpur Kindergarten to A Levels",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "location.city": {
+      "source_url": "https://imas.edu.my/",
+      "retrieved_date": "2026-12-18",
+      "evidence": "Located in the heart of Kuala Lumpur, IMAS Kuala Lumpur",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "curricula[0]": {
+      "source_url": "https://imas.edu.my/",
+      "retrieved_date": "2026-12-18",
+      "evidence": "Kindergarten, Primary, and Secondary to Cambridge A Levels.",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "languages.instruction[0]": {
+      "source_url": "https://imas.edu.my/",
+      "retrieved_date": "2026-12-18",
+      "evidence": "bilingual Arabic & English education in Kuala Lumpur and Putrajaya",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "languages.instruction[1]": {
+      "source_url": "https://imas.edu.my/",
+      "retrieved_date": "2026-12-18",
+      "evidence": "bilingual Arabic & English education in Kuala Lumpur and Putrajaya",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    }
+  },
+  "completeness_score": 5,
+  "indexable": false,
+  "last_verified": "2026-12-18"
+}

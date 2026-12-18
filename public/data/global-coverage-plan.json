@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedOn": "2026-10-02",
+  "generatedOn": "2026-12-18",
   "countries": [
     {
       "name": "Vietnam",
@@ -37,9 +37,9 @@
       "slug": "malaysia",
       "code": "MY",
       "region": "Southeast Asia",
-      "stage": "queued",
-      "stageLabel": "Queued",
-      "nextStep": "Prepare source registry and city coverage map.",
+      "stage": "published",
+      "stageLabel": "Published · initial collection",
+      "nextStep": "Expand the city coverage map starting with Penang and revisit Kuala Lumpur evidence gaps.",
       "wave": 2
     },
     {

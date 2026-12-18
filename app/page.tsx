@@ -29,12 +29,13 @@ export default function Home() {
             <h1>Find the right international school, anywhere.</h1>
             <p className="hero-copy">
               A source-led directory of international schools, built carefully country by
-              country. Vietnam, Thailand, and Singapore are now live.
+              country. Vietnam, Thailand, Singapore, and Malaysia are now live.
             </p>
             <div className="hero-actions">
               <Link className="button primary" href="/countries/singapore">Explore Singapore</Link>
               <Link className="button ghost" href="/countries/thailand">Explore Thailand</Link>
               <Link className="button ghost" href="/countries/vietnam">Explore Vietnam</Link>
+              <Link className="button ghost" href="/countries/malaysia">Explore Malaysia</Link>
               <Link className="button ghost" href="/about">How we verify</Link>
             </div>
           </div>
@@ -44,7 +45,7 @@ export default function Home() {
             <strong>{schools.length}</strong>
             <p>official-source-linked profiles across {totalCities} cities in {countries.length} countries</p>
             <div className="coverage-progress"><span /></div>
-            <small>Vietnam + Thailand + Singapore · Collections expanding</small>
+            <small>Vietnam + Thailand + Singapore + Malaysia · Collections expanding</small>
           </div>
         </div>
       </section>
@@ -53,7 +54,7 @@ export default function Home() {
         <div className="section-heading split-heading">
           <div>
             <span className="eyebrow">Global coverage roadmap</span>
-            <h2>Vietnam, Thailand, and Singapore live. Southeast Asia next.</h2>
+            <h2>Vietnam, Thailand, Singapore, and Malaysia live. Southeast Asia expanding.</h2>
           </div>
           <p>
             Every country moves through the same research, verification, and publication

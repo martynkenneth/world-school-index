@@ -1,0 +1,16 @@
+{
+  "id": "my-kuala-lumpur-st-johns-international-secondary-school",
+  "status": "active",
+  "fetch_log": "data/raw/malaysia/st-johns-international-school/2026-12-05.fetch.json",
+  "output": "data/schools/malaysia/st-johns-international-secondary-school.json",
+  "claims": [
+    {"path":"contact.website","value":"https://sjis.edu.my/"},
+    {"path":"name","value":"St. John’s International Secondary School","source_url":"https://sjis.edu.my/get-in-touch/","retrieved_date":"2026-12-05","evidence":"St. John’s International Secondary School"},
+    {"path":"location.country","value":"Malaysia","source_url":"https://sjis.edu.my/get-in-touch/","retrieved_date":"2026-12-05","evidence":"50250 Kuala Lumpur, Malaysia"},
+    {"path":"location.city","value":"Kuala Lumpur","source_url":"https://sjis.edu.my/get-in-touch/","retrieved_date":"2026-12-05","evidence":"50250 Kuala Lumpur, Malaysia"},
+    {"path":"location.address","value":"1st Floor, Ming Building, 50250 Kuala Lumpur, Malaysia","source_url":"https://sjis.edu.my/get-in-touch/","retrieved_date":"2026-12-05","evidence":"1st Floor, Ming Building, 50250 Kuala Lumpur, Malaysia"},
+    {"path":"curricula[0]","value":"IGCSE","source_url":"https://sjis.edu.my/","retrieved_date":"2026-12-05","evidence":"Secondary IGCSE A-Level"},
+    {"path":"curricula[1]","value":"A-Level","source_url":"https://sjis.edu.my/","retrieved_date":"2026-12-05","evidence":"Secondary IGCSE A-Level"},
+    {"path":"contact.phone","value":"03 2022 4881","source_url":"https://sjis.edu.my/get-in-touch/","retrieved_date":"2026-12-05","evidence":"03 2022 4881"}
+  ]
+}

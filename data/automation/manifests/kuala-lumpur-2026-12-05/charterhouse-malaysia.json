@@ -1,0 +1,19 @@
+{
+  "id": "my-kuala-lumpur-charterhouse-malaysia",
+  "status": "active",
+  "fetch_log": "data/raw/malaysia/charterhouse-malaysia/2026-12-05.fetch.json",
+  "output": "data/schools/malaysia/charterhouse-malaysia.json",
+  "claims": [
+    {"path":"contact.website","value":"https://www.charterhouse-htms.edu.my/"},
+    {"path":"name","value":"Charterhouse Malaysia","source_url":"https://www.charterhouse-htms.edu.my/","retrieved_date":"2026-12-05","evidence":"Charterhouse Malaysia"},
+    {"path":"location.country","value":"Malaysia","source_url":"https://www.charterhouse-htms.edu.my/","retrieved_date":"2026-12-05","evidence":"50480 Kuala Lumpur, Malaysia"},
+    {"path":"location.city","value":"Kuala Lumpur","source_url":"https://www.charterhouse-htms.edu.my/","retrieved_date":"2026-12-05","evidence":"50480 Kuala Lumpur, Malaysia"},
+    {"path":"location.address","value":"62, Jalan Sri Hartamas 1, Taman Sri Hartamas, 50480 Kuala Lumpur, Malaysia","source_url":"https://www.charterhouse-htms.edu.my/","retrieved_date":"2026-12-05","evidence":"62, Jalan Sri Hartamas 1, Taman Sri Hartamas, 50480 Kuala Lumpur, Malaysia"},
+    {"path":"curricula[0]","value":"IGCSE Foundation","source_url":"https://www.charterhouse-htms.edu.my/","retrieved_date":"2026-12-05","evidence":"IGCSE Foundation"},
+    {"path":"curricula[1]","value":"IGCSE","source_url":"https://www.charterhouse-htms.edu.my/","retrieved_date":"2026-12-05","evidence":"the IGCSE programme"},
+    {"path":"curricula[2]","value":"A Level","source_url":"https://www.charterhouse-htms.edu.my/","retrieved_date":"2026-12-05","evidence":"the A Level programme"},
+    {"path":"accreditations[0].body","value":"British Schools Overseas","source_url":"https://www.charterhouse-htms.edu.my/","retrieved_date":"2026-12-05","evidence":"British Schools Overseas Inspection"},
+    {"path":"contact.phone","value":"+603 - 2702 5270","source_url":"https://www.charterhouse-htms.edu.my/","retrieved_date":"2026-12-05","evidence":"+603 - 2702 5270"},
+    {"path":"contact.email","value":"info@charterhouse-htms.edu.my","source_url":"https://www.charterhouse-htms.edu.my/","retrieved_date":"2026-12-05","evidence":"info@charterhouse-htms.edu.my"}
+  ]
+}

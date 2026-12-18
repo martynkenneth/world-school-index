@@ -1,0 +1,21 @@
+{
+  "id": "my-kuala-lumpur-cempaka-damansara-heights",
+  "status": "active",
+  "fetch_log": "data/raw/malaysia/cempaka-international-school-damansara-heights/2026-12-05.fetch.json",
+  "output": "data/schools/malaysia/cempaka-damansara-heights.json",
+  "claims": [
+    {"path":"contact.website","value":"https://cempaka.edu.my/"},
+    {"path":"name","value":"Cempaka Damansara Heights","source_url":"https://cempaka.edu.my/","retrieved_date":"2026-12-05","evidence":"Cempaka Damansara Heights"},
+    {"path":"location.city","value":"Kuala Lumpur","source_url":"https://cempaka.edu.my/","retrieved_date":"2026-12-05","evidence":"Damansara Heights, Kuala Lumpur"},
+    {"path":"location.address","value":"19 Jalan Setiabakti Satu, Damansara Heights, Damansara, 50490 Kuala Lumpur.","source_url":"https://cempaka.edu.my/","retrieved_date":"2026-12-05","evidence":"19 Jalan Setiabakti Satu, Damansara Heights, Damansara, 50490 Kuala Lumpur."},
+    {"path":"curricula[0]","value":"Finnish school model","source_url":"https://cempaka.edu.my/","retrieved_date":"2026-12-05","evidence":"Finnish school model"},
+    {"path":"curricula[1]","value":"British IGCSE","source_url":"https://cempaka.edu.my/","retrieved_date":"2026-12-05","evidence":"British IGCSE and A Level"},
+    {"path":"curricula[2]","value":"A Level","source_url":"https://cempaka.edu.my/","retrieved_date":"2026-12-05","evidence":"British IGCSE and A Level"},
+    {"path":"age_range.min","value":2,"source_url":"https://cempaka.edu.my/","retrieved_date":"2026-12-05","evidence":"students aged 2 to 18 years"},
+    {"path":"age_range.max","value":18,"source_url":"https://cempaka.edu.my/","retrieved_date":"2026-12-05","evidence":"students aged 2 to 18 years"},
+    {"path":"accreditations[0].body","value":"International Schools Association","source_url":"https://cempaka.edu.my/","retrieved_date":"2026-12-05","evidence":"International Schools Association"},
+    {"path":"accreditations[0].status","value":"member","source_url":"https://cempaka.edu.my/","retrieved_date":"2026-12-05","evidence":"our school has been a member for more than a decade"},
+    {"path":"contact.phone","value":"+603 - 2093 1740","source_url":"https://cempaka.edu.my/","retrieved_date":"2026-12-05","evidence":"+603 - 2093 1740"},
+    {"path":"contact.email","value":"admissions@cempaka.edu.my","source_url":"https://cempaka.edu.my/","retrieved_date":"2026-12-05","evidence":"admissions@cempaka.edu.my"}
+  ]
+}

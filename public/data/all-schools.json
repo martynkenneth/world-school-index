@@ -1,7 +1,7 @@
 {
   "schemaVersion": "2.0",
-  "generatedOn": "2026-12-02",
-  "recordCount": 118,
+  "generatedOn": "2026-12-18",
+  "recordCount": 129,
   "entities": {
     "schools": [
       {
@@ -1105,6 +1105,105 @@
         "countryCode": "SG",
         "status": "operating",
         "ownership": "Not yet verified"
+      },
+      {
+        "id": "school:my:garden-international-school",
+        "canonicalName": "Garden International School",
+        "shortName": "Garden International School",
+        "slug": "garden-international-school",
+        "countryCode": "MY",
+        "status": "operating",
+        "ownership": "Not published by the school"
+      },
+      {
+        "id": "school:my:montkiara-international-school",
+        "canonicalName": "Mont'Kiara International School",
+        "shortName": "Mont'Kiara International School",
+        "slug": "montkiara-international-school",
+        "countryCode": "MY",
+        "status": "operating",
+        "ownership": "Not published by the school"
+      },
+      {
+        "id": "school:my:sayfol-international-school",
+        "canonicalName": "Sayfol International School",
+        "shortName": "Sayfol International School",
+        "slug": "sayfol-international-school",
+        "countryCode": "MY",
+        "status": "operating",
+        "ownership": "Not published by the school"
+      },
+      {
+        "id": "school:my:fairview-international-school-kuala-lumpur",
+        "canonicalName": "Fairview International School, Kuala Lumpur",
+        "shortName": "Fairview International School, Kuala Lumpur",
+        "slug": "fairview-international-school-kuala-lumpur",
+        "countryCode": "MY",
+        "status": "operating",
+        "ownership": "Not published by the school"
+      },
+      {
+        "id": "school:my:taylors-international-school-kuala-lumpur",
+        "canonicalName": "Taylor's International School Kuala Lumpur",
+        "shortName": "Taylor's International School Kuala Lumpur",
+        "slug": "taylors-international-school-kuala-lumpur",
+        "countryCode": "MY",
+        "status": "operating",
+        "ownership": "Not published by the school"
+      },
+      {
+        "id": "school:my:cempaka-damansara-heights",
+        "canonicalName": "Cempaka Damansara Heights",
+        "shortName": "Cempaka Damansara Heights",
+        "slug": "cempaka-damansara-heights",
+        "countryCode": "MY",
+        "status": "operating",
+        "ownership": "Not published by the school"
+      },
+      {
+        "id": "school:my:st-johns-international-secondary-school",
+        "canonicalName": "St. John’s International Secondary School",
+        "shortName": "St. John’s International Secondary School",
+        "slug": "st-johns-international-secondary-school",
+        "countryCode": "MY",
+        "status": "operating",
+        "ownership": "Not published by the school"
+      },
+      {
+        "id": "school:my:charterhouse-malaysia",
+        "canonicalName": "Charterhouse Malaysia",
+        "shortName": "Charterhouse Malaysia",
+        "slug": "charterhouse-malaysia",
+        "countryCode": "MY",
+        "status": "operating",
+        "ownership": "Not published by the school"
+      },
+      {
+        "id": "school:my:alice-smith-school",
+        "canonicalName": "Alice Smith School",
+        "shortName": "Alice Smith School",
+        "slug": "alice-smith-school",
+        "countryCode": "MY",
+        "status": "operating",
+        "ownership": "Not published by the school"
+      },
+      {
+        "id": "school:my:sri-sempurna-international-school",
+        "canonicalName": "Sri Sempurna International School",
+        "shortName": "Sri Sempurna International School",
+        "slug": "sri-sempurna-international-school",
+        "countryCode": "MY",
+        "status": "operating",
+        "ownership": "Not published by the school"
+      },
+      {
+        "id": "school:my:international-modern-arabic-school",
+        "canonicalName": "IMAS Kuala Lumpur",
+        "shortName": "IMAS Kuala Lumpur",
+        "slug": "international-modern-arabic-school",
+        "countryCode": "MY",
+        "status": "operating",
+        "ownership": "Not published by the school"
       }
     ],
     "campuses": [
@@ -2286,6 +2385,116 @@
         "city": "Singapore",
         "citySlug": "singapore",
         "region": "Singapore",
+        "campusType": "unknown"
+      },
+      {
+        "id": "campus:my:garden-international-school:main",
+        "schoolId": "school:my:garden-international-school",
+        "name": "Garden International School main campus",
+        "countryCode": "MY",
+        "city": "Kuala Lumpur",
+        "citySlug": "kuala-lumpur",
+        "region": "Kuala Lumpur",
+        "campusType": "unknown"
+      },
+      {
+        "id": "campus:my:montkiara-international-school:main",
+        "schoolId": "school:my:montkiara-international-school",
+        "name": "Mont'Kiara International School main campus",
+        "countryCode": "MY",
+        "city": "Kuala Lumpur",
+        "citySlug": "kuala-lumpur",
+        "region": "Kuala Lumpur",
+        "campusType": "unknown"
+      },
+      {
+        "id": "campus:my:sayfol-international-school:main",
+        "schoolId": "school:my:sayfol-international-school",
+        "name": "Sayfol International School main campus",
+        "countryCode": "MY",
+        "city": "Kuala Lumpur",
+        "citySlug": "kuala-lumpur",
+        "region": "Kuala Lumpur",
+        "campusType": "unknown"
+      },
+      {
+        "id": "campus:my:fairview-international-school-kuala-lumpur:main",
+        "schoolId": "school:my:fairview-international-school-kuala-lumpur",
+        "name": "Fairview International School, Kuala Lumpur main campus",
+        "countryCode": "MY",
+        "city": "Kuala Lumpur",
+        "citySlug": "kuala-lumpur",
+        "region": "Kuala Lumpur",
+        "campusType": "unknown"
+      },
+      {
+        "id": "campus:my:taylors-international-school-kuala-lumpur:main",
+        "schoolId": "school:my:taylors-international-school-kuala-lumpur",
+        "name": "Taylor's International School Kuala Lumpur main campus",
+        "countryCode": "MY",
+        "city": "Kuala Lumpur",
+        "citySlug": "kuala-lumpur",
+        "region": "Kuala Lumpur",
+        "campusType": "unknown"
+      },
+      {
+        "id": "campus:my:cempaka-damansara-heights:main",
+        "schoolId": "school:my:cempaka-damansara-heights",
+        "name": "Cempaka Damansara Heights main campus",
+        "countryCode": "MY",
+        "city": "Kuala Lumpur",
+        "citySlug": "kuala-lumpur",
+        "region": "Kuala Lumpur",
+        "campusType": "unknown"
+      },
+      {
+        "id": "campus:my:st-johns-international-secondary-school:main",
+        "schoolId": "school:my:st-johns-international-secondary-school",
+        "name": "St. John’s International Secondary School main campus",
+        "countryCode": "MY",
+        "city": "Kuala Lumpur",
+        "citySlug": "kuala-lumpur",
+        "region": "Kuala Lumpur",
+        "campusType": "unknown"
+      },
+      {
+        "id": "campus:my:charterhouse-malaysia:main",
+        "schoolId": "school:my:charterhouse-malaysia",
+        "name": "Charterhouse Malaysia main campus",
+        "countryCode": "MY",
+        "city": "Kuala Lumpur",
+        "citySlug": "kuala-lumpur",
+        "region": "Kuala Lumpur",
+        "campusType": "unknown"
+      },
+      {
+        "id": "campus:my:alice-smith-school:main",
+        "schoolId": "school:my:alice-smith-school",
+        "name": "Alice Smith School main campus",
+        "countryCode": "MY",
+        "city": "Kuala Lumpur",
+        "citySlug": "kuala-lumpur",
+        "region": "Kuala Lumpur",
+        "campusType": "unknown"
+      },
+      {
+        "id": "campus:my:sri-sempurna-international-school:main",
+        "schoolId": "school:my:sri-sempurna-international-school",
+        "name": "Sri Sempurna International School main campus",
+        "countryCode": "MY",
+        "city": "Kuala Lumpur",
+        "citySlug": "kuala-lumpur",
+        "region": "Kuala Lumpur",
+        "campusType": "unknown"
+      },
+      {
+        "id": "campus:my:international-modern-arabic-school:main",
+        "schoolId": "school:my:international-modern-arabic-school",
+        "name": "IMAS Kuala Lumpur main campus",
+        "countryCode": "MY",
+        "city": "Kuala Lumpur",
+        "citySlug": "kuala-lumpur",
+        "region": "Kuala Lumpur",
         "campusType": "unknown"
       }
     ],
@@ -4039,6 +4248,160 @@
         "campusId": "campus:sg:nexus-international-school-singapore:main",
         "programme": "IB Diploma",
         "sourceId": "source:sg:nexus-international-school-singapore:official"
+      },
+      {
+        "id": "programme:my:garden-international-school:1",
+        "schoolId": "school:my:garden-international-school",
+        "campusId": "campus:my:garden-international-school:main",
+        "programme": "Early Years Foundation Stage",
+        "sourceId": "source:my:garden-international-school:official"
+      },
+      {
+        "id": "programme:my:montkiara-international-school:1",
+        "schoolId": "school:my:montkiara-international-school",
+        "campusId": "campus:my:montkiara-international-school:main",
+        "programme": "International Baccalaureate (IB)",
+        "sourceId": "source:my:montkiara-international-school:official"
+      },
+      {
+        "id": "programme:my:sayfol-international-school:1",
+        "schoolId": "school:my:sayfol-international-school",
+        "campusId": "campus:my:sayfol-international-school:main",
+        "programme": "IGCSE",
+        "sourceId": "source:my:sayfol-international-school:official"
+      },
+      {
+        "id": "programme:my:sayfol-international-school:2",
+        "schoolId": "school:my:sayfol-international-school",
+        "campusId": "campus:my:sayfol-international-school:main",
+        "programme": "International A-Level",
+        "sourceId": "source:my:sayfol-international-school:official"
+      },
+      {
+        "id": "programme:my:fairview-international-school-kuala-lumpur:1",
+        "schoolId": "school:my:fairview-international-school-kuala-lumpur",
+        "campusId": "campus:my:fairview-international-school-kuala-lumpur:main",
+        "programme": "Primary Years Programme",
+        "sourceId": "source:my:fairview-international-school-kuala-lumpur:official"
+      },
+      {
+        "id": "programme:my:fairview-international-school-kuala-lumpur:2",
+        "schoolId": "school:my:fairview-international-school-kuala-lumpur",
+        "campusId": "campus:my:fairview-international-school-kuala-lumpur:main",
+        "programme": "Middle Years Programme",
+        "sourceId": "source:my:fairview-international-school-kuala-lumpur:official"
+      },
+      {
+        "id": "programme:my:fairview-international-school-kuala-lumpur:3",
+        "schoolId": "school:my:fairview-international-school-kuala-lumpur",
+        "campusId": "campus:my:fairview-international-school-kuala-lumpur:main",
+        "programme": "IB Diploma Programme",
+        "sourceId": "source:my:fairview-international-school-kuala-lumpur:official"
+      },
+      {
+        "id": "programme:my:taylors-international-school-kuala-lumpur:1",
+        "schoolId": "school:my:taylors-international-school-kuala-lumpur",
+        "campusId": "campus:my:taylors-international-school-kuala-lumpur:main",
+        "programme": "British curriculum",
+        "sourceId": "source:my:taylors-international-school-kuala-lumpur:official"
+      },
+      {
+        "id": "programme:my:taylors-international-school-kuala-lumpur:2",
+        "schoolId": "school:my:taylors-international-school-kuala-lumpur",
+        "campusId": "campus:my:taylors-international-school-kuala-lumpur:main",
+        "programme": "International Early Years Curriculum (IEYC)",
+        "sourceId": "source:my:taylors-international-school-kuala-lumpur:official"
+      },
+      {
+        "id": "programme:my:taylors-international-school-kuala-lumpur:3",
+        "schoolId": "school:my:taylors-international-school-kuala-lumpur",
+        "campusId": "campus:my:taylors-international-school-kuala-lumpur:main",
+        "programme": "International Primary Curriculum (IPC)",
+        "sourceId": "source:my:taylors-international-school-kuala-lumpur:official"
+      },
+      {
+        "id": "programme:my:cempaka-damansara-heights:1",
+        "schoolId": "school:my:cempaka-damansara-heights",
+        "campusId": "campus:my:cempaka-damansara-heights:main",
+        "programme": "Finnish school model",
+        "sourceId": "source:my:cempaka-damansara-heights:official"
+      },
+      {
+        "id": "programme:my:cempaka-damansara-heights:2",
+        "schoolId": "school:my:cempaka-damansara-heights",
+        "campusId": "campus:my:cempaka-damansara-heights:main",
+        "programme": "British IGCSE",
+        "sourceId": "source:my:cempaka-damansara-heights:official"
+      },
+      {
+        "id": "programme:my:cempaka-damansara-heights:3",
+        "schoolId": "school:my:cempaka-damansara-heights",
+        "campusId": "campus:my:cempaka-damansara-heights:main",
+        "programme": "A Level",
+        "sourceId": "source:my:cempaka-damansara-heights:official"
+      },
+      {
+        "id": "programme:my:st-johns-international-secondary-school:1",
+        "schoolId": "school:my:st-johns-international-secondary-school",
+        "campusId": "campus:my:st-johns-international-secondary-school:main",
+        "programme": "IGCSE",
+        "sourceId": "source:my:st-johns-international-secondary-school:official"
+      },
+      {
+        "id": "programme:my:st-johns-international-secondary-school:2",
+        "schoolId": "school:my:st-johns-international-secondary-school",
+        "campusId": "campus:my:st-johns-international-secondary-school:main",
+        "programme": "A-Level",
+        "sourceId": "source:my:st-johns-international-secondary-school:official"
+      },
+      {
+        "id": "programme:my:charterhouse-malaysia:1",
+        "schoolId": "school:my:charterhouse-malaysia",
+        "campusId": "campus:my:charterhouse-malaysia:main",
+        "programme": "IGCSE Foundation",
+        "sourceId": "source:my:charterhouse-malaysia:official"
+      },
+      {
+        "id": "programme:my:charterhouse-malaysia:2",
+        "schoolId": "school:my:charterhouse-malaysia",
+        "campusId": "campus:my:charterhouse-malaysia:main",
+        "programme": "IGCSE",
+        "sourceId": "source:my:charterhouse-malaysia:official"
+      },
+      {
+        "id": "programme:my:charterhouse-malaysia:3",
+        "schoolId": "school:my:charterhouse-malaysia",
+        "campusId": "campus:my:charterhouse-malaysia:main",
+        "programme": "A Level",
+        "sourceId": "source:my:charterhouse-malaysia:official"
+      },
+      {
+        "id": "programme:my:alice-smith-school:1",
+        "schoolId": "school:my:alice-smith-school",
+        "campusId": "campus:my:alice-smith-school:main",
+        "programme": "British curriculum",
+        "sourceId": "source:my:alice-smith-school:official"
+      },
+      {
+        "id": "programme:my:sri-sempurna-international-school:1",
+        "schoolId": "school:my:sri-sempurna-international-school",
+        "campusId": "campus:my:sri-sempurna-international-school:main",
+        "programme": "Cambridge Primary",
+        "sourceId": "source:my:sri-sempurna-international-school:official"
+      },
+      {
+        "id": "programme:my:sri-sempurna-international-school:2",
+        "schoolId": "school:my:sri-sempurna-international-school",
+        "campusId": "campus:my:sri-sempurna-international-school:main",
+        "programme": "IGCSE",
+        "sourceId": "source:my:sri-sempurna-international-school:official"
+      },
+      {
+        "id": "programme:my:international-modern-arabic-school:1",
+        "schoolId": "school:my:international-modern-arabic-school",
+        "campusId": "campus:my:international-modern-arabic-school:main",
+        "programme": "Cambridge A Levels",
+        "sourceId": "source:my:international-modern-arabic-school:official"
       }
     ],
     "accreditations": [
@@ -4649,6 +5012,34 @@
         "schoolId": "school:sg:australian-international-school-singapore",
         "accreditation": "IB World School",
         "sourceId": "source:sg:australian-international-school-singapore:official",
+        "status": "recorded"
+      },
+      {
+        "id": "accreditation:my:montkiara-international-school:1",
+        "schoolId": "school:my:montkiara-international-school",
+        "accreditation": "International Baccalaureate (IB)",
+        "sourceId": "source:my:montkiara-international-school:official",
+        "status": "recorded"
+      },
+      {
+        "id": "accreditation:my:fairview-international-school-kuala-lumpur:1",
+        "schoolId": "school:my:fairview-international-school-kuala-lumpur",
+        "accreditation": "International Baccalaureate",
+        "sourceId": "source:my:fairview-international-school-kuala-lumpur:official",
+        "status": "recorded"
+      },
+      {
+        "id": "accreditation:my:cempaka-damansara-heights:1",
+        "schoolId": "school:my:cempaka-damansara-heights",
+        "accreditation": "International Schools Association",
+        "sourceId": "source:my:cempaka-damansara-heights:official",
+        "status": "recorded"
+      },
+      {
+        "id": "accreditation:my:charterhouse-malaysia:1",
+        "schoolId": "school:my:charterhouse-malaysia",
+        "accreditation": "British Schools Overseas",
+        "sourceId": "source:my:charterhouse-malaysia:official",
         "status": "recorded"
       }
     ],
@@ -6422,6 +6813,171 @@
           "age-range",
           "language"
         ]
+      },
+      {
+        "id": "source:my:garden-international-school:official",
+        "schoolId": "school:my:garden-international-school",
+        "type": "official-school",
+        "publisher": "Garden International School",
+        "url": "https://www.gardenschool.edu.my/",
+        "observedOn": "2026-12-05",
+        "supports": [
+          "identity",
+          "location",
+          "curriculum",
+          "age-range",
+          "language"
+        ]
+      },
+      {
+        "id": "source:my:montkiara-international-school:official",
+        "schoolId": "school:my:montkiara-international-school",
+        "type": "official-school",
+        "publisher": "Mont'Kiara International School",
+        "url": "https://www.mkis.edu.my/",
+        "observedOn": "2026-12-05",
+        "supports": [
+          "identity",
+          "location",
+          "curriculum",
+          "age-range",
+          "language"
+        ]
+      },
+      {
+        "id": "source:my:sayfol-international-school:official",
+        "schoolId": "school:my:sayfol-international-school",
+        "type": "official-school",
+        "publisher": "Sayfol International School",
+        "url": "https://sayfol.edu.my/",
+        "observedOn": "2026-12-05",
+        "supports": [
+          "identity",
+          "location",
+          "curriculum",
+          "age-range",
+          "language"
+        ]
+      },
+      {
+        "id": "source:my:fairview-international-school-kuala-lumpur:official",
+        "schoolId": "school:my:fairview-international-school-kuala-lumpur",
+        "type": "official-school",
+        "publisher": "Fairview International School, Kuala Lumpur",
+        "url": "https://fairview.edu.my/",
+        "observedOn": "2026-12-05",
+        "supports": [
+          "identity",
+          "location",
+          "curriculum",
+          "age-range",
+          "language"
+        ]
+      },
+      {
+        "id": "source:my:taylors-international-school-kuala-lumpur:official",
+        "schoolId": "school:my:taylors-international-school-kuala-lumpur",
+        "type": "official-school",
+        "publisher": "Taylor's International School Kuala Lumpur",
+        "url": "https://www.tis.edu.my/our-community/contact-us/",
+        "observedOn": "2026-12-05",
+        "supports": [
+          "identity",
+          "location",
+          "curriculum",
+          "age-range",
+          "language"
+        ]
+      },
+      {
+        "id": "source:my:cempaka-damansara-heights:official",
+        "schoolId": "school:my:cempaka-damansara-heights",
+        "type": "official-school",
+        "publisher": "Cempaka Damansara Heights",
+        "url": "https://cempaka.edu.my/",
+        "observedOn": "2026-12-05",
+        "supports": [
+          "identity",
+          "location",
+          "curriculum",
+          "age-range",
+          "language"
+        ]
+      },
+      {
+        "id": "source:my:st-johns-international-secondary-school:official",
+        "schoolId": "school:my:st-johns-international-secondary-school",
+        "type": "official-school",
+        "publisher": "St. John’s International Secondary School",
+        "url": "https://sjis.edu.my/get-in-touch/",
+        "observedOn": "2026-12-05",
+        "supports": [
+          "identity",
+          "location",
+          "curriculum",
+          "age-range",
+          "language"
+        ]
+      },
+      {
+        "id": "source:my:charterhouse-malaysia:official",
+        "schoolId": "school:my:charterhouse-malaysia",
+        "type": "official-school",
+        "publisher": "Charterhouse Malaysia",
+        "url": "https://www.charterhouse-htms.edu.my/",
+        "observedOn": "2026-12-05",
+        "supports": [
+          "identity",
+          "location",
+          "curriculum",
+          "age-range",
+          "language"
+        ]
+      },
+      {
+        "id": "source:my:alice-smith-school:official",
+        "schoolId": "school:my:alice-smith-school",
+        "type": "official-school",
+        "publisher": "Alice Smith School",
+        "url": "https://www.alice-smith.edu.my/",
+        "observedOn": "2026-12-18",
+        "supports": [
+          "identity",
+          "location",
+          "curriculum",
+          "age-range",
+          "language"
+        ]
+      },
+      {
+        "id": "source:my:sri-sempurna-international-school:official",
+        "schoolId": "school:my:sri-sempurna-international-school",
+        "type": "official-school",
+        "publisher": "Sri Sempurna International School",
+        "url": "https://srisempurna.edu.my/",
+        "observedOn": "2026-12-18",
+        "supports": [
+          "identity",
+          "location",
+          "curriculum",
+          "age-range",
+          "language"
+        ]
+      },
+      {
+        "id": "source:my:international-modern-arabic-school:official",
+        "schoolId": "school:my:international-modern-arabic-school",
+        "type": "official-school",
+        "publisher": "IMAS Kuala Lumpur",
+        "url": "https://imas.edu.my/",
+        "observedOn": "2026-12-18",
+        "supports": [
+          "identity",
+          "location",
+          "curriculum",
+          "age-range",
+          "language"
+        ]
       }
     ],
     "verifications": [
@@ -7485,6 +8041,105 @@
         "verifiedOn": "2026-10-02",
         "sourceIds": [
           "source:sg:chatsworth-international-school:official"
+        ]
+      },
+      {
+        "id": "verification:my:garden-international-school:2026-12-05",
+        "schoolId": "school:my:garden-international-school",
+        "level": "core",
+        "verifiedOn": "2026-12-05",
+        "sourceIds": [
+          "source:my:garden-international-school:official"
+        ]
+      },
+      {
+        "id": "verification:my:montkiara-international-school:2026-12-05",
+        "schoolId": "school:my:montkiara-international-school",
+        "level": "core",
+        "verifiedOn": "2026-12-05",
+        "sourceIds": [
+          "source:my:montkiara-international-school:official"
+        ]
+      },
+      {
+        "id": "verification:my:sayfol-international-school:2026-12-05",
+        "schoolId": "school:my:sayfol-international-school",
+        "level": "core",
+        "verifiedOn": "2026-12-05",
+        "sourceIds": [
+          "source:my:sayfol-international-school:official"
+        ]
+      },
+      {
+        "id": "verification:my:fairview-international-school-kuala-lumpur:2026-12-05",
+        "schoolId": "school:my:fairview-international-school-kuala-lumpur",
+        "level": "core",
+        "verifiedOn": "2026-12-05",
+        "sourceIds": [
+          "source:my:fairview-international-school-kuala-lumpur:official"
+        ]
+      },
+      {
+        "id": "verification:my:taylors-international-school-kuala-lumpur:2026-12-05",
+        "schoolId": "school:my:taylors-international-school-kuala-lumpur",
+        "level": "core",
+        "verifiedOn": "2026-12-05",
+        "sourceIds": [
+          "source:my:taylors-international-school-kuala-lumpur:official"
+        ]
+      },
+      {
+        "id": "verification:my:cempaka-damansara-heights:2026-12-05",
+        "schoolId": "school:my:cempaka-damansara-heights",
+        "level": "core",
+        "verifiedOn": "2026-12-05",
+        "sourceIds": [
+          "source:my:cempaka-damansara-heights:official"
+        ]
+      },
+      {
+        "id": "verification:my:st-johns-international-secondary-school:2026-12-05",
+        "schoolId": "school:my:st-johns-international-secondary-school",
+        "level": "core",
+        "verifiedOn": "2026-12-05",
+        "sourceIds": [
+          "source:my:st-johns-international-secondary-school:official"
+        ]
+      },
+      {
+        "id": "verification:my:charterhouse-malaysia:2026-12-05",
+        "schoolId": "school:my:charterhouse-malaysia",
+        "level": "core",
+        "verifiedOn": "2026-12-05",
+        "sourceIds": [
+          "source:my:charterhouse-malaysia:official"
+        ]
+      },
+      {
+        "id": "verification:my:alice-smith-school:2026-12-18",
+        "schoolId": "school:my:alice-smith-school",
+        "level": "core",
+        "verifiedOn": "2026-12-18",
+        "sourceIds": [
+          "source:my:alice-smith-school:official"
+        ]
+      },
+      {
+        "id": "verification:my:sri-sempurna-international-school:2026-12-18",
+        "schoolId": "school:my:sri-sempurna-international-school",
+        "level": "core",
+        "verifiedOn": "2026-12-18",
+        "sourceIds": [
+          "source:my:sri-sempurna-international-school:official"
+        ]
+      },
+      {
+        "id": "verification:my:international-modern-arabic-school:2026-12-18",
+        "schoolId": "school:my:international-modern-arabic-school",
+        "level": "core",
+        "verifiedOn": "2026-12-18",
+        "sourceIds": [
+          "source:my:international-modern-arabic-school:official"
         ]
       }
     ]
@@ -10449,6 +11104,278 @@
       "website": "https://www.chatsworth.com.sg/",
       "sourceUrl": "https://www.chatsworth.com.sg/",
       "verifiedOn": "2026-10-02",
+      "indexable": false
+    },
+    {
+      "name": "Garden International School",
+      "shortName": "Garden International School",
+      "slug": "garden-international-school",
+      "country": "Malaysia",
+      "countrySlug": "malaysia",
+      "countryCode": "MY",
+      "city": "Kuala Lumpur",
+      "citySlug": "kuala-lumpur",
+      "region": "Kuala Lumpur",
+      "curricula": [
+        "Early Years Foundation Stage"
+      ],
+      "ageRange": "3–18",
+      "language": "Not published by the school",
+      "schoolType": "Not published by the school",
+      "ownership": "Not published by the school",
+      "accreditation": [],
+      "website": "https://www.gardenschool.edu.my/",
+      "sourceUrl": "https://www.gardenschool.edu.my/",
+      "verifiedOn": "2026-12-05",
+      "indexable": false
+    },
+    {
+      "name": "Mont'Kiara International School",
+      "shortName": "Mont'Kiara International School",
+      "slug": "montkiara-international-school",
+      "country": "Malaysia",
+      "countrySlug": "malaysia",
+      "countryCode": "MY",
+      "city": "Kuala Lumpur",
+      "citySlug": "kuala-lumpur",
+      "region": "Kuala Lumpur",
+      "curricula": [
+        "International Baccalaureate (IB)"
+      ],
+      "ageRange": "Not published by the school",
+      "language": "Not published by the school",
+      "schoolType": "Not published by the school",
+      "ownership": "Not published by the school",
+      "accreditation": [
+        "International Baccalaureate (IB)"
+      ],
+      "website": "https://www.mkis.edu.my/",
+      "sourceUrl": "https://www.mkis.edu.my/",
+      "verifiedOn": "2026-12-05",
+      "indexable": false
+    },
+    {
+      "name": "Sayfol International School",
+      "shortName": "Sayfol International School",
+      "slug": "sayfol-international-school",
+      "country": "Malaysia",
+      "countrySlug": "malaysia",
+      "countryCode": "MY",
+      "city": "Kuala Lumpur",
+      "citySlug": "kuala-lumpur",
+      "region": "Kuala Lumpur",
+      "curricula": [
+        "IGCSE",
+        "International A-Level"
+      ],
+      "ageRange": "2.5–18",
+      "language": "Not published by the school",
+      "schoolType": "Not published by the school",
+      "ownership": "Not published by the school",
+      "accreditation": [],
+      "website": "https://sayfol.edu.my/",
+      "sourceUrl": "https://sayfol.edu.my/",
+      "verifiedOn": "2026-12-05",
+      "indexable": false
+    },
+    {
+      "name": "Fairview International School, Kuala Lumpur",
+      "shortName": "Fairview International School, Kuala Lumpur",
+      "slug": "fairview-international-school-kuala-lumpur",
+      "country": "Malaysia",
+      "countrySlug": "malaysia",
+      "countryCode": "MY",
+      "city": "Kuala Lumpur",
+      "citySlug": "kuala-lumpur",
+      "region": "Kuala Lumpur",
+      "curricula": [
+        "Primary Years Programme",
+        "Middle Years Programme",
+        "IB Diploma Programme"
+      ],
+      "ageRange": "Not published by the school",
+      "language": "Not published by the school",
+      "schoolType": "Not published by the school",
+      "ownership": "Not published by the school",
+      "accreditation": [
+        "International Baccalaureate"
+      ],
+      "website": "https://fairview.edu.my/",
+      "sourceUrl": "https://fairview.edu.my/",
+      "verifiedOn": "2026-12-05",
+      "indexable": false
+    },
+    {
+      "name": "Taylor's International School Kuala Lumpur",
+      "shortName": "Taylor's International School Kuala Lumpur",
+      "slug": "taylors-international-school-kuala-lumpur",
+      "country": "Malaysia",
+      "countrySlug": "malaysia",
+      "countryCode": "MY",
+      "city": "Kuala Lumpur",
+      "citySlug": "kuala-lumpur",
+      "region": "Kuala Lumpur",
+      "curricula": [
+        "British curriculum",
+        "International Early Years Curriculum (IEYC)",
+        "International Primary Curriculum (IPC)"
+      ],
+      "ageRange": "3–16",
+      "language": "Not published by the school",
+      "schoolType": "Not published by the school",
+      "ownership": "Not published by the school",
+      "accreditation": [],
+      "website": "https://www.tis.edu.my/",
+      "sourceUrl": "https://www.tis.edu.my/our-community/contact-us/",
+      "verifiedOn": "2026-12-05",
+      "indexable": false
+    },
+    {
+      "name": "Cempaka Damansara Heights",
+      "shortName": "Cempaka Damansara Heights",
+      "slug": "cempaka-damansara-heights",
+      "country": "Malaysia",
+      "countrySlug": "malaysia",
+      "countryCode": "MY",
+      "city": "Kuala Lumpur",
+      "citySlug": "kuala-lumpur",
+      "region": "Kuala Lumpur",
+      "curricula": [
+        "Finnish school model",
+        "British IGCSE",
+        "A Level"
+      ],
+      "ageRange": "2–18",
+      "language": "Not published by the school",
+      "schoolType": "Not published by the school",
+      "ownership": "Not published by the school",
+      "accreditation": [
+        "International Schools Association"
+      ],
+      "website": "https://cempaka.edu.my/",
+      "sourceUrl": "https://cempaka.edu.my/",
+      "verifiedOn": "2026-12-05",
+      "indexable": false
+    },
+    {
+      "name": "St. John’s International Secondary School",
+      "shortName": "St. John’s International Secondary School",
+      "slug": "st-johns-international-secondary-school",
+      "country": "Malaysia",
+      "countrySlug": "malaysia",
+      "countryCode": "MY",
+      "city": "Kuala Lumpur",
+      "citySlug": "kuala-lumpur",
+      "region": "Kuala Lumpur",
+      "curricula": [
+        "IGCSE",
+        "A-Level"
+      ],
+      "ageRange": "Not published by the school",
+      "language": "Not published by the school",
+      "schoolType": "Not published by the school",
+      "ownership": "Not published by the school",
+      "accreditation": [],
+      "website": "https://sjis.edu.my/",
+      "sourceUrl": "https://sjis.edu.my/get-in-touch/",
+      "verifiedOn": "2026-12-05",
+      "indexable": false
+    },
+    {
+      "name": "Charterhouse Malaysia",
+      "shortName": "Charterhouse Malaysia",
+      "slug": "charterhouse-malaysia",
+      "country": "Malaysia",
+      "countrySlug": "malaysia",
+      "countryCode": "MY",
+      "city": "Kuala Lumpur",
+      "citySlug": "kuala-lumpur",
+      "region": "Kuala Lumpur",
+      "curricula": [
+        "IGCSE Foundation",
+        "IGCSE",
+        "A Level"
+      ],
+      "ageRange": "Not published by the school",
+      "language": "Not published by the school",
+      "schoolType": "Not published by the school",
+      "ownership": "Not published by the school",
+      "accreditation": [
+        "British Schools Overseas"
+      ],
+      "website": "https://www.charterhouse-htms.edu.my/",
+      "sourceUrl": "https://www.charterhouse-htms.edu.my/",
+      "verifiedOn": "2026-12-05",
+      "indexable": false
+    },
+    {
+      "name": "Alice Smith School",
+      "shortName": "Alice Smith School",
+      "slug": "alice-smith-school",
+      "country": "Malaysia",
+      "countrySlug": "malaysia",
+      "countryCode": "MY",
+      "city": "Kuala Lumpur",
+      "citySlug": "kuala-lumpur",
+      "region": "Kuala Lumpur",
+      "curricula": [
+        "British curriculum"
+      ],
+      "ageRange": "3–18",
+      "language": "Not published by the school",
+      "schoolType": "Not published by the school",
+      "ownership": "Not published by the school",
+      "accreditation": [],
+      "website": "https://www.alice-smith.edu.my/",
+      "sourceUrl": "https://www.alice-smith.edu.my/",
+      "verifiedOn": "2026-12-18",
+      "indexable": false
+    },
+    {
+      "name": "Sri Sempurna International School",
+      "shortName": "Sri Sempurna International School",
+      "slug": "sri-sempurna-international-school",
+      "country": "Malaysia",
+      "countrySlug": "malaysia",
+      "countryCode": "MY",
+      "city": "Kuala Lumpur",
+      "citySlug": "kuala-lumpur",
+      "region": "Kuala Lumpur",
+      "curricula": [
+        "Cambridge Primary",
+        "IGCSE"
+      ],
+      "ageRange": "Not published by the school",
+      "language": "Not published by the school",
+      "schoolType": "Not published by the school",
+      "ownership": "Not published by the school",
+      "accreditation": [],
+      "website": "https://srisempurna.edu.my/",
+      "sourceUrl": "https://srisempurna.edu.my/",
+      "verifiedOn": "2026-12-18",
+      "indexable": false
+    },
+    {
+      "name": "IMAS Kuala Lumpur",
+      "shortName": "IMAS Kuala Lumpur",
+      "slug": "international-modern-arabic-school",
+      "country": "Malaysia",
+      "countrySlug": "malaysia",
+      "countryCode": "MY",
+      "city": "Kuala Lumpur",
+      "citySlug": "kuala-lumpur",
+      "region": "Kuala Lumpur",
+      "curricula": [
+        "Cambridge A Levels"
+      ],
+      "ageRange": "Not published by the school",
+      "language": "Arabic, English",
+      "schoolType": "Not published by the school",
+      "ownership": "Not published by the school",
+      "accreditation": [],
+      "website": "https://kl.imas.edu.my/",
+      "sourceUrl": "https://imas.edu.my/",
+      "verifiedOn": "2026-12-18",
       "indexable": false
     }
   ]

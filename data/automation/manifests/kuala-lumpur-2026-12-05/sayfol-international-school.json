@@ -1,0 +1,19 @@
+{
+  "id": "my-kuala-lumpur-sayfol-international-school",
+  "status": "active",
+  "fetch_log": "data/raw/malaysia/sayfol-international-school/2026-12-05.fetch.json",
+  "output": "data/schools/malaysia/sayfol-international-school.json",
+  "claims": [
+    {"path":"contact.website","value":"https://sayfol.edu.my/"},
+    {"path":"name","value":"Sayfol International School","source_url":"https://sayfol.edu.my/","retrieved_date":"2026-12-05","evidence":"Sayfol International School in Kuala Lumpur, Malaysia"},
+    {"path":"location.country","value":"Malaysia","source_url":"https://sayfol.edu.my/","retrieved_date":"2026-12-05","evidence":"Sayfol International School in Kuala Lumpur, Malaysia"},
+    {"path":"location.city","value":"Kuala Lumpur","source_url":"https://sayfol.edu.my/","retrieved_date":"2026-12-05","evidence":"Sayfol International School in Kuala Lumpur, Malaysia"},
+    {"path":"location.address","value":"261, Jalan Ampang, 50450 Kuala Lumpur, Malaysia","source_url":"https://sayfol.edu.my/contact/","retrieved_date":"2026-12-05","evidence":"261, Jalan Ampang, 50450 Kuala Lumpur, Malaysia"},
+    {"path":"curricula[0]","value":"IGCSE","source_url":"https://sayfol.edu.my/","retrieved_date":"2026-12-05","evidence":"Upper Secondary - IGCSE"},
+    {"path":"curricula[1]","value":"International A-Level","source_url":"https://sayfol.edu.my/","retrieved_date":"2026-12-05","evidence":"International A-Level"},
+    {"path":"age_range.min","value":2.5,"source_url":"https://sayfol.edu.my/","retrieved_date":"2026-12-05","evidence":"Kindergarten 2.5 – 5 Years Old"},
+    {"path":"age_range.max","value":18,"source_url":"https://sayfol.edu.my/","retrieved_date":"2026-12-05","evidence":"International A-Level 17 – 18 Years Old"},
+    {"path":"contact.phone","value":"+603 – 4256 8791","source_url":"https://sayfol.edu.my/contact/","retrieved_date":"2026-12-05","evidence":"+603 – 4256 8791"},
+    {"path":"contact.email","value":"admissions@sayfol.edu.my","source_url":"https://sayfol.edu.my/contact/","retrieved_date":"2026-12-05","evidence":"admissions@sayfol.edu.my"}
+  ]
+}

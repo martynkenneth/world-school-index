@@ -88,6 +88,17 @@ import heiSchoolsPhuketInternationalSchool from "./schools/thailand/hei-schools-
 import kindervilleNovaInternationalSchool from "./schools/thailand/kinderville-nova-international-school.json";
 import lighthouseInternationalSchoolPhuket from "./schools/thailand/lighthouse-international-school-phuket.json";
 import ruamrudeeInternationalSchoolPhuket from "./schools/thailand/ruamrudee-international-school-phuket.json";
+import cempakaDamansaraHeights from "./schools/malaysia/cempaka-damansara-heights.json";
+import charterhouseMalaysia from "./schools/malaysia/charterhouse-malaysia.json";
+import fairviewKualaLumpur from "./schools/malaysia/fairview-international-school-kuala-lumpur.json";
+import gardenInternationalSchool from "./schools/malaysia/garden-international-school.json";
+import montkiaraInternationalSchool from "./schools/malaysia/montkiara-international-school.json";
+import sayfolInternationalSchool from "./schools/malaysia/sayfol-international-school.json";
+import stJohnsInternationalSecondarySchool from "./schools/malaysia/st-johns-international-secondary-school.json";
+import taylorsInternationalSchoolKualaLumpur from "./schools/malaysia/taylors-international-school-kuala-lumpur.json";
+import aliceSmithSchool from "./schools/malaysia/alice-smith-school.json";
+import imasKualaLumpur from "./schools/malaysia/international-modern-arabic-school.json";
+import sriSempurnaInternationalSchool from "./schools/malaysia/sri-sempurna-international-school.json";
 
 type ProvenanceEntry = {
   conflict: boolean;
@@ -211,6 +222,17 @@ const strictRecords: Record<string, StrictSchoolRecord> = {
   "kinderville-nova-international-school": kindervilleNovaInternationalSchool as StrictSchoolRecord,
   "lighthouse-international-school-phuket": lighthouseInternationalSchoolPhuket as StrictSchoolRecord,
   "ruamrudee-international-school-phuket": ruamrudeeInternationalSchoolPhuket as StrictSchoolRecord,
+  "cempaka-damansara-heights": cempakaDamansaraHeights as StrictSchoolRecord,
+  "charterhouse-malaysia": charterhouseMalaysia as StrictSchoolRecord,
+  "alice-smith-school": aliceSmithSchool as StrictSchoolRecord,
+  "international-modern-arabic-school": imasKualaLumpur as StrictSchoolRecord,
+  "sri-sempurna-international-school": sriSempurnaInternationalSchool as StrictSchoolRecord,
+  "fairview-international-school-kuala-lumpur": fairviewKualaLumpur as StrictSchoolRecord,
+  "garden-international-school": gardenInternationalSchool as StrictSchoolRecord,
+  "montkiara-international-school": montkiaraInternationalSchool as StrictSchoolRecord,
+  "sayfol-international-school": sayfolInternationalSchool as StrictSchoolRecord,
+  "st-johns-international-secondary-school": stJohnsInternationalSecondarySchool as StrictSchoolRecord,
+  "taylors-international-school-kuala-lumpur": taylorsInternationalSchoolKualaLumpur as StrictSchoolRecord,
 };
 
 export function getStrictRecord(slug: string) {

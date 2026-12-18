@@ -1,0 +1,16 @@
+{
+  "id": "my-kuala-lumpur-garden-international-school",
+  "status": "active",
+  "fetch_log": "data/raw/malaysia/garden-international-school/2026-12-05.fetch.json",
+  "output": "data/schools/malaysia/garden-international-school.json",
+  "claims": [
+    {"path":"contact.website","value":"https://www.gardenschool.edu.my/"},
+    {"path":"name","value":"Garden International School","source_url":"https://www.gardenschool.edu.my/","retrieved_date":"2026-12-05","evidence":"Welcome to Garden International School"},
+    {"path":"location.country","value":"Malaysia","source_url":"https://www.gardenschool.edu.my/","retrieved_date":"2026-12-05","evidence":"Best International School In Kuala Lumpur & Malaysia"},
+    {"path":"location.city","value":"Kuala Lumpur","source_url":"https://www.gardenschool.edu.my/","retrieved_date":"2026-12-05","evidence":"Best International School In Kuala Lumpur & Malaysia"},
+    {"path":"curricula[0]","value":"Early Years Foundation Stage","source_url":"https://www.gardenschool.edu.my/","retrieved_date":"2026-12-05","evidence":"3—5 Years Early Years Foundation Stage"},
+    {"path":"age_range.min","value":3,"source_url":"https://www.gardenschool.edu.my/","retrieved_date":"2026-12-05","evidence":"3—5 Years"},
+    {"path":"age_range.max","value":18,"source_url":"https://www.gardenschool.edu.my/","retrieved_date":"2026-12-05","evidence":"11—18 Years"},
+    {"path":"contact.phone","value":"(+603) 6209 6888","source_url":"https://www.gardenschool.edu.my/contact-us/","retrieved_date":"2026-12-05","evidence":"(+603) 6209 6888"}
+  ]
+}

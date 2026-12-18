@@ -1,0 +1,19 @@
+{
+  "id": "my-kuala-lumpur-taylors-international-school-kuala-lumpur",
+  "status": "active",
+  "fetch_log": "data/raw/malaysia/taylors-international-school-kuala-lumpur/2026-12-05.fetch.json",
+  "output": "data/schools/malaysia/taylors-international-school-kuala-lumpur.json",
+  "claims": [
+    {"path":"contact.website","value":"https://www.tis.edu.my/"},
+    {"path":"name","value":"Taylor's International School Kuala Lumpur","source_url":"https://www.tis.edu.my/our-community/contact-us/","retrieved_date":"2026-12-05","evidence":"Taylor's International School Kuala Lumpur"},
+    {"path":"location.country","value":"Malaysia","source_url":"https://www.tis.edu.my/our-community/contact-us/","retrieved_date":"2026-12-05","evidence":"55100 Kuala Lumpur, Malaysia."},
+    {"path":"location.city","value":"Kuala Lumpur","source_url":"https://www.tis.edu.my/our-community/contact-us/","retrieved_date":"2026-12-05","evidence":"55100 Kuala Lumpur, Malaysia."},
+    {"path":"location.address","value":"No.9 Jalan 1/75C, Off Jalan Pria Taman Maluri, 55100 Kuala Lumpur, Malaysia.","source_url":"https://www.tis.edu.my/our-community/contact-us/","retrieved_date":"2026-12-05","evidence":"No.9 Jalan 1/75C, Off Jalan Pria Taman Maluri, 55100 Kuala Lumpur, Malaysia."},
+    {"path":"curricula[0]","value":"British curriculum","source_url":"https://www.tis.edu.my/","retrieved_date":"2026-12-05","evidence":"British curriculum from Early Years to Secondary"},
+    {"path":"curricula[1]","value":"International Early Years Curriculum (IEYC)","source_url":"https://www.tis.edu.my/","retrieved_date":"2026-12-05","evidence":"International Early Years Curriculum (IEYC)"},
+    {"path":"curricula[2]","value":"International Primary Curriculum (IPC)","source_url":"https://www.tis.edu.my/","retrieved_date":"2026-12-05","evidence":"International Primary Curriculum (IPC)"},
+    {"path":"age_range.min","value":3,"source_url":"https://www.tis.edu.my/","retrieved_date":"2026-12-05","evidence":"Students aged 3 to 16"},
+    {"path":"age_range.max","value":16,"source_url":"https://www.tis.edu.my/","retrieved_date":"2026-12-05","evidence":"Students aged 3 to 16"},
+    {"path":"contact.phone","value":"+603 6415 5000","source_url":"https://www.tis.edu.my/our-community/contact-us/","retrieved_date":"2026-12-05","evidence":"+603 6415 5000"}
+  ]
+}

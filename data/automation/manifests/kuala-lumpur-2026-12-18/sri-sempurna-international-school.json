@@ -1,0 +1,61 @@
+{
+  "id": "my-kuala-lumpur-sri-sempurna-international-school",
+  "status": "active",
+  "fetch_log": "data/raw/malaysia/sri-sempurna-international-school/2026-12-18.fetch.json",
+  "output": "data/schools/malaysia/sri-sempurna-international-school.json",
+  "claims": [
+    {
+      "path": "contact.website",
+      "value": "https://srisempurna.edu.my/"
+    },
+    {
+      "path": "name",
+      "value": "Sri Sempurna International School",
+      "source_url": "https://srisempurna.edu.my/",
+      "retrieved_date": "2026-12-18",
+      "evidence": "Sri Sempurna International School — Dare To Be Different"
+    },
+    {
+      "path": "location.city",
+      "value": "Kuala Lumpur",
+      "source_url": "https://srisempurna.edu.my/",
+      "retrieved_date": "2026-12-18",
+      "evidence": "No. 2A, Jalan Selasih, Taman Cheras, 56100 Kuala Lumpur, Malaysia"
+    },
+    {
+      "path": "location.country",
+      "value": "Malaysia",
+      "source_url": "https://srisempurna.edu.my/",
+      "retrieved_date": "2026-12-18",
+      "evidence": "No. 2A, Jalan Selasih, Taman Cheras, 56100 Kuala Lumpur, Malaysia"
+    },
+    {
+      "path": "location.address",
+      "value": "No. 2A, Jalan Selasih, Taman Cheras, 56100 Kuala Lumpur, Malaysia",
+      "source_url": "https://srisempurna.edu.my/",
+      "retrieved_date": "2026-12-18",
+      "evidence": "No. 2A, Jalan Selasih, Taman Cheras, 56100 Kuala Lumpur, Malaysia"
+    },
+    {
+      "path": "curricula[0]",
+      "value": "Cambridge Primary",
+      "source_url": "https://srisempurna.edu.my/",
+      "retrieved_date": "2026-12-18",
+      "evidence": "Cambridge Primary (Years 1–6)"
+    },
+    {
+      "path": "curricula[1]",
+      "value": "IGCSE",
+      "source_url": "https://srisempurna.edu.my/",
+      "retrieved_date": "2026-12-18",
+      "evidence": "Secondary & IGCSE Secondary (Years 7–9)"
+    },
+    {
+      "path": "contact.phone",
+      "value": "+603 9132 5100",
+      "source_url": "https://srisempurna.edu.my/",
+      "retrieved_date": "2026-12-18",
+      "evidence": "+603 9132 5100 (Enquiry)"
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "id": "my-kuala-lumpur-montkiara-international-school",
+  "name": "Mont'Kiara International School",
+  "former_names": [],
+  "status": "active",
+  "location": {
+    "country": "Malaysia",
+    "city": "Kuala Lumpur",
+    "district": null,
+    "address": "22 Jalan Kiara, Mont'Kiara, 50480 Kuala Lumpur, Malaysia.",
+    "lat": null,
+    "lng": null
+  },
+  "founded": null,
+  "school_type": null,
+  "curricula": [
+    "International Baccalaureate (IB)"
+  ],
+  "age_range": {
+    "min": null,
+    "max": null
+  },
+  "year_groups": [],
+  "accreditations": [
+    {
+      "body": "International Baccalaureate (IB)",
+      "status": "authorized",
+      "granted": null,
+      "expires": null
+    }
+  ],
+  "fees": {
+    "published": false,
+    "currency": null,
+    "academic_year": null,
+    "fee_basis": null,
+    "by_year_group": [],
+    "additional": {
+      "application": null,
+      "enrolment": null,
+      "capital_levy": null,
+      "bus": null,
+      "lunch": null,
+      "uniform": null
+    },
+    "sibling_discount": null,
+    "early_payment_discount": null
+  },
+  "enrolment": {
+    "nationalities_count": null,
+    "largest_nationality": null,
+    "largest_nationality_pct": null
+  },
+  "staffing": {
+    "avg_class_size": null,
+    "expat_teacher_pct": null
+  },
+  "languages": {
+    "instruction": [],
+    "offered": [],
+    "eal_provision": {
+      "offered": null,
+      "model": null,
+      "additional_cost": null
+    }
+  },
+  "outcomes": {
+    "ib_average": null,
+    "ib_year": null,
+    "igcse_a_star_a_pct": null,
+    "university_destinations": []
+  },
+  "admissions": {
+    "application_deadline": null,
+    "assessment_required": null,
+    "waitlist": null
+  },
+  "facilities": [],
+  "contact": {
+    "website": "https://www.mkis.edu.my/",
+    "admissions_url": null,
+    "phone": "+603-7800 0099",
+    "email": null
+  },
+  "provenance": {
+    "name": {
+      "source_url": "https://www.mkis.edu.my/",
+      "retrieved_date": "2026-12-05",
+      "evidence": "Mont'Kiara International School empowers and prepares students",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "location.country": {
+      "source_url": "https://www.mkis.edu.my/",
+      "retrieved_date": "2026-12-05",
+      "evidence": "one of the top international schools in Malaysia",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "location.city": {
+      "source_url": "https://www.mkis.edu.my/",
+      "retrieved_date": "2026-12-05",
+      "evidence": "22 Jalan Kiara, Mont'Kiara, 50480 Kuala Lumpur, Malaysia.",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "location.address": {
+      "source_url": "https://www.mkis.edu.my/",
+      "retrieved_date": "2026-12-05",
+      "evidence": "22 Jalan Kiara, Mont'Kiara, 50480 Kuala Lumpur, Malaysia.",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "curricula[0]": {
+      "source_url": "https://www.mkis.edu.my/",
+      "retrieved_date": "2026-12-05",
+      "evidence": "An authorized International Baccalaureate (IB) World School since 2000",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "accreditations[0].body": {
+      "source_url": "https://www.mkis.edu.my/",
+      "retrieved_date": "2026-12-05",
+      "evidence": "An authorized International Baccalaureate (IB) World School since 2000",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "accreditations[0].status": {
+      "source_url": "https://www.mkis.edu.my/",
+      "retrieved_date": "2026-12-05",
+      "evidence": "An authorized International Baccalaureate (IB) World School since 2000",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "contact.phone": {
+      "source_url": "https://www.mkis.edu.my/",
+      "retrieved_date": "2026-12-05",
+      "evidence": "+603-7800 0099",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    }
+  },
+  "completeness_score": 6,
+  "indexable": false,
+  "last_verified": "2026-12-05"
+}

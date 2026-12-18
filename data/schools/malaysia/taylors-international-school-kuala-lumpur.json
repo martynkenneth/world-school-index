@@ -1,0 +1,165 @@
+{
+  "id": "my-kuala-lumpur-taylors-international-school-kuala-lumpur",
+  "name": "Taylor's International School Kuala Lumpur",
+  "former_names": [],
+  "status": "active",
+  "location": {
+    "country": "Malaysia",
+    "city": "Kuala Lumpur",
+    "district": null,
+    "address": "No.9 Jalan 1/75C, Off Jalan Pria Taman Maluri, 55100 Kuala Lumpur, Malaysia.",
+    "lat": null,
+    "lng": null
+  },
+  "founded": null,
+  "school_type": null,
+  "curricula": [
+    "British curriculum",
+    "International Early Years Curriculum (IEYC)",
+    "International Primary Curriculum (IPC)"
+  ],
+  "age_range": {
+    "min": 3,
+    "max": 16
+  },
+  "year_groups": [],
+  "accreditations": [],
+  "fees": {
+    "published": false,
+    "currency": null,
+    "academic_year": null,
+    "fee_basis": null,
+    "by_year_group": [],
+    "additional": {
+      "application": null,
+      "enrolment": null,
+      "capital_levy": null,
+      "bus": null,
+      "lunch": null,
+      "uniform": null
+    },
+    "sibling_discount": null,
+    "early_payment_discount": null
+  },
+  "enrolment": {
+    "nationalities_count": null,
+    "largest_nationality": null,
+    "largest_nationality_pct": null
+  },
+  "staffing": {
+    "avg_class_size": null,
+    "expat_teacher_pct": null
+  },
+  "languages": {
+    "instruction": [],
+    "offered": [],
+    "eal_provision": {
+      "offered": null,
+      "model": null,
+      "additional_cost": null
+    }
+  },
+  "outcomes": {
+    "ib_average": null,
+    "ib_year": null,
+    "igcse_a_star_a_pct": null,
+    "university_destinations": []
+  },
+  "admissions": {
+    "application_deadline": null,
+    "assessment_required": null,
+    "waitlist": null
+  },
+  "facilities": [],
+  "contact": {
+    "website": "https://www.tis.edu.my/",
+    "admissions_url": null,
+    "phone": "+603 6415 5000",
+    "email": null
+  },
+  "provenance": {
+    "name": {
+      "source_url": "https://www.tis.edu.my/our-community/contact-us/",
+      "retrieved_date": "2026-12-05",
+      "evidence": "Taylor's International School Kuala Lumpur",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "location.country": {
+      "source_url": "https://www.tis.edu.my/our-community/contact-us/",
+      "retrieved_date": "2026-12-05",
+      "evidence": "55100 Kuala Lumpur, Malaysia.",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "location.city": {
+      "source_url": "https://www.tis.edu.my/our-community/contact-us/",
+      "retrieved_date": "2026-12-05",
+      "evidence": "55100 Kuala Lumpur, Malaysia.",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "location.address": {
+      "source_url": "https://www.tis.edu.my/our-community/contact-us/",
+      "retrieved_date": "2026-12-05",
+      "evidence": "No.9 Jalan 1/75C, Off Jalan Pria Taman Maluri, 55100 Kuala Lumpur, Malaysia.",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "curricula[0]": {
+      "source_url": "https://www.tis.edu.my/",
+      "retrieved_date": "2026-12-05",
+      "evidence": "British curriculum from Early Years to Secondary",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "curricula[1]": {
+      "source_url": "https://www.tis.edu.my/",
+      "retrieved_date": "2026-12-05",
+      "evidence": "International Early Years Curriculum (IEYC)",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "curricula[2]": {
+      "source_url": "https://www.tis.edu.my/",
+      "retrieved_date": "2026-12-05",
+      "evidence": "International Primary Curriculum (IPC)",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "age_range.min": {
+      "source_url": "https://www.tis.edu.my/",
+      "retrieved_date": "2026-12-05",
+      "evidence": "Students aged 3 to 16",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "age_range.max": {
+      "source_url": "https://www.tis.edu.my/",
+      "retrieved_date": "2026-12-05",
+      "evidence": "Students aged 3 to 16",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "contact.phone": {
+      "source_url": "https://www.tis.edu.my/our-community/contact-us/",
+      "retrieved_date": "2026-12-05",
+      "evidence": "+603 6415 5000",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    }
+  },
+  "completeness_score": 6,
+  "indexable": false,
+  "last_verified": "2026-12-05"
+}

@@ -128,9 +128,10 @@ test("server-renders the global coverage roadmap", async () => {
   assert.match(html, /<title>World School Index/i);
   assert.match(html, /Find the right international school, anywhere\./);
   assert.match(html, /Global coverage roadmap/);
-  assert.match(html, /Vietnam, Thailand, and Singapore live\. Southeast Asia next\./);
+  assert.match(html, /Vietnam, Thailand, Singapore, and Malaysia live\. Southeast Asia expanding\./);
   assert.match(html, /Thailand/);
   assert.match(html, /Singapore/);
+  assert.match(html, /href="\/countries\/malaysia"/);
   assert.doesNotMatch(html, /codex-preview|react-loading-skeleton/i);
 });
 
@@ -406,6 +407,32 @@ test("renders the nine new Singapore provisional profiles without indexing them"
     assert.match(html, /name="robots" content="noindex,\s*follow"/);
     assert.match(html, /Official sources checked/);
   }
+});
+
+test("exports and renders the first Kuala Lumpur collection without indexing thin records", async () => {
+  const dataExport = JSON.parse(await readFile(
+    new URL("../public/data/malaysia-schools.json", import.meta.url),
+    "utf8",
+  ));
+  const [countryResponse, cityResponse, schoolResponse] = await Promise.all([
+    render("/countries/malaysia"),
+    render("/cities/kuala-lumpur"),
+    render("/schools/cempaka-damansara-heights"),
+  ]);
+  assert.equal(dataExport.schemaVersion, "2.0");
+  assert.equal(dataExport.recordCount, 11);
+  assert.equal(dataExport.entities.schools.length, 11);
+  assert.equal(countryResponse.status, 200);
+  assert.equal(cityResponse.status, 200);
+  assert.equal(schoolResponse.status, 200);
+  const countryHtml = await countryResponse.text();
+  const schoolHtml = await schoolResponse.text();
+  assert.match(countryHtml, /International Schools in Malaysia/);
+  assert.match(countryHtml, /11<\/strong><span>school profiles/);
+  assert.match(countryHtml, /href="\/data\/malaysia-schools\.json"/);
+  assert.match(schoolHtml, /Cempaka Damansara Heights/);
+  assert.match(schoolHtml, /name="robots" content="noindex,\s*follow"/);
+  assert.match(schoolHtml, /Official sources checked/);
 });
 
 test("surfaces the source-backed Bangkok fee answer on the existing city hub", async () => {

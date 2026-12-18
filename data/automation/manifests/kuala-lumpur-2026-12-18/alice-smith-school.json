@@ -1,0 +1,54 @@
+{
+  "id": "my-kuala-lumpur-alice-smith-school",
+  "status": "active",
+  "fetch_log": "data/raw/malaysia/alice-smith-school/2026-12-18.fetch.json",
+  "output": "data/schools/malaysia/alice-smith-school.json",
+  "claims": [
+    {
+      "path": "contact.website",
+      "value": "https://www.alice-smith.edu.my/"
+    },
+    {
+      "path": "name",
+      "value": "Alice Smith School",
+      "source_url": "https://www.alice-smith.edu.my/",
+      "retrieved_date": "2026-12-18",
+      "evidence": "International school in Kuala Lumpur | Alice Smith School"
+    },
+    {
+      "path": "location.city",
+      "value": "Kuala Lumpur",
+      "source_url": "https://www.alice-smith.edu.my/",
+      "retrieved_date": "2026-12-18",
+      "evidence": "International school in Kuala Lumpur | Alice Smith School"
+    },
+    {
+      "path": "location.country",
+      "value": "Malaysia",
+      "source_url": "https://www.alice-smith.edu.my/",
+      "retrieved_date": "2026-12-18",
+      "evidence": "primary campus 2 Jalan Bellamy, 50460 Kuala Lumpur, Malaysia"
+    },
+    {
+      "path": "curricula[0]",
+      "value": "British curriculum",
+      "source_url": "https://www.alice-smith.edu.my/",
+      "retrieved_date": "2026-12-18",
+      "evidence": "British curriculum for 3 to 18 year olds."
+    },
+    {
+      "path": "age_range.min",
+      "value": 3,
+      "source_url": "https://www.alice-smith.edu.my/",
+      "retrieved_date": "2026-12-18",
+      "evidence": "British curriculum for 3 to 18 year olds."
+    },
+    {
+      "path": "age_range.max",
+      "value": 18,
+      "source_url": "https://www.alice-smith.edu.my/",
+      "retrieved_date": "2026-12-18",
+      "evidence": "British curriculum for 3 to 18 year olds."
+    }
+  ]
+}

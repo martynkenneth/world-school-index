@@ -1,0 +1,20 @@
+{
+  "id": "my-kuala-lumpur-fairview-international-school-kuala-lumpur",
+  "status": "active",
+  "fetch_log": "data/raw/malaysia/fairview-international-school-kuala-lumpur/2026-12-05.fetch.json",
+  "output": "data/schools/malaysia/fairview-international-school-kuala-lumpur.json",
+  "claims": [
+    {"path":"contact.website","value":"https://fairview.edu.my/"},
+    {"path":"name","value":"Fairview International School, Kuala Lumpur","source_url":"https://fairview.edu.my/","retrieved_date":"2026-12-05","evidence":"Fairview International School, Kuala Lumpur (FISKL)"},
+    {"path":"location.country","value":"Malaysia","source_url":"https://fairview.edu.my/","retrieved_date":"2026-12-05","evidence":"Kuala Lumpur, Malaysia, in 1978"},
+    {"path":"location.city","value":"Kuala Lumpur","source_url":"https://fairview.edu.my/contact-us/","retrieved_date":"2026-12-05","evidence":"Lot 4178, Jalan 1/27D, Section 6, Wangsa Maju, 53300 Kuala Lumpur. Malaysia."},
+    {"path":"location.address","value":"Lot 4178, Jalan 1/27D, Section 6, Wangsa Maju, 53300 Kuala Lumpur. Malaysia.","source_url":"https://fairview.edu.my/contact-us/","retrieved_date":"2026-12-05","evidence":"Lot 4178, Jalan 1/27D, Section 6, Wangsa Maju, 53300 Kuala Lumpur. Malaysia."},
+    {"path":"curricula[0]","value":"Primary Years Programme","source_url":"https://fairview.edu.my/","retrieved_date":"2026-12-05","evidence":"Primary Years Programme"},
+    {"path":"curricula[1]","value":"Middle Years Programme","source_url":"https://fairview.edu.my/","retrieved_date":"2026-12-05","evidence":"Middle Years Programme"},
+    {"path":"curricula[2]","value":"IB Diploma Programme","source_url":"https://fairview.edu.my/","retrieved_date":"2026-12-05","evidence":"IB Diploma Programme"},
+    {"path":"accreditations[0].body","value":"International Baccalaureate","source_url":"https://fairview.edu.my/","retrieved_date":"2026-12-05","evidence":"International Baccalaureate A Top Global IB World School"},
+    {"path":"accreditations[0].status","value":"IB World School","source_url":"https://fairview.edu.my/","retrieved_date":"2026-12-05","evidence":"A Top Global IB World School"},
+    {"path":"contact.phone","value":"+603-4142 0888","source_url":"https://fairview.edu.my/contact-us/","retrieved_date":"2026-12-05","evidence":"+603-4142 0888"},
+    {"path":"contact.email","value":"enquiries@fairview.edu.my","source_url":"https://fairview.edu.my/contact-us/","retrieved_date":"2026-12-05","evidence":"enquiries@fairview.edu.my"}
+  ]
+}

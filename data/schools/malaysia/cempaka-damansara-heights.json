@@ -1,0 +1,188 @@
+{
+  "id": "my-kuala-lumpur-cempaka-damansara-heights",
+  "name": "Cempaka Damansara Heights",
+  "former_names": [],
+  "status": "active",
+  "location": {
+    "country": null,
+    "city": "Kuala Lumpur",
+    "district": null,
+    "address": "19 Jalan Setiabakti Satu, Damansara Heights, Damansara, 50490 Kuala Lumpur.",
+    "lat": null,
+    "lng": null
+  },
+  "founded": null,
+  "school_type": null,
+  "curricula": [
+    "Finnish school model",
+    "British IGCSE",
+    "A Level"
+  ],
+  "age_range": {
+    "min": 2,
+    "max": 18
+  },
+  "year_groups": [],
+  "accreditations": [
+    {
+      "body": "International Schools Association",
+      "status": "member",
+      "granted": null,
+      "expires": null
+    }
+  ],
+  "fees": {
+    "published": false,
+    "currency": null,
+    "academic_year": null,
+    "fee_basis": null,
+    "by_year_group": [],
+    "additional": {
+      "application": null,
+      "enrolment": null,
+      "capital_levy": null,
+      "bus": null,
+      "lunch": null,
+      "uniform": null
+    },
+    "sibling_discount": null,
+    "early_payment_discount": null
+  },
+  "enrolment": {
+    "nationalities_count": null,
+    "largest_nationality": null,
+    "largest_nationality_pct": null
+  },
+  "staffing": {
+    "avg_class_size": null,
+    "expat_teacher_pct": null
+  },
+  "languages": {
+    "instruction": [],
+    "offered": [],
+    "eal_provision": {
+      "offered": null,
+      "model": null,
+      "additional_cost": null
+    }
+  },
+  "outcomes": {
+    "ib_average": null,
+    "ib_year": null,
+    "igcse_a_star_a_pct": null,
+    "university_destinations": []
+  },
+  "admissions": {
+    "application_deadline": null,
+    "assessment_required": null,
+    "waitlist": null
+  },
+  "facilities": [],
+  "contact": {
+    "website": "https://cempaka.edu.my/",
+    "admissions_url": null,
+    "phone": "+603 - 2093 1740",
+    "email": "admissions@cempaka.edu.my"
+  },
+  "provenance": {
+    "name": {
+      "source_url": "https://cempaka.edu.my/",
+      "retrieved_date": "2026-12-05",
+      "evidence": "Cempaka Damansara Heights",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "location.city": {
+      "source_url": "https://cempaka.edu.my/",
+      "retrieved_date": "2026-12-05",
+      "evidence": "Damansara Heights, Kuala Lumpur",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "location.address": {
+      "source_url": "https://cempaka.edu.my/",
+      "retrieved_date": "2026-12-05",
+      "evidence": "19 Jalan Setiabakti Satu, Damansara Heights, Damansara, 50490 Kuala Lumpur.",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "curricula[0]": {
+      "source_url": "https://cempaka.edu.my/",
+      "retrieved_date": "2026-12-05",
+      "evidence": "Finnish school model",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "curricula[1]": {
+      "source_url": "https://cempaka.edu.my/",
+      "retrieved_date": "2026-12-05",
+      "evidence": "British IGCSE and A Level",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "curricula[2]": {
+      "source_url": "https://cempaka.edu.my/",
+      "retrieved_date": "2026-12-05",
+      "evidence": "British IGCSE and A Level",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "age_range.min": {
+      "source_url": "https://cempaka.edu.my/",
+      "retrieved_date": "2026-12-05",
+      "evidence": "students aged 2 to 18 years",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "age_range.max": {
+      "source_url": "https://cempaka.edu.my/",
+      "retrieved_date": "2026-12-05",
+      "evidence": "students aged 2 to 18 years",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "accreditations[0].body": {
+      "source_url": "https://cempaka.edu.my/",
+      "retrieved_date": "2026-12-05",
+      "evidence": "International Schools Association",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "accreditations[0].status": {
+      "source_url": "https://cempaka.edu.my/",
+      "retrieved_date": "2026-12-05",
+      "evidence": "our school has been a member for more than a decade",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "contact.phone": {
+      "source_url": "https://cempaka.edu.my/",
+      "retrieved_date": "2026-12-05",
+      "evidence": "+603 - 2093 1740",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "contact.email": {
+      "source_url": "https://cempaka.edu.my/",
+      "retrieved_date": "2026-12-05",
+      "evidence": "admissions@cempaka.edu.my",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    }
+  },
+  "completeness_score": 7,
+  "indexable": false,
+  "last_verified": "2026-12-05"
+}
