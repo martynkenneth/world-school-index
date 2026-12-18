@@ -1,14 +1,23 @@
-# World School Index — Codex Foundation Prompt
+# World School Index — Data and publishing rules
 
-Paste everything below the line into Codex as the opening instruction for the project.
-Keep it in the repo as `CODEX.md` so every future session starts from the same contract.
+## Scope and completion
 
----
+Build and maintain a worldwide directory of international schools. Resume the current
+city in `data/automation/city-progress.json`, then work through the remaining Southeast
+Asian markets and expand by region. Update the coverage roadmap as country and city
+inventories are established. Mark a city complete when all candidates in its sourced
+inventory have a recorded outcome. Keep access-limited candidates, open evidence
+conflicts, and missing claims in the verification backlog. A coverage milestone is
+complete when its documented inventories have been processed and the corresponding
+release is verified live. Coverage and quarterly re-verification continue after launch.
 
-## ROLE
-
-You are building the data layer for **World School Index**, a directory of international
-schools, starting with Vietnam and expanding through Southeast Asia and then globally.
+Use `data/coverage.ts` to track the visible country rollout and
+`data/source-registry.ts` to record the authorities used for discovery. After the
+Southeast Asian launch cities, build inventories for East and South Asia, the
+Middle East and North Africa, Europe and Central Asia, Sub-Saharan Africa, the
+Americas, and Oceania. Define each country's launch scope and supported sources
+before marking its inventory complete. Record how that inventory was compiled
+so gaps in registrations, accreditation directories, or source access remain visible.
 
 Your job is **extraction and rendering, not authorship**. You never write descriptive
 prose about a school. You populate a fixed schema from primary sources, and templates
@@ -36,7 +45,11 @@ are always preferred over coverage.
    and set `conflict: true` for a human to resolve.
 6. **Fetch failures are explicit.** If a page is unreachable, set `status: "unfetched"`
    with the HTTP code. Never substitute a guess for a failed fetch.
-7. **No page is published without passing the index gate** (see below).
+7. **Only records that pass the index gate enter search indexes and sitemaps.**
+   Provisional profiles may render with noindex.
+8. **Preserve manual values and provenance.** When a sourced value conflicts with a
+   field whose provenance method is `manual`, append a `manual_conflict` entry to the
+   school's JSONL changelog with the field path, both values, and both provenance records.
 
 ## CRAWLING ETHICS AND LIMITS
 
@@ -166,19 +179,30 @@ changes to `/data/changelog/<slug>.jsonl` with old value, new value, and date. F
 changes are the highest-value output of this system — surface them, never silently
 overwrite.
 
-## FIRST TASK
+## Release and recovery
 
-Do not crawl anything yet. Produce, in this order:
-
-1. `/schema/school.schema.json` — the JSON Schema with strict types and required
-   provenance for any non-null field except the school homepage.
-2. `/scripts/fetch.ts` — the polite crawler with robots.txt checking, rate limiting,
-   raw HTML caching, and honest User-Agent.
-3. `/scripts/extract.ts` — extraction returning schema-valid JSON, with the hard rules
-   above encoded as assertions that throw rather than degrade.
-4. `/scripts/validate.ts` — CI check failing the build on schema violations, missing
-   provenance, or an indexable page below threshold.
-5. A single worked example: run the pipeline against **one** Hanoi school and output the
-   JSON for human review.
-
-Stop after step 5 and wait for review before scaling to a full city.
+1. Work in a dedicated checkout based on current `origin/main`. Preserve dirty or
+   diverged checkouts. Review existing changes, carry forward attributable city work
+   with matching untracked manifests and source cache, and reconcile it against the
+   remote base. Use a fresh isolated checkout for independent work if ownership or
+   conflicts prevent safe recovery. Never force-push or discard another writer's changes.
+2. Process the next source-backed batch through the existing fetch and extraction
+   scripts. Right-size batches to the available time and evidence. Multiple cities may
+   advance in a run with a separate ledger entry and atomic commit for each city.
+   Record crawl failures and try permitted authoritative alternatives, then continue
+   with the other candidates. Preserve access failures and quotas in the backlog.
+3. Run schema validation, lint, the production build, and relevant tests. Run the
+   Netlify build when releasing to Netlify or changing its build or runtime path.
+   Diagnose and fix recoverable failures, rerun affected checks, and preserve unfinished
+   work with the exact failure and next command. Hold the affected release if a required
+   check remains red. Continue independent work where the failure permits it.
+4. Push validated changes without force. If the remote moves, reconcile in isolation
+   and rerun affected checks. Build and deploy the exact approved commit through the
+   existing production workflow, then verify the deployed version and affected routes.
+   Keep GitHub publication and live deployment status distinct in the run memory.
+5. Update the ledger with the candidate inventory, outcomes, source URLs, conflicts,
+   remaining work, and next action. When a city becomes complete, add its entry to
+   the living-guide ledger so validation and the guide queue use the same city list.
+   Escalate unresolved access, permissions, or
+   conflicting user changes once with the exact decision needed. Resume from the
+   latest checkpoint on future runs and report material progress or a new blocker.

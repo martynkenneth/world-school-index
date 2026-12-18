@@ -20,6 +20,10 @@ export default defineConfig(async () => {
     ]);
 
     return {
+      resolve: {
+        // The Netlify server uses Node environment variables for the moderator allowlist.
+        alias: [{ find: /^cloudflare:workers$/, replacement: "node:process" }],
+      },
       server: isCodexSeatbeltSandbox
         ? { watch: { useFsEvents: false, usePolling: true } }
         : undefined,
