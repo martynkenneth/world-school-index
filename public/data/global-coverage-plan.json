@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedOn": "2026-12-18",
+  "generatedOn": "2026-12-19",
   "countries": [
     {
       "name": "Vietnam",
@@ -38,8 +38,8 @@
       "code": "MY",
       "region": "Southeast Asia",
       "stage": "published",
-      "stageLabel": "Published · initial collection",
-      "nextStep": "Expand the city coverage map starting with Penang and revisit Kuala Lumpur evidence gaps.",
+      "stageLabel": "Published · expanding",
+      "nextStep": "Finish the Penang candidate inventory and revisit Kuala Lumpur evidence gaps.",
       "wave": 2
     },
     {
@@ -218,6 +218,30 @@
       "useFor": [
         "candidate discovery",
         "inspection and registration verification"
+      ],
+      "reviewCadenceDays": 90
+    },
+    {
+      "id": "fobisia-member-schools",
+      "name": "Federation of British International Schools in Asia member directory",
+      "url": "https://www.fobisia.org/our-members/member-school",
+      "authority": "association",
+      "geographicScope": "Asia",
+      "useFor": [
+        "candidate discovery",
+        "membership verification"
+      ],
+      "reviewCadenceDays": 90
+    },
+    {
+      "id": "study-penang-members",
+      "name": "StudyPENANG international school members",
+      "url": "https://studypenang.gov.my/",
+      "authority": "association",
+      "geographicScope": "Penang, Malaysia",
+      "useFor": [
+        "candidate discovery",
+        "campus location screening"
       ],
       "reviewCadenceDays": 90
     }

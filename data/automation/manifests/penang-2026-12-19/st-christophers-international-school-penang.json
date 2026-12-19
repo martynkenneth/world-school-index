@@ -1,0 +1,14 @@
+{
+  "id": "my-penang-st-christophers-international-school-penang",
+  "status": "active",
+  "fetch_log": "data/raw/malaysia/st-christophers-international-school-penang/2026-12-19.fetch.json",
+  "output": "data/schools/malaysia/st-christophers-international-school-penang.json",
+  "claims": [
+    {"path":"contact.website","value":"https://www.scips.org.my/"},
+    {"path":"name","value":"St. Christopher's International School","source_url":"https://www.scips.org.my/","retrieved_date":"2026-12-19","evidence":"St. Christopher's International School"},
+    {"path":"location.country","value":"Malaysia","source_url":"https://www.scips.org.my/contact-2/contact-us-2/","retrieved_date":"2026-12-19","evidence":"No. 10 Nunn Road, 10350 Penang, Malaysia"},
+    {"path":"location.city","value":"Penang","source_url":"https://www.scips.org.my/contact-2/contact-us-2/","retrieved_date":"2026-12-19","evidence":"No. 10 Nunn Road, 10350 Penang, Malaysia"},
+    {"path":"location.address","value":"No. 10 Nunn Road, 10350 Penang, Malaysia","source_url":"https://www.scips.org.my/contact-2/contact-us-2/","retrieved_date":"2026-12-19","evidence":"No. 10 Nunn Road, 10350 Penang, Malaysia"},
+    {"path":"curricula[0]","value":"INTERNATIONAL CURRICULUM","source_url":"https://www.scips.org.my/","retrieved_date":"2026-12-19","evidence":"DELIVERING A BROAD AND BALANCED INTERNATIONAL CURRICULUM FOR YOUR CHILD"}
+  ]
+}

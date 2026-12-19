@@ -1,0 +1,16 @@
+{
+  "id": "my-penang-prince-of-wales-island-international-school-tanjung-bungah",
+  "status": "active",
+  "fetch_log": "data/raw/malaysia/prince-of-wales-island-international-school-tanjung-bungah/2026-12-19.fetch.json",
+  "output": "data/schools/malaysia/prince-of-wales-island-international-school-tanjung-bungah.json",
+  "claims": [
+    {"path":"contact.website","value":"https://www.powiis.edu.my/"},
+    {"path":"name","value":"Prince of Wales Island International School","source_url":"https://www.powiis.edu.my/","retrieved_date":"2026-12-19","evidence":"Prince of Wales Island International School"},
+    {"path":"location.country","value":"Malaysia","source_url":"https://www.powiis.edu.my/","retrieved_date":"2026-12-19","evidence":"British International School in Penang, Malaysia"},
+    {"path":"location.city","value":"Penang","source_url":"https://www.powiis.edu.my/","retrieved_date":"2026-12-19","evidence":"British International School in Penang, Malaysia"},
+    {"path":"location.address","value":"88 Jalan Loh Poh Heng 11200, Tanjung Bungah, Pulau Pinang, Malaysia","source_url":"https://www.powiis.edu.my/","retrieved_date":"2026-12-19","evidence":"88 Jalan Loh Poh Heng 11200, Tanjung Bungah, Pulau Pinang, Malaysia"},
+    {"path":"curricula[0]","value":"British style curriculum","source_url":"https://www.powiis.edu.my/","retrieved_date":"2026-12-19","evidence":"Our international Primary and Middle School follows the British style curriculum."},
+    {"path":"age_range.min","value":3,"source_url":"https://www.powiis.edu.my/","retrieved_date":"2026-12-19","evidence":"Tanjung Bungah For Ages 3 – 13"},
+    {"path":"age_range.max","value":13,"source_url":"https://www.powiis.edu.my/","retrieved_date":"2026-12-19","evidence":"Tanjung Bungah For Ages 3 – 13"}
+  ]
+}

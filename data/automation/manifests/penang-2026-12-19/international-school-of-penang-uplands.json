@@ -1,0 +1,16 @@
+{
+  "id": "my-penang-international-school-of-penang-uplands",
+  "status": "active",
+  "fetch_log": "data/raw/malaysia/international-school-of-penang-uplands/2026-12-19.fetch.json",
+  "output": "data/schools/malaysia/international-school-of-penang-uplands.json",
+  "claims": [
+    {"path":"contact.website","value":"https://www.uplands.org/"},
+    {"path":"name","value":"The International School of Penang (Uplands)","source_url":"https://www.uplands.org/","retrieved_date":"2026-12-19","evidence":"The International School of Penang (Uplands)"},
+    {"path":"location.country","value":"Malaysia","source_url":"https://www.uplands.org/","retrieved_date":"2026-12-19","evidence":"Jalan Sungai Satu, 11100 Batu Ferringhi, Penang, Malaysia"},
+    {"path":"location.city","value":"Penang","source_url":"https://www.uplands.org/","retrieved_date":"2026-12-19","evidence":"Jalan Sungai Satu, 11100 Batu Ferringhi, Penang, Malaysia"},
+    {"path":"location.address","value":"Jalan Sungai Satu, 11100 Batu Ferringhi, Penang, Malaysia","source_url":"https://www.uplands.org/","retrieved_date":"2026-12-19","evidence":"Jalan Sungai Satu, 11100 Batu Ferringhi, Penang, Malaysia"},
+    {"path":"curricula[0]","value":"IB World School","source_url":"https://www.uplands.org/","retrieved_date":"2026-12-19","evidence":"First Multiprogramme IB World School in Malaysia"},
+    {"path":"accreditations[0].body","value":"IB World School","source_url":"https://www.uplands.org/","retrieved_date":"2026-12-19","evidence":"First Multiprogramme IB World School in Malaysia"},
+    {"path":"accreditations[0].status","value":"officially accredited MYP school","source_url":"https://www.uplands.org/","retrieved_date":"2026-12-19","evidence":"Uplands is now an officially accredited MYP school"}
+  ]
+}

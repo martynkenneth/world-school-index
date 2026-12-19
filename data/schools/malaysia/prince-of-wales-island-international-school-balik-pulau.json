@@ -1,0 +1,139 @@
+{
+  "id": "my-penang-prince-of-wales-island-international-school-balik-pulau",
+  "name": "Prince of Wales Island International School",
+  "former_names": [],
+  "status": "active",
+  "location": {
+    "country": "Malaysia",
+    "city": "Penang",
+    "district": null,
+    "address": "1 Jalan Sungai Air Putih 6, Bandar Baru Air Putih 11000 Balik Pulau, Pulau Pinang Malaysia",
+    "lat": null,
+    "lng": null
+  },
+  "founded": null,
+  "school_type": null,
+  "curricula": [
+    "British style curriculum"
+  ],
+  "age_range": {
+    "min": 11,
+    "max": 19
+  },
+  "year_groups": [],
+  "accreditations": [],
+  "fees": {
+    "published": false,
+    "currency": null,
+    "academic_year": null,
+    "fee_basis": null,
+    "by_year_group": [],
+    "additional": {
+      "application": null,
+      "enrolment": null,
+      "capital_levy": null,
+      "bus": null,
+      "lunch": null,
+      "uniform": null
+    },
+    "sibling_discount": null,
+    "early_payment_discount": null
+  },
+  "enrolment": {
+    "nationalities_count": null,
+    "largest_nationality": null,
+    "largest_nationality_pct": null
+  },
+  "staffing": {
+    "avg_class_size": null,
+    "expat_teacher_pct": null
+  },
+  "languages": {
+    "instruction": [],
+    "offered": [],
+    "eal_provision": {
+      "offered": null,
+      "model": null,
+      "additional_cost": null
+    }
+  },
+  "outcomes": {
+    "ib_average": null,
+    "ib_year": null,
+    "igcse_a_star_a_pct": null,
+    "university_destinations": []
+  },
+  "admissions": {
+    "application_deadline": null,
+    "assessment_required": null,
+    "waitlist": null
+  },
+  "facilities": [],
+  "contact": {
+    "website": "https://www.powiis.edu.my/",
+    "admissions_url": null,
+    "phone": null,
+    "email": null
+  },
+  "provenance": {
+    "name": {
+      "source_url": "https://www.powiis.edu.my/",
+      "retrieved_date": "2026-12-19",
+      "evidence": "Prince of Wales Island International School",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "location.country": {
+      "source_url": "https://www.powiis.edu.my/",
+      "retrieved_date": "2026-12-19",
+      "evidence": "British International School in Penang, Malaysia",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "location.city": {
+      "source_url": "https://www.powiis.edu.my/",
+      "retrieved_date": "2026-12-19",
+      "evidence": "British International School in Penang, Malaysia",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "location.address": {
+      "source_url": "https://www.powiis.edu.my/",
+      "retrieved_date": "2026-12-19",
+      "evidence": "1 Jalan Sungai Air Putih 6, Bandar Baru Air Putih 11000 Balik Pulau, Pulau Pinang Malaysia",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "curricula[0]": {
+      "source_url": "https://www.powiis.edu.my/",
+      "retrieved_date": "2026-12-19",
+      "evidence": "Our international Primary and Middle School follows the British style curriculum.",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "age_range.min": {
+      "source_url": "https://www.powiis.edu.my/",
+      "retrieved_date": "2026-12-19",
+      "evidence": "balik pulau For Ages 11 – 19",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "age_range.max": {
+      "source_url": "https://www.powiis.edu.my/",
+      "retrieved_date": "2026-12-19",
+      "evidence": "balik pulau For Ages 11 – 19",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    }
+  },
+  "completeness_score": 6,
+  "indexable": false,
+  "last_verified": "2026-12-19"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "my-penang-prince-of-wales-island-international-school-balik-pulau",
+  "status": "active",
+  "fetch_log": "data/raw/malaysia/prince-of-wales-island-international-school-balik-pulau/2026-12-19.fetch.json",
+  "output": "data/schools/malaysia/prince-of-wales-island-international-school-balik-pulau.json",
+  "claims": [
+    {"path":"contact.website","value":"https://www.powiis.edu.my/"},
+    {"path":"name","value":"Prince of Wales Island International School","source_url":"https://www.powiis.edu.my/","retrieved_date":"2026-12-19","evidence":"Prince of Wales Island International School"},
+    {"path":"location.country","value":"Malaysia","source_url":"https://www.powiis.edu.my/","retrieved_date":"2026-12-19","evidence":"British International School in Penang, Malaysia"},
+    {"path":"location.city","value":"Penang","source_url":"https://www.powiis.edu.my/","retrieved_date":"2026-12-19","evidence":"British International School in Penang, Malaysia"},
+    {"path":"location.address","value":"1 Jalan Sungai Air Putih 6, Bandar Baru Air Putih 11000 Balik Pulau, Pulau Pinang Malaysia","source_url":"https://www.powiis.edu.my/","retrieved_date":"2026-12-19","evidence":"1 Jalan Sungai Air Putih 6, Bandar Baru Air Putih 11000 Balik Pulau, Pulau Pinang Malaysia"},
+    {"path":"curricula[0]","value":"British style curriculum","source_url":"https://www.powiis.edu.my/","retrieved_date":"2026-12-19","evidence":"Our international Primary and Middle School follows the British style curriculum."},
+    {"path":"age_range.min","value":11,"source_url":"https://www.powiis.edu.my/","retrieved_date":"2026-12-19","evidence":"balik pulau For Ages 11 – 19"},
+    {"path":"age_range.max","value":19,"source_url":"https://www.powiis.edu.my/","retrieved_date":"2026-12-19","evidence":"balik pulau For Ages 11 – 19"}
+  ]
+}

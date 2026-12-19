@@ -1,0 +1,15 @@
+{
+  "id": "my-penang-stonyhurst-international-school-penang",
+  "status": "active",
+  "fetch_log": "data/raw/malaysia/stonyhurst-international-school-penang/2026-12-19.fetch.json",
+  "output": "data/schools/malaysia/stonyhurst-international-school-penang.json",
+  "claims": [
+    {"path":"contact.website","value":"https://www.stonyhurstpenang.edu.my/"},
+    {"path":"name","value":"Stonyhurst International School Penang","source_url":"https://www.stonyhurstpenang.edu.my/","retrieved_date":"2026-12-19","evidence":"Stonyhurst International School Penang"},
+    {"path":"location.city","value":"Penang","source_url":"https://www.stonyhurstpenang.edu.my/","retrieved_date":"2026-12-19","evidence":"Stonyhurst International School Penang"},
+    {"path":"location.address","value":"3, Jalan Seri Tg Pinang, Bandar Tanjung Pinang, 10470 Tanjung Tokong Pulau Pinang","source_url":"https://www.stonyhurstpenang.edu.my/contact-us/","retrieved_date":"2026-12-19","evidence":"3, Jalan Seri Tg Pinang, Bandar Tanjung Pinang, 10470 Tanjung Tokong Pulau Pinang"},
+    {"path":"curricula[0]","value":"British Curriculum","source_url":"https://www.stonyhurstpenang.edu.my/","retrieved_date":"2026-12-19","evidence":"British Curriculum Excellence"},
+    {"path":"age_range.min","value":3,"source_url":"https://www.stonyhurstpenang.edu.my/","retrieved_date":"2026-12-19","evidence":"Ages 3–5 EYFS"},
+    {"path":"age_range.max","value":18,"source_url":"https://www.stonyhurstpenang.edu.my/","retrieved_date":"2026-12-19","evidence":"Ages 16–18 Sixth Form"}
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "my-penang-straits-international-school-penang",
+  "status": "active",
+  "fetch_log": "data/raw/malaysia/straits-international-school-penang/2026-12-19.fetch.json",
+  "output": "data/schools/malaysia/straits-international-school-penang.json",
+  "claims": [
+    {"path":"contact.website","value":"https://www.penangsisgroup.edu.my/"},
+    {"path":"name","value":"Straits International School Penang","source_url":"https://www.penangsisgroup.edu.my/","retrieved_date":"2026-12-19","evidence":"Straits International School Penang"},
+    {"path":"location.country","value":"Malaysia","source_url":"https://www.penangsisgroup.edu.my/","retrieved_date":"2026-12-19","evidence":"international school in Penang, Malaysia"},
+    {"path":"location.city","value":"Penang","source_url":"https://www.penangsisgroup.edu.my/","retrieved_date":"2026-12-19","evidence":"international school in Penang, Malaysia"},
+    {"path":"location.address","value":"11900 Bayan Lepas Penang, MY","source_url":"https://www.penangsisgroup.edu.my/","retrieved_date":"2026-12-19","evidence":"11900 Bayan Lepas Penang, MY"},
+    {"path":"curricula[0]","value":"National Curriculum for England","source_url":"https://www.penangsisgroup.edu.my/","retrieved_date":"2026-12-19","evidence":"through the National Curriculum for England and Cambridge curriculum"},
+    {"path":"curricula[1]","value":"Cambridge curriculum","source_url":"https://www.penangsisgroup.edu.my/","retrieved_date":"2026-12-19","evidence":"through the National Curriculum for England and Cambridge curriculum"},
+    {"path":"age_range.min","value":3,"source_url":"https://www.penangsisgroup.edu.my/","retrieved_date":"2026-12-19","evidence":"Ages 3 to 16"},
+    {"path":"age_range.max","value":16,"source_url":"https://www.penangsisgroup.edu.my/","retrieved_date":"2026-12-19","evidence":"Ages 3 to 16"},
+    {"path":"languages.instruction[0]","value":"English","source_url":"https://www.penangsisgroup.edu.my/","retrieved_date":"2026-12-19","evidence":"actively learning English, Bahasa Melayu and Mandarin"},
+    {"path":"languages.instruction[1]","value":"Bahasa Melayu","source_url":"https://www.penangsisgroup.edu.my/","retrieved_date":"2026-12-19","evidence":"actively learning English, Bahasa Melayu and Mandarin"},
+    {"path":"languages.instruction[2]","value":"Mandarin","source_url":"https://www.penangsisgroup.edu.my/","retrieved_date":"2026-12-19","evidence":"actively learning English, Bahasa Melayu and Mandarin"}
+  ]
+}

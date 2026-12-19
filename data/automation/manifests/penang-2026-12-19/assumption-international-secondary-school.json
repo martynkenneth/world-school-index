@@ -1,0 +1,14 @@
+{
+  "id": "my-penang-assumption-international-secondary-school",
+  "status": "active",
+  "fetch_log": "data/raw/malaysia/assumption-international-secondary-school/2026-12-19.fetch.json",
+  "output": "data/schools/malaysia/assumption-international-secondary-school.json",
+  "claims": [
+    {"path":"contact.website","value":"https://assumption.edu.my/"},
+    {"path":"name","value":"Assumption International Secondary School","source_url":"https://assumption.edu.my/","retrieved_date":"2026-12-19","evidence":"Assumption International Secondary School"},
+    {"path":"location.country","value":"Malaysia","source_url":"https://assumption.edu.my/","retrieved_date":"2026-12-19","evidence":"average income parent in Malaysia"},
+    {"path":"location.city","value":"Penang","source_url":"https://assumption.edu.my/","retrieved_date":"2026-12-19","evidence":"2077, Jalan Kulim, 14000 Bukit Mertajam, Penang."},
+    {"path":"location.address","value":"2077, Jalan Kulim, 14000 Bukit Mertajam, Penang.","source_url":"https://assumption.edu.my/","retrieved_date":"2026-12-19","evidence":"2077, Jalan Kulim, 14000 Bukit Mertajam, Penang."},
+    {"path":"curricula[0]","value":"IGCSE Cambridge","source_url":"https://assumption.edu.my/","retrieved_date":"2026-12-19","evidence":"Our Learning Programs From IGCSE Cambridge"}
+  ]
+}

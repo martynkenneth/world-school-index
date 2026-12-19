@@ -90,4 +90,22 @@ export const globalSourceRegistry: DiscoverySource[] = [
     useFor: ["candidate discovery", "inspection and registration verification"],
     reviewCadenceDays: 90,
   },
+  {
+    id: "fobisia-member-schools",
+    name: "Federation of British International Schools in Asia member directory",
+    url: "https://www.fobisia.org/our-members/member-school",
+    authority: "association",
+    geographicScope: "Asia",
+    useFor: ["candidate discovery", "membership verification"],
+    reviewCadenceDays: 90,
+  },
+  {
+    id: "study-penang-members",
+    name: "StudyPENANG international school members",
+    url: "https://studypenang.gov.my/",
+    authority: "association",
+    geographicScope: "Penang, Malaysia",
+    useFor: ["candidate discovery", "campus location screening"],
+    reviewCadenceDays: 90,
+  },
 ];

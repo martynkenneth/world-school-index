@@ -1,0 +1,19 @@
+{
+  "id": "my-penang-tenby-schools-penang",
+  "status": "active",
+  "fetch_log": "data/raw/malaysia/tenby-schools-penang/2026-12-19.fetch.json",
+  "output": "data/schools/malaysia/tenby-schools-penang.json",
+  "claims": [
+    {"path":"contact.website","value":"https://www.tenby.edu.my/penang"},
+    {"path":"name","value":"Tenby Schools Penang","source_url":"https://www.tenby.edu.my/penang","retrieved_date":"2026-12-19","evidence":"Tenby Schools Penang"},
+    {"path":"location.country","value":"Malaysia","source_url":"https://www.tenby.edu.my/penang","retrieved_date":"2026-12-19","evidence":"multicultural society of Malaysia"},
+    {"path":"location.city","value":"Penang","source_url":"https://www.tenby.edu.my/penang","retrieved_date":"2026-12-19","evidence":"Tenby Schools Penang"},
+    {"path":"location.address","value":"2, Lintang Lembah Permai 1, Tanjung Tokong Tanjung Bungah, Pulau Pinang, MY","source_url":"https://www.tenby.edu.my/penang","retrieved_date":"2026-12-19","evidence":"2, Lintang Lembah Permai 1, Tanjung Tokong Tanjung Bungah, Pulau Pinang, MY"},
+    {"path":"curricula[0]","value":"British curriculum","source_url":"https://www.tenby.edu.my/penang","retrieved_date":"2026-12-19","evidence":"British curriculum is taught by expert educators"},
+    {"path":"age_range.min","value":3,"source_url":"https://www.tenby.edu.my/penang","retrieved_date":"2026-12-19","evidence":"Age 3 - 17 years"},
+    {"path":"age_range.max","value":17,"source_url":"https://www.tenby.edu.my/penang","retrieved_date":"2026-12-19","evidence":"Age 3 - 17 years"},
+    {"path":"fees.academic_year","value":"2026-2027","source_url":"https://www.tenby.edu.my/penang/admissions/tuition-fees","retrieved_date":"2026-12-19","evidence":"2026-2027 Academic Year"},
+    {"path":"fees.by_year_group[0].label","value":"Nursery","source_url":"https://www.tenby.edu.my/penang/admissions/tuition-fees","retrieved_date":"2026-12-19","evidence":"3-4 Nursery 5,413"},
+    {"path":"fees.by_year_group[0].tuition","value":"5,413","source_url":"https://www.tenby.edu.my/penang/admissions/tuition-fees","retrieved_date":"2026-12-19","evidence":"3-4 Nursery 5,413"}
+  ]
+}

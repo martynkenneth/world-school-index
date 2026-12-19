@@ -409,30 +409,41 @@ test("renders the nine new Singapore provisional profiles without indexing them"
   }
 });
 
-test("exports and renders the first Kuala Lumpur collection without indexing thin records", async () => {
+test("exports and renders the Kuala Lumpur and Penang collections without indexing thin records", async () => {
   const dataExport = JSON.parse(await readFile(
     new URL("../public/data/malaysia-schools.json", import.meta.url),
     "utf8",
   ));
-  const [countryResponse, cityResponse, schoolResponse] = await Promise.all([
+  const [countryResponse, cityResponse, penangResponse, schoolResponse, penangSchoolResponse] = await Promise.all([
     render("/countries/malaysia"),
     render("/cities/kuala-lumpur"),
+    render("/cities/penang"),
     render("/schools/cempaka-damansara-heights"),
+    render("/schools/straits-international-school-penang"),
   ]);
   assert.equal(dataExport.schemaVersion, "2.0");
-  assert.equal(dataExport.recordCount, 11);
-  assert.equal(dataExport.entities.schools.length, 11);
+  assert.equal(dataExport.recordCount, 19);
+  assert.equal(dataExport.entities.schools.length, 19);
   assert.equal(countryResponse.status, 200);
   assert.equal(cityResponse.status, 200);
+  assert.equal(penangResponse.status, 200);
   assert.equal(schoolResponse.status, 200);
+  assert.equal(penangSchoolResponse.status, 200);
   const countryHtml = await countryResponse.text();
   const schoolHtml = await schoolResponse.text();
+  const penangHtml = await penangResponse.text();
+  const penangSchoolHtml = await penangSchoolResponse.text();
   assert.match(countryHtml, /International Schools in Malaysia/);
-  assert.match(countryHtml, /11<\/strong><span>school profiles/);
+  assert.match(countryHtml, /19<\/strong><span>school profiles/);
   assert.match(countryHtml, /href="\/data\/malaysia-schools\.json"/);
   assert.match(schoolHtml, /Cempaka Damansara Heights/);
   assert.match(schoolHtml, /name="robots" content="noindex,\s*follow"/);
   assert.match(schoolHtml, /Official sources checked/);
+  assert.match(penangHtml, /International Schools in Penang/);
+  assert.match(penangHtml, /8<!-- --> official-source-linked profiles/);
+  assert.match(penangSchoolHtml, /Straits International School Penang/);
+  assert.match(penangSchoolHtml, /name="robots" content="noindex,\s*follow"/);
+  assert.match(penangSchoolHtml, /Official sources checked/);
 });
 
 test("surfaces the source-backed Bangkok fee answer on the existing city hub", async () => {

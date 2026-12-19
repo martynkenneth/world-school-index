@@ -99,6 +99,14 @@ import taylorsInternationalSchoolKualaLumpur from "./schools/malaysia/taylors-in
 import aliceSmithSchool from "./schools/malaysia/alice-smith-school.json";
 import imasKualaLumpur from "./schools/malaysia/international-modern-arabic-school.json";
 import sriSempurnaInternationalSchool from "./schools/malaysia/sri-sempurna-international-school.json";
+import assumptionInternationalSecondarySchool from "./schools/malaysia/assumption-international-secondary-school.json";
+import internationalSchoolOfPenangUplands from "./schools/malaysia/international-school-of-penang-uplands.json";
+import powiisBalikPulau from "./schools/malaysia/prince-of-wales-island-international-school-balik-pulau.json";
+import powiisTanjungBungah from "./schools/malaysia/prince-of-wales-island-international-school-tanjung-bungah.json";
+import sriKduInternationalSchoolPenang from "./schools/malaysia/sri-kdu-international-school-penang.json";
+import stChristophersInternationalSchoolPenang from "./schools/malaysia/st-christophers-international-school-penang.json";
+import straitsInternationalSchoolPenang from "./schools/malaysia/straits-international-school-penang.json";
+import tenbySchoolsPenang from "./schools/malaysia/tenby-schools-penang.json";
 
 type ProvenanceEntry = {
   conflict: boolean;
@@ -233,6 +241,14 @@ const strictRecords: Record<string, StrictSchoolRecord> = {
   "sayfol-international-school": sayfolInternationalSchool as StrictSchoolRecord,
   "st-johns-international-secondary-school": stJohnsInternationalSecondarySchool as StrictSchoolRecord,
   "taylors-international-school-kuala-lumpur": taylorsInternationalSchoolKualaLumpur as StrictSchoolRecord,
+  "assumption-international-secondary-school": assumptionInternationalSecondarySchool as StrictSchoolRecord,
+  "international-school-of-penang-uplands": internationalSchoolOfPenangUplands as StrictSchoolRecord,
+  "prince-of-wales-island-international-school-balik-pulau": powiisBalikPulau as StrictSchoolRecord,
+  "prince-of-wales-island-international-school-tanjung-bungah": powiisTanjungBungah as StrictSchoolRecord,
+  "sri-kdu-international-school-penang": sriKduInternationalSchoolPenang as StrictSchoolRecord,
+  "st-christophers-international-school-penang": stChristophersInternationalSchoolPenang as StrictSchoolRecord,
+  "straits-international-school-penang": straitsInternationalSchoolPenang as StrictSchoolRecord,
+  "tenby-schools-penang": tenbySchoolsPenang as StrictSchoolRecord,
 };
 
 export function getStrictRecord(slug: string) {

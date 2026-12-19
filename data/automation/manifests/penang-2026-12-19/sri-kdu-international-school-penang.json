@@ -1,0 +1,17 @@
+{
+  "id": "my-penang-sri-kdu-international-school-penang",
+  "status": "active",
+  "fetch_log": "data/raw/malaysia/sri-kdu-international-school-penang/2026-12-19.fetch.json",
+  "output": "data/schools/malaysia/sri-kdu-international-school-penang.json",
+  "claims": [
+    {"path":"contact.website","value":"https://srikdu.edu.my/penang/"},
+    {"path":"name","value":"Sri KDU International School Penang","source_url":"https://srikdu.edu.my/penang/","retrieved_date":"2026-12-19","evidence":"Sri KDU International School Penang"},
+    {"path":"location.country","value":"Malaysia","source_url":"https://srikdu.edu.my/penang/about-us/","retrieved_date":"2026-12-19","evidence":"students from Malaysia and around the world"},
+    {"path":"location.city","value":"Penang","source_url":"https://srikdu.edu.my/penang/","retrieved_date":"2026-12-19","evidence":"Sri KDU International School Penang"},
+    {"path":"location.address","value":"No. 2, Persiaran Mutiara 5, Pusat Komersial Bandar Tasek Mutiara, 14120 Simpang Ampat, Pulau Pinang","source_url":"https://srikdu.edu.my/penang/","retrieved_date":"2026-12-19","evidence":"No. 2, Persiaran Mutiara 5, Pusat Komersial Bandar Tasek Mutiara, 14120 Simpang Ampat, Pulau Pinang"},
+    {"path":"curricula[0]","value":"English National Curriculum","source_url":"https://srikdu.edu.my/penang/about-us/","retrieved_date":"2026-12-19","evidence":"through an enhanced form of the English National Curriculum"},
+    {"path":"age_range.min","value":3,"source_url":"https://srikdu.edu.my/penang/","retrieved_date":"2026-12-19","evidence":"from the age of 3 to 18 years"},
+    {"path":"age_range.max","value":18,"source_url":"https://srikdu.edu.my/penang/","retrieved_date":"2026-12-19","evidence":"from the age of 3 to 18 years"},
+    {"path":"languages.instruction[0]","value":"English language","source_url":"https://srikdu.edu.my/penang/about-us/","retrieved_date":"2026-12-19","evidence":"curriculum programme in the English language"}
+  ]
+}

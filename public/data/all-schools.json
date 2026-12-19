@@ -1,7 +1,7 @@
 {
   "schemaVersion": "2.0",
-  "generatedOn": "2026-12-18",
-  "recordCount": 129,
+  "generatedOn": "2026-12-19",
+  "recordCount": 137,
   "entities": {
     "schools": [
       {
@@ -1201,6 +1201,78 @@
         "canonicalName": "IMAS Kuala Lumpur",
         "shortName": "IMAS Kuala Lumpur",
         "slug": "international-modern-arabic-school",
+        "countryCode": "MY",
+        "status": "operating",
+        "ownership": "Not published by the school"
+      },
+      {
+        "id": "school:my:prince-of-wales-island-international-school-balik-pulau",
+        "canonicalName": "POWIIS Balik Pulau",
+        "shortName": "POWIIS Balik Pulau",
+        "slug": "prince-of-wales-island-international-school-balik-pulau",
+        "countryCode": "MY",
+        "status": "operating",
+        "ownership": "Not published by the school"
+      },
+      {
+        "id": "school:my:prince-of-wales-island-international-school-tanjung-bungah",
+        "canonicalName": "POWIIS Tanjung Bungah",
+        "shortName": "POWIIS Tanjung Bungah",
+        "slug": "prince-of-wales-island-international-school-tanjung-bungah",
+        "countryCode": "MY",
+        "status": "operating",
+        "ownership": "Not published by the school"
+      },
+      {
+        "id": "school:my:st-christophers-international-school-penang",
+        "canonicalName": "St. Christopher's International School",
+        "shortName": "St. Christopher's International School",
+        "slug": "st-christophers-international-school-penang",
+        "countryCode": "MY",
+        "status": "operating",
+        "ownership": "Not published by the school"
+      },
+      {
+        "id": "school:my:international-school-of-penang-uplands",
+        "canonicalName": "The International School of Penang (Uplands)",
+        "shortName": "Uplands",
+        "slug": "international-school-of-penang-uplands",
+        "countryCode": "MY",
+        "status": "operating",
+        "ownership": "Not published by the school"
+      },
+      {
+        "id": "school:my:sri-kdu-international-school-penang",
+        "canonicalName": "Sri KDU International School Penang",
+        "shortName": "Sri KDU Penang",
+        "slug": "sri-kdu-international-school-penang",
+        "countryCode": "MY",
+        "status": "operating",
+        "ownership": "Not published by the school"
+      },
+      {
+        "id": "school:my:tenby-schools-penang",
+        "canonicalName": "Tenby Schools Penang",
+        "shortName": "Tenby Penang",
+        "slug": "tenby-schools-penang",
+        "countryCode": "MY",
+        "status": "operating",
+        "ownership": "Not published by the school"
+      },
+      {
+        "id": "school:my:straits-international-school-penang",
+        "canonicalName": "Straits International School Penang",
+        "shortName": "Straits Penang",
+        "slug": "straits-international-school-penang",
+        "countryCode": "MY",
+        "status": "operating",
+        "ownership": "Not published by the school"
+      },
+      {
+        "id": "school:my:assumption-international-secondary-school",
+        "canonicalName": "Assumption International Secondary School",
+        "shortName": "Assumption International Secondary School",
+        "slug": "assumption-international-secondary-school",
         "countryCode": "MY",
         "status": "operating",
         "ownership": "Not published by the school"
@@ -2495,6 +2567,86 @@
         "city": "Kuala Lumpur",
         "citySlug": "kuala-lumpur",
         "region": "Kuala Lumpur",
+        "campusType": "unknown"
+      },
+      {
+        "id": "campus:my:prince-of-wales-island-international-school-balik-pulau:main",
+        "schoolId": "school:my:prince-of-wales-island-international-school-balik-pulau",
+        "name": "POWIIS Balik Pulau main campus",
+        "countryCode": "MY",
+        "city": "Penang",
+        "citySlug": "penang",
+        "region": "Penang Island · Balik Pulau",
+        "campusType": "unknown"
+      },
+      {
+        "id": "campus:my:prince-of-wales-island-international-school-tanjung-bungah:main",
+        "schoolId": "school:my:prince-of-wales-island-international-school-tanjung-bungah",
+        "name": "POWIIS Tanjung Bungah main campus",
+        "countryCode": "MY",
+        "city": "Penang",
+        "citySlug": "penang",
+        "region": "Penang Island · Tanjung Bungah",
+        "campusType": "unknown"
+      },
+      {
+        "id": "campus:my:st-christophers-international-school-penang:main",
+        "schoolId": "school:my:st-christophers-international-school-penang",
+        "name": "St. Christopher's International School main campus",
+        "countryCode": "MY",
+        "city": "Penang",
+        "citySlug": "penang",
+        "region": "Penang Island · George Town",
+        "campusType": "unknown"
+      },
+      {
+        "id": "campus:my:international-school-of-penang-uplands:main",
+        "schoolId": "school:my:international-school-of-penang-uplands",
+        "name": "Uplands main campus",
+        "countryCode": "MY",
+        "city": "Penang",
+        "citySlug": "penang",
+        "region": "Penang Island · Batu Ferringhi",
+        "campusType": "unknown"
+      },
+      {
+        "id": "campus:my:sri-kdu-international-school-penang:main",
+        "schoolId": "school:my:sri-kdu-international-school-penang",
+        "name": "Sri KDU Penang main campus",
+        "countryCode": "MY",
+        "city": "Penang",
+        "citySlug": "penang",
+        "region": "Mainland Penang · Simpang Ampat",
+        "campusType": "unknown"
+      },
+      {
+        "id": "campus:my:tenby-schools-penang:main",
+        "schoolId": "school:my:tenby-schools-penang",
+        "name": "Tenby Penang main campus",
+        "countryCode": "MY",
+        "city": "Penang",
+        "citySlug": "penang",
+        "region": "Penang Island · Tanjung Bungah",
+        "campusType": "unknown"
+      },
+      {
+        "id": "campus:my:straits-international-school-penang:main",
+        "schoolId": "school:my:straits-international-school-penang",
+        "name": "Straits Penang main campus",
+        "countryCode": "MY",
+        "city": "Penang",
+        "citySlug": "penang",
+        "region": "Penang Island · Bayan Lepas",
+        "campusType": "unknown"
+      },
+      {
+        "id": "campus:my:assumption-international-secondary-school:main",
+        "schoolId": "school:my:assumption-international-secondary-school",
+        "name": "Assumption International Secondary School main campus",
+        "countryCode": "MY",
+        "city": "Penang",
+        "citySlug": "penang",
+        "region": "Mainland Penang · Bukit Mertajam",
         "campusType": "unknown"
       }
     ],
@@ -4402,6 +4554,69 @@
         "campusId": "campus:my:international-modern-arabic-school:main",
         "programme": "Cambridge A Levels",
         "sourceId": "source:my:international-modern-arabic-school:official"
+      },
+      {
+        "id": "programme:my:prince-of-wales-island-international-school-balik-pulau:1",
+        "schoolId": "school:my:prince-of-wales-island-international-school-balik-pulau",
+        "campusId": "campus:my:prince-of-wales-island-international-school-balik-pulau:main",
+        "programme": "British style curriculum",
+        "sourceId": "source:my:prince-of-wales-island-international-school-balik-pulau:official"
+      },
+      {
+        "id": "programme:my:prince-of-wales-island-international-school-tanjung-bungah:1",
+        "schoolId": "school:my:prince-of-wales-island-international-school-tanjung-bungah",
+        "campusId": "campus:my:prince-of-wales-island-international-school-tanjung-bungah:main",
+        "programme": "British style curriculum",
+        "sourceId": "source:my:prince-of-wales-island-international-school-tanjung-bungah:official"
+      },
+      {
+        "id": "programme:my:st-christophers-international-school-penang:1",
+        "schoolId": "school:my:st-christophers-international-school-penang",
+        "campusId": "campus:my:st-christophers-international-school-penang:main",
+        "programme": "International curriculum",
+        "sourceId": "source:my:st-christophers-international-school-penang:official"
+      },
+      {
+        "id": "programme:my:international-school-of-penang-uplands:1",
+        "schoolId": "school:my:international-school-of-penang-uplands",
+        "campusId": "campus:my:international-school-of-penang-uplands:main",
+        "programme": "IB World School",
+        "sourceId": "source:my:international-school-of-penang-uplands:official"
+      },
+      {
+        "id": "programme:my:sri-kdu-international-school-penang:1",
+        "schoolId": "school:my:sri-kdu-international-school-penang",
+        "campusId": "campus:my:sri-kdu-international-school-penang:main",
+        "programme": "English National Curriculum",
+        "sourceId": "source:my:sri-kdu-international-school-penang:official"
+      },
+      {
+        "id": "programme:my:tenby-schools-penang:1",
+        "schoolId": "school:my:tenby-schools-penang",
+        "campusId": "campus:my:tenby-schools-penang:main",
+        "programme": "British curriculum",
+        "sourceId": "source:my:tenby-schools-penang:official"
+      },
+      {
+        "id": "programme:my:straits-international-school-penang:1",
+        "schoolId": "school:my:straits-international-school-penang",
+        "campusId": "campus:my:straits-international-school-penang:main",
+        "programme": "National Curriculum for England",
+        "sourceId": "source:my:straits-international-school-penang:official"
+      },
+      {
+        "id": "programme:my:straits-international-school-penang:2",
+        "schoolId": "school:my:straits-international-school-penang",
+        "campusId": "campus:my:straits-international-school-penang:main",
+        "programme": "Cambridge curriculum",
+        "sourceId": "source:my:straits-international-school-penang:official"
+      },
+      {
+        "id": "programme:my:assumption-international-secondary-school:1",
+        "schoolId": "school:my:assumption-international-secondary-school",
+        "campusId": "campus:my:assumption-international-secondary-school:main",
+        "programme": "IGCSE Cambridge",
+        "sourceId": "source:my:assumption-international-secondary-school:official"
       }
     ],
     "accreditations": [
@@ -5040,6 +5255,13 @@
         "schoolId": "school:my:charterhouse-malaysia",
         "accreditation": "British Schools Overseas",
         "sourceId": "source:my:charterhouse-malaysia:official",
+        "status": "recorded"
+      },
+      {
+        "id": "accreditation:my:international-school-of-penang-uplands:1",
+        "schoolId": "school:my:international-school-of-penang-uplands",
+        "accreditation": "IB World School",
+        "sourceId": "source:my:international-school-of-penang-uplands:official",
         "status": "recorded"
       }
     ],
@@ -6978,6 +7200,126 @@
           "age-range",
           "language"
         ]
+      },
+      {
+        "id": "source:my:prince-of-wales-island-international-school-balik-pulau:official",
+        "schoolId": "school:my:prince-of-wales-island-international-school-balik-pulau",
+        "type": "official-school",
+        "publisher": "POWIIS Balik Pulau",
+        "url": "https://www.powiis.edu.my/",
+        "observedOn": "2026-12-19",
+        "supports": [
+          "identity",
+          "location",
+          "curriculum",
+          "age-range",
+          "language"
+        ]
+      },
+      {
+        "id": "source:my:prince-of-wales-island-international-school-tanjung-bungah:official",
+        "schoolId": "school:my:prince-of-wales-island-international-school-tanjung-bungah",
+        "type": "official-school",
+        "publisher": "POWIIS Tanjung Bungah",
+        "url": "https://www.powiis.edu.my/",
+        "observedOn": "2026-12-19",
+        "supports": [
+          "identity",
+          "location",
+          "curriculum",
+          "age-range",
+          "language"
+        ]
+      },
+      {
+        "id": "source:my:st-christophers-international-school-penang:official",
+        "schoolId": "school:my:st-christophers-international-school-penang",
+        "type": "official-school",
+        "publisher": "St. Christopher's International School",
+        "url": "https://www.scips.org.my/",
+        "observedOn": "2026-12-19",
+        "supports": [
+          "identity",
+          "location",
+          "curriculum",
+          "age-range",
+          "language"
+        ]
+      },
+      {
+        "id": "source:my:international-school-of-penang-uplands:official",
+        "schoolId": "school:my:international-school-of-penang-uplands",
+        "type": "official-school",
+        "publisher": "The International School of Penang (Uplands)",
+        "url": "https://www.uplands.org/",
+        "observedOn": "2026-12-19",
+        "supports": [
+          "identity",
+          "location",
+          "curriculum",
+          "age-range",
+          "language"
+        ]
+      },
+      {
+        "id": "source:my:sri-kdu-international-school-penang:official",
+        "schoolId": "school:my:sri-kdu-international-school-penang",
+        "type": "official-school",
+        "publisher": "Sri KDU International School Penang",
+        "url": "https://srikdu.edu.my/penang/",
+        "observedOn": "2026-12-19",
+        "supports": [
+          "identity",
+          "location",
+          "curriculum",
+          "age-range",
+          "language"
+        ]
+      },
+      {
+        "id": "source:my:tenby-schools-penang:official",
+        "schoolId": "school:my:tenby-schools-penang",
+        "type": "official-school",
+        "publisher": "Tenby Schools Penang",
+        "url": "https://www.tenby.edu.my/penang/admissions/tuition-fees",
+        "observedOn": "2026-12-19",
+        "supports": [
+          "identity",
+          "location",
+          "curriculum",
+          "age-range",
+          "language"
+        ]
+      },
+      {
+        "id": "source:my:straits-international-school-penang:official",
+        "schoolId": "school:my:straits-international-school-penang",
+        "type": "official-school",
+        "publisher": "Straits International School Penang",
+        "url": "https://www.penangsisgroup.edu.my/",
+        "observedOn": "2026-12-19",
+        "supports": [
+          "identity",
+          "location",
+          "curriculum",
+          "age-range",
+          "language"
+        ]
+      },
+      {
+        "id": "source:my:assumption-international-secondary-school:official",
+        "schoolId": "school:my:assumption-international-secondary-school",
+        "type": "official-school",
+        "publisher": "Assumption International Secondary School",
+        "url": "https://assumption.edu.my/",
+        "observedOn": "2026-12-19",
+        "supports": [
+          "identity",
+          "location",
+          "curriculum",
+          "age-range",
+          "language"
+        ]
       }
     ],
     "verifications": [
@@ -8140,6 +8482,78 @@
         "verifiedOn": "2026-12-18",
         "sourceIds": [
           "source:my:international-modern-arabic-school:official"
+        ]
+      },
+      {
+        "id": "verification:my:prince-of-wales-island-international-school-balik-pulau:2026-12-19",
+        "schoolId": "school:my:prince-of-wales-island-international-school-balik-pulau",
+        "level": "core",
+        "verifiedOn": "2026-12-19",
+        "sourceIds": [
+          "source:my:prince-of-wales-island-international-school-balik-pulau:official"
+        ]
+      },
+      {
+        "id": "verification:my:prince-of-wales-island-international-school-tanjung-bungah:2026-12-19",
+        "schoolId": "school:my:prince-of-wales-island-international-school-tanjung-bungah",
+        "level": "core",
+        "verifiedOn": "2026-12-19",
+        "sourceIds": [
+          "source:my:prince-of-wales-island-international-school-tanjung-bungah:official"
+        ]
+      },
+      {
+        "id": "verification:my:st-christophers-international-school-penang:2026-12-19",
+        "schoolId": "school:my:st-christophers-international-school-penang",
+        "level": "core",
+        "verifiedOn": "2026-12-19",
+        "sourceIds": [
+          "source:my:st-christophers-international-school-penang:official"
+        ]
+      },
+      {
+        "id": "verification:my:international-school-of-penang-uplands:2026-12-19",
+        "schoolId": "school:my:international-school-of-penang-uplands",
+        "level": "core",
+        "verifiedOn": "2026-12-19",
+        "sourceIds": [
+          "source:my:international-school-of-penang-uplands:official"
+        ]
+      },
+      {
+        "id": "verification:my:sri-kdu-international-school-penang:2026-12-19",
+        "schoolId": "school:my:sri-kdu-international-school-penang",
+        "level": "core",
+        "verifiedOn": "2026-12-19",
+        "sourceIds": [
+          "source:my:sri-kdu-international-school-penang:official"
+        ]
+      },
+      {
+        "id": "verification:my:tenby-schools-penang:2026-12-19",
+        "schoolId": "school:my:tenby-schools-penang",
+        "level": "core",
+        "verifiedOn": "2026-12-19",
+        "sourceIds": [
+          "source:my:tenby-schools-penang:official"
+        ]
+      },
+      {
+        "id": "verification:my:straits-international-school-penang:2026-12-19",
+        "schoolId": "school:my:straits-international-school-penang",
+        "level": "core",
+        "verifiedOn": "2026-12-19",
+        "sourceIds": [
+          "source:my:straits-international-school-penang:official"
+        ]
+      },
+      {
+        "id": "verification:my:assumption-international-secondary-school:2026-12-19",
+        "schoolId": "school:my:assumption-international-secondary-school",
+        "level": "core",
+        "verifiedOn": "2026-12-19",
+        "sourceIds": [
+          "source:my:assumption-international-secondary-school:official"
         ]
       }
     ]
@@ -11376,6 +11790,193 @@
       "website": "https://kl.imas.edu.my/",
       "sourceUrl": "https://imas.edu.my/",
       "verifiedOn": "2026-12-18",
+      "indexable": false
+    },
+    {
+      "name": "POWIIS Balik Pulau",
+      "shortName": "POWIIS Balik Pulau",
+      "slug": "prince-of-wales-island-international-school-balik-pulau",
+      "country": "Malaysia",
+      "countrySlug": "malaysia",
+      "countryCode": "MY",
+      "city": "Penang",
+      "citySlug": "penang",
+      "region": "Penang Island · Balik Pulau",
+      "curricula": [
+        "British style curriculum"
+      ],
+      "ageRange": "11–19",
+      "language": "Not published by the school",
+      "schoolType": "Not published by the school",
+      "ownership": "Not published by the school",
+      "accreditation": [],
+      "website": "https://www.powiis.edu.my/",
+      "sourceUrl": "https://www.powiis.edu.my/",
+      "verifiedOn": "2026-12-19",
+      "indexable": false
+    },
+    {
+      "name": "POWIIS Tanjung Bungah",
+      "shortName": "POWIIS Tanjung Bungah",
+      "slug": "prince-of-wales-island-international-school-tanjung-bungah",
+      "country": "Malaysia",
+      "countrySlug": "malaysia",
+      "countryCode": "MY",
+      "city": "Penang",
+      "citySlug": "penang",
+      "region": "Penang Island · Tanjung Bungah",
+      "curricula": [
+        "British style curriculum"
+      ],
+      "ageRange": "3–13",
+      "language": "Not published by the school",
+      "schoolType": "Not published by the school",
+      "ownership": "Not published by the school",
+      "accreditation": [],
+      "website": "https://www.powiis.edu.my/",
+      "sourceUrl": "https://www.powiis.edu.my/",
+      "verifiedOn": "2026-12-19",
+      "indexable": false
+    },
+    {
+      "name": "St. Christopher's International School",
+      "shortName": "St. Christopher's International School",
+      "slug": "st-christophers-international-school-penang",
+      "country": "Malaysia",
+      "countrySlug": "malaysia",
+      "countryCode": "MY",
+      "city": "Penang",
+      "citySlug": "penang",
+      "region": "Penang Island · George Town",
+      "curricula": [
+        "International curriculum"
+      ],
+      "ageRange": "Not published by the school",
+      "language": "Not published by the school",
+      "schoolType": "Not published by the school",
+      "ownership": "Not published by the school",
+      "accreditation": [],
+      "website": "https://www.scips.org.my/",
+      "sourceUrl": "https://www.scips.org.my/",
+      "verifiedOn": "2026-12-19",
+      "indexable": false
+    },
+    {
+      "name": "The International School of Penang (Uplands)",
+      "shortName": "Uplands",
+      "slug": "international-school-of-penang-uplands",
+      "country": "Malaysia",
+      "countrySlug": "malaysia",
+      "countryCode": "MY",
+      "city": "Penang",
+      "citySlug": "penang",
+      "region": "Penang Island · Batu Ferringhi",
+      "curricula": [
+        "IB World School"
+      ],
+      "ageRange": "Not published by the school",
+      "language": "Not published by the school",
+      "schoolType": "Not published by the school",
+      "ownership": "Not published by the school",
+      "accreditation": [
+        "IB World School"
+      ],
+      "website": "https://www.uplands.org/",
+      "sourceUrl": "https://www.uplands.org/",
+      "verifiedOn": "2026-12-19",
+      "indexable": false
+    },
+    {
+      "name": "Sri KDU International School Penang",
+      "shortName": "Sri KDU Penang",
+      "slug": "sri-kdu-international-school-penang",
+      "country": "Malaysia",
+      "countrySlug": "malaysia",
+      "countryCode": "MY",
+      "city": "Penang",
+      "citySlug": "penang",
+      "region": "Mainland Penang · Simpang Ampat",
+      "curricula": [
+        "English National Curriculum"
+      ],
+      "ageRange": "3–18",
+      "language": "English language",
+      "schoolType": "Not published by the school",
+      "ownership": "Not published by the school",
+      "accreditation": [],
+      "website": "https://srikdu.edu.my/penang/",
+      "sourceUrl": "https://srikdu.edu.my/penang/",
+      "verifiedOn": "2026-12-19",
+      "indexable": false
+    },
+    {
+      "name": "Tenby Schools Penang",
+      "shortName": "Tenby Penang",
+      "slug": "tenby-schools-penang",
+      "country": "Malaysia",
+      "countrySlug": "malaysia",
+      "countryCode": "MY",
+      "city": "Penang",
+      "citySlug": "penang",
+      "region": "Penang Island · Tanjung Bungah",
+      "curricula": [
+        "British curriculum"
+      ],
+      "ageRange": "3–17",
+      "language": "Not published by the school",
+      "schoolType": "Not published by the school",
+      "ownership": "Not published by the school",
+      "accreditation": [],
+      "website": "https://www.tenby.edu.my/penang",
+      "sourceUrl": "https://www.tenby.edu.my/penang/admissions/tuition-fees",
+      "verifiedOn": "2026-12-19",
+      "indexable": false
+    },
+    {
+      "name": "Straits International School Penang",
+      "shortName": "Straits Penang",
+      "slug": "straits-international-school-penang",
+      "country": "Malaysia",
+      "countrySlug": "malaysia",
+      "countryCode": "MY",
+      "city": "Penang",
+      "citySlug": "penang",
+      "region": "Penang Island · Bayan Lepas",
+      "curricula": [
+        "National Curriculum for England",
+        "Cambridge curriculum"
+      ],
+      "ageRange": "3–16",
+      "language": "English, Bahasa Melayu, Mandarin",
+      "schoolType": "Not published by the school",
+      "ownership": "Not published by the school",
+      "accreditation": [],
+      "website": "https://www.penangsisgroup.edu.my/",
+      "sourceUrl": "https://www.penangsisgroup.edu.my/",
+      "verifiedOn": "2026-12-19",
+      "indexable": false
+    },
+    {
+      "name": "Assumption International Secondary School",
+      "shortName": "Assumption International Secondary School",
+      "slug": "assumption-international-secondary-school",
+      "country": "Malaysia",
+      "countrySlug": "malaysia",
+      "countryCode": "MY",
+      "city": "Penang",
+      "citySlug": "penang",
+      "region": "Mainland Penang · Bukit Mertajam",
+      "curricula": [
+        "IGCSE Cambridge"
+      ],
+      "ageRange": "Not published by the school",
+      "language": "Not published by the school",
+      "schoolType": "Not published by the school",
+      "ownership": "Not published by the school",
+      "accreditation": [],
+      "website": "https://assumption.edu.my/",
+      "sourceUrl": "https://assumption.edu.my/",
+      "verifiedOn": "2026-12-19",
       "indexable": false
     }
   ]
