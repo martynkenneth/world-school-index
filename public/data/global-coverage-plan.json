@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedOn": "2026-12-19",
+  "generatedOn": "2026-12-20",
   "countries": [
     {
       "name": "Vietnam",
@@ -39,7 +39,7 @@
       "region": "Southeast Asia",
       "stage": "published",
       "stageLabel": "Published · expanding",
-      "nextStep": "Finish the Penang candidate inventory and revisit Kuala Lumpur evidence gaps.",
+      "nextStep": "Start the Johor Bahru candidate inventory and revisit Kuala Lumpur and Penang evidence gaps.",
       "wave": 2
     },
     {

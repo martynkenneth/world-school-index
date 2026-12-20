@@ -107,6 +107,10 @@ import sriKduInternationalSchoolPenang from "./schools/malaysia/sri-kdu-internat
 import stChristophersInternationalSchoolPenang from "./schools/malaysia/st-christophers-international-school-penang.json";
 import straitsInternationalSchoolPenang from "./schools/malaysia/straits-international-school-penang.json";
 import tenbySchoolsPenang from "./schools/malaysia/tenby-schools-penang.json";
+import fairviewInternationalSchoolPenang from "./schools/malaysia/fairview-international-school-penang.json";
+import alMashoorIdrissiInternationalSchool from "./schools/malaysia/al-mashoor-idrissi-international-school.json";
+import pelitaInternationalSchool from "./schools/malaysia/pelita-international-school.json";
+import wesleyMethodistSchoolPenangInternational from "./schools/malaysia/wesley-methodist-school-penang-international.json";
 
 type ProvenanceEntry = {
   conflict: boolean;
@@ -249,6 +253,10 @@ const strictRecords: Record<string, StrictSchoolRecord> = {
   "st-christophers-international-school-penang": stChristophersInternationalSchoolPenang as StrictSchoolRecord,
   "straits-international-school-penang": straitsInternationalSchoolPenang as StrictSchoolRecord,
   "tenby-schools-penang": tenbySchoolsPenang as StrictSchoolRecord,
+  "fairview-international-school-penang": fairviewInternationalSchoolPenang as StrictSchoolRecord,
+  "al-mashoor-idrissi-international-school": alMashoorIdrissiInternationalSchool as StrictSchoolRecord,
+  "pelita-international-school": pelitaInternationalSchool as StrictSchoolRecord,
+  "wesley-methodist-school-penang-international": wesleyMethodistSchoolPenangInternational as StrictSchoolRecord,
 };
 
 export function getStrictRecord(slug: string) {

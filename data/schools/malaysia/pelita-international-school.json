@@ -1,0 +1,400 @@
+{
+  "id": "my-penang-pelita-international-school",
+  "name": "Pelita International School",
+  "former_names": [],
+  "status": "active",
+  "location": {
+    "country": "Malaysia",
+    "city": "Penang",
+    "district": null,
+    "address": "Jalan Cengai, 11200 Tanjung Bungah, Pulau Pinang, Malaysia",
+    "lat": null,
+    "lng": null
+  },
+  "founded": null,
+  "school_type": null,
+  "curricula": [
+    "Cambridge programme"
+  ],
+  "age_range": {
+    "min": 4,
+    "max": 17
+  },
+  "year_groups": [],
+  "accreditations": [],
+  "fees": {
+    "published": true,
+    "currency": null,
+    "academic_year": null,
+    "fee_basis": null,
+    "by_year_group": [
+      {
+        "label": "Nursery",
+        "tuition": "10,320"
+      },
+      {
+        "label": "Reception",
+        "tuition": "14,400"
+      },
+      {
+        "label": "Year 1",
+        "tuition": "17,040"
+      },
+      {
+        "label": "Year 2",
+        "tuition": "17,040"
+      },
+      {
+        "label": "Year 3",
+        "tuition": "21,390"
+      },
+      {
+        "label": "Year 4",
+        "tuition": "21,390"
+      },
+      {
+        "label": "Year 5",
+        "tuition": "23,370"
+      },
+      {
+        "label": "Year 6",
+        "tuition": "23,370"
+      },
+      {
+        "label": "Year 7",
+        "tuition": "27,720"
+      },
+      {
+        "label": "Year 8",
+        "tuition": "30,000"
+      },
+      {
+        "label": "Year 9",
+        "tuition": "33,000"
+      },
+      {
+        "label": "Year 10",
+        "tuition": "34,155"
+      },
+      {
+        "label": "Year 11",
+        "tuition": "37,200"
+      }
+    ],
+    "additional": {
+      "application": null,
+      "enrolment": null,
+      "capital_levy": null,
+      "bus": null,
+      "lunch": null,
+      "uniform": null
+    },
+    "sibling_discount": null,
+    "early_payment_discount": null
+  },
+  "enrolment": {
+    "nationalities_count": null,
+    "largest_nationality": null,
+    "largest_nationality_pct": null
+  },
+  "staffing": {
+    "avg_class_size": null,
+    "expat_teacher_pct": null
+  },
+  "languages": {
+    "instruction": [],
+    "offered": [],
+    "eal_provision": {
+      "offered": null,
+      "model": null,
+      "additional_cost": null
+    }
+  },
+  "outcomes": {
+    "ib_average": null,
+    "ib_year": null,
+    "igcse_a_star_a_pct": null,
+    "university_destinations": []
+  },
+  "admissions": {
+    "application_deadline": null,
+    "assessment_required": null,
+    "waitlist": null
+  },
+  "facilities": [],
+  "contact": {
+    "website": "https://www.pelitaschool.edu.my/",
+    "admissions_url": null,
+    "phone": null,
+    "email": null
+  },
+  "provenance": {
+    "name": {
+      "source_url": "https://www.pelitaschool.edu.my/admissions",
+      "retrieved_date": "2026-12-20",
+      "evidence": "Pelita International School",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "location.country": {
+      "source_url": "https://www.pelitaschool.edu.my/",
+      "retrieved_date": "2026-12-20",
+      "evidence": "Jalan Cengai, 11200 Tanjung Bungah, Pulau Pinang, Malaysia",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "location.city": {
+      "source_url": "https://www.pelitaschool.edu.my/",
+      "retrieved_date": "2026-12-20",
+      "evidence": "Jalan Cengai, 11200 Tanjung Bungah, Penang, Malaysia",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "location.address": {
+      "source_url": "https://www.pelitaschool.edu.my/",
+      "retrieved_date": "2026-12-20",
+      "evidence": "Jalan Cengai, 11200 Tanjung Bungah, Pulau Pinang, Malaysia",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "curricula[0]": {
+      "source_url": "https://www.pelitaschool.edu.my/admissions",
+      "retrieved_date": "2026-12-20",
+      "evidence": "their transition into the Cambridge programme",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "age_range.min": {
+      "source_url": "https://www.pelitaschool.edu.my/",
+      "retrieved_date": "2026-12-20",
+      "evidence": "Early Years Preschool Duration: 3 Years | Ages 4-6",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "age_range.max": {
+      "source_url": "https://www.pelitaschool.edu.my/",
+      "retrieved_date": "2026-12-20",
+      "evidence": "Secondary School Key Stages 3-4 Duration: 5 Years | Ages 13-17",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[0].label": {
+      "source_url": "https://www.pelitaschool.edu.my/admissions",
+      "retrieved_date": "2026-12-20",
+      "evidence": "Nursery RM 10,320",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[0].tuition": {
+      "source_url": "https://www.pelitaschool.edu.my/admissions",
+      "retrieved_date": "2026-12-20",
+      "evidence": "Nursery RM 10,320",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[1].label": {
+      "source_url": "https://www.pelitaschool.edu.my/admissions",
+      "retrieved_date": "2026-12-20",
+      "evidence": "Reception RM 14,400",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[1].tuition": {
+      "source_url": "https://www.pelitaschool.edu.my/admissions",
+      "retrieved_date": "2026-12-20",
+      "evidence": "Reception RM 14,400",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[2].label": {
+      "source_url": "https://www.pelitaschool.edu.my/admissions",
+      "retrieved_date": "2026-12-20",
+      "evidence": "Year 1 RM 17,040",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[2].tuition": {
+      "source_url": "https://www.pelitaschool.edu.my/admissions",
+      "retrieved_date": "2026-12-20",
+      "evidence": "Year 1 RM 17,040",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[3].label": {
+      "source_url": "https://www.pelitaschool.edu.my/admissions",
+      "retrieved_date": "2026-12-20",
+      "evidence": "Year 2 RM 17,040",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[3].tuition": {
+      "source_url": "https://www.pelitaschool.edu.my/admissions",
+      "retrieved_date": "2026-12-20",
+      "evidence": "Year 2 RM 17,040",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[4].label": {
+      "source_url": "https://www.pelitaschool.edu.my/admissions",
+      "retrieved_date": "2026-12-20",
+      "evidence": "Year 3 RM 21,390",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[4].tuition": {
+      "source_url": "https://www.pelitaschool.edu.my/admissions",
+      "retrieved_date": "2026-12-20",
+      "evidence": "Year 3 RM 21,390",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[5].label": {
+      "source_url": "https://www.pelitaschool.edu.my/admissions",
+      "retrieved_date": "2026-12-20",
+      "evidence": "Year 4 RM 21,390",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[5].tuition": {
+      "source_url": "https://www.pelitaschool.edu.my/admissions",
+      "retrieved_date": "2026-12-20",
+      "evidence": "Year 4 RM 21,390",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[6].label": {
+      "source_url": "https://www.pelitaschool.edu.my/admissions",
+      "retrieved_date": "2026-12-20",
+      "evidence": "Year 5 RM 23,370",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[6].tuition": {
+      "source_url": "https://www.pelitaschool.edu.my/admissions",
+      "retrieved_date": "2026-12-20",
+      "evidence": "Year 5 RM 23,370",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[7].label": {
+      "source_url": "https://www.pelitaschool.edu.my/admissions",
+      "retrieved_date": "2026-12-20",
+      "evidence": "Year 6 RM 23,370",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[7].tuition": {
+      "source_url": "https://www.pelitaschool.edu.my/admissions",
+      "retrieved_date": "2026-12-20",
+      "evidence": "Year 6 RM 23,370",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[8].label": {
+      "source_url": "https://www.pelitaschool.edu.my/admissions",
+      "retrieved_date": "2026-12-20",
+      "evidence": "Year 7 RM 27,720",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[8].tuition": {
+      "source_url": "https://www.pelitaschool.edu.my/admissions",
+      "retrieved_date": "2026-12-20",
+      "evidence": "Year 7 RM 27,720",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[9].label": {
+      "source_url": "https://www.pelitaschool.edu.my/admissions",
+      "retrieved_date": "2026-12-20",
+      "evidence": "Year 8 RM 30,000",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[9].tuition": {
+      "source_url": "https://www.pelitaschool.edu.my/admissions",
+      "retrieved_date": "2026-12-20",
+      "evidence": "Year 8 RM 30,000",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[10].label": {
+      "source_url": "https://www.pelitaschool.edu.my/admissions",
+      "retrieved_date": "2026-12-20",
+      "evidence": "Year 9 RM 33,000",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[10].tuition": {
+      "source_url": "https://www.pelitaschool.edu.my/admissions",
+      "retrieved_date": "2026-12-20",
+      "evidence": "Year 9 RM 33,000",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[11].label": {
+      "source_url": "https://www.pelitaschool.edu.my/admissions",
+      "retrieved_date": "2026-12-20",
+      "evidence": "Year 10 RM 34,155",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[11].tuition": {
+      "source_url": "https://www.pelitaschool.edu.my/admissions",
+      "retrieved_date": "2026-12-20",
+      "evidence": "Year 10 RM 34,155",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[12].label": {
+      "source_url": "https://www.pelitaschool.edu.my/admissions",
+      "retrieved_date": "2026-12-20",
+      "evidence": "Year 11 RM 37,200",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[12].tuition": {
+      "source_url": "https://www.pelitaschool.edu.my/admissions",
+      "retrieved_date": "2026-12-20",
+      "evidence": "Year 11 RM 37,200",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    }
+  },
+  "completeness_score": 7,
+  "indexable": false,
+  "last_verified": "2026-12-20"
+}

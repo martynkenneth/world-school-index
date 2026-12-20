@@ -1209,10 +1209,10 @@
       "country": "Malaysia",
       "city": "Penang",
       "city_slug": "penang",
-      "status": "in_progress",
+      "status": "complete",
       "coverage_scope": "Penang state: Penang Island and Seberang Perai mainland; campus-specific locations remain explicit in each record.",
       "schools_discovered": 14,
-      "schools_processed": 10,
+      "schools_processed": 14,
       "school_ids": [
         "school:my:prince-of-wales-island-international-school-balik-pulau",
         "school:my:prince-of-wales-island-international-school-tanjung-bungah",
@@ -1223,7 +1223,11 @@
         "school:my:dalat-international-school",
         "school:my:tenby-schools-penang",
         "school:my:straits-international-school-penang",
-        "school:my:assumption-international-secondary-school"
+        "school:my:assumption-international-secondary-school",
+        "school:my:fairview-international-school-penang",
+        "school:my:al-mashoor-idrissi-international-school",
+        "school:my:pelita-international-school",
+        "school:my:wesley-methodist-school-penang-international"
       ],
       "school_results": [
         {"school_id":"school:my:prince-of-wales-island-international-school-balik-pulau","result":"strict_provisional_campus_profile_added","completeness_score":6,"indexable":false,"unresolved_fields":["accreditations","fees.by_year_group","languages.instruction"]},
@@ -1235,7 +1239,11 @@
         {"school_id":"school:my:dalat-international-school","result":"source_access_block_no_record","completeness_score":0,"indexable":false,"unresolved_fields":["name","location.country","location.city","location.address","curricula","age_range","accreditations","fees.by_year_group","languages.instruction","contact.website"]},
         {"school_id":"school:my:tenby-schools-penang","result":"strict_provisional_profile_added_with_2026_27_fee_row","completeness_score":7,"indexable":false,"unresolved_fields":["accreditations","languages.instruction","fees.currency","fees.fee_basis"]},
         {"school_id":"school:my:straits-international-school-penang","result":"strict_provisional_profile_added","completeness_score":7,"indexable":false,"unresolved_fields":["accreditations","fees.by_year_group"]},
-        {"school_id":"school:my:assumption-international-secondary-school","result":"strict_provisional_mainland_profile_added","completeness_score":5,"indexable":false,"unresolved_fields":["age_range","accreditations","fees.by_year_group","languages.instruction"]}
+        {"school_id":"school:my:assumption-international-secondary-school","result":"strict_provisional_mainland_profile_added","completeness_score":5,"indexable":false,"unresolved_fields":["age_range","accreditations","fees.by_year_group","languages.instruction"]},
+        {"school_id":"school:my:fairview-international-school-penang","result":"strict_provisional_profile_added","completeness_score":6,"indexable":false,"unresolved_fields":["accreditations","fees.by_year_group","languages.instruction"]},
+        {"school_id":"school:my:al-mashoor-idrissi-international-school","result":"strict_provisional_profile_added","completeness_score":6,"indexable":false,"unresolved_fields":["age_range.max","fees.by_year_group","languages.instruction"]},
+        {"school_id":"school:my:pelita-international-school","result":"strict_provisional_profile_added_with_published_fee_table","completeness_score":7,"indexable":false,"unresolved_fields":["accreditations","languages.instruction","fees.currency","fees.academic_year","fees.fee_basis"]},
+        {"school_id":"school:my:wesley-methodist-school-penang-international","result":"strict_provisional_profile_added","completeness_score":5,"indexable":false,"unresolved_fields":["age_range","accreditations","fees.by_year_group","languages.instruction"]}
       ],
       "source_urls": [
         "https://www.fobisia.org/our-members/member-school",
@@ -1259,26 +1267,27 @@
         "https://www.penangsisgroup.edu.my/",
         "https://assumption.edu.my/",
         "https://fairview.edu.my/our-campuses/location-penang/",
+        "https://fairview.edu.my/contact-us/",
         "https://www.idrissischool.edu.my/penang/",
         "https://www.pelitaschool.edu.my/",
-        "https://penang-international.wms.edu.my/"
+        "https://www.pelitaschool.edu.my/admissions",
+        "https://penang-international.wms.edu.my/",
+        "https://penang-international.wms.edu.my/contact-us/",
+        "https://penang-international.wms.edu.my/about-us/our-fundamental-philosophy/",
+        "https://penang-international.wms.edu.my/learning/secondary-school/",
+        "https://penang-international.wms.edu.my/admissions/fee-structure/"
       ],
-      "last_run_date": "2026-12-19",
+      "last_run_date": "2026-12-20",
       "unresolved_conflicts": [],
       "source_access_blocks": [
         {"school_id":"school:my:dalat-international-school","source_url":"https://www.dalat.org/","reason":"robots.txt permitted crawling, but the official homepage and admissions page both returned HTTP 403. The ACSI alternative returned HTTP 202, which the extraction gate does not accept as a successful source."},
         {"school_id":"school:my:stonyhurst-international-school-penang","source_url":"https://www.fobisia.org/our-members/member-school/stonyhurst-international-school-penang","reason":"The FOBISIA member page returned HTTP 403 and the inferred StudyPENANG member path returned HTTP 404. Official school pages were fetched but omitted the literal country name, so no public profile was created."}
       ],
-      "pending_candidates": [
-        {"school_id":"school:my:fairview-international-school-penang","name":"Fairview International School Penang","source_url":"https://fairview.edu.my/our-campuses/location-penang/","campus_scope":"Penang Island · Bayan Lepas"},
-        {"school_id":"school:my:al-mashoor-idrissi-international-school","name":"Al Mashoor-Idrissi International School","source_url":"https://www.idrissischool.edu.my/penang/","campus_scope":"Penang Island · George Town"},
-        {"school_id":"school:my:pelita-international-school","name":"Pelita International School","source_url":"https://www.pelitaschool.edu.my/","campus_scope":"Penang Island · Tanjung Bungah"},
-        {"school_id":"school:my:wesley-methodist-school-penang-international","name":"Wesley Methodist School Penang (International)","source_url":"https://penang-international.wms.edu.my/","campus_scope":"Penang Island · George Town"}
-      ],
+      "pending_candidates": [],
       "sheet_claims_ready": 0,
       "sheet_claims_imported": 0,
       "sheet_claims_blocked": 0,
-      "next_action": "Resume Penang with Fairview, Al Mashoor-Idrissi, Pelita, and Wesley Methodist. Recheck Dalat's 403 responses and Stonyhurst's country evidence without inferring either value."
+      "next_action": "Start Johor Bahru, Malaysia, with a source-backed candidate inventory. Retain Dalat's access block and Stonyhurst's missing country evidence in the manual backlog."
     }
   ]
 }

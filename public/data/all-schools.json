@@ -1,7 +1,7 @@
 {
   "schemaVersion": "2.0",
-  "generatedOn": "2026-12-19",
-  "recordCount": 137,
+  "generatedOn": "2026-12-20",
+  "recordCount": 141,
   "entities": {
     "schools": [
       {
@@ -1273,6 +1273,42 @@
         "canonicalName": "Assumption International Secondary School",
         "shortName": "Assumption International Secondary School",
         "slug": "assumption-international-secondary-school",
+        "countryCode": "MY",
+        "status": "operating",
+        "ownership": "Not published by the school"
+      },
+      {
+        "id": "school:my:fairview-international-school-penang",
+        "canonicalName": "Fairview International School Penang",
+        "shortName": "Fairview Penang",
+        "slug": "fairview-international-school-penang",
+        "countryCode": "MY",
+        "status": "operating",
+        "ownership": "Not published by the school"
+      },
+      {
+        "id": "school:my:al-mashoor-idrissi-international-school",
+        "canonicalName": "Al Mashoor-Idrissi International School",
+        "shortName": "Al Mashoor-Idrissi",
+        "slug": "al-mashoor-idrissi-international-school",
+        "countryCode": "MY",
+        "status": "operating",
+        "ownership": "Not published by the school"
+      },
+      {
+        "id": "school:my:pelita-international-school",
+        "canonicalName": "Pelita International School",
+        "shortName": "Pelita International School",
+        "slug": "pelita-international-school",
+        "countryCode": "MY",
+        "status": "operating",
+        "ownership": "Not published by the school"
+      },
+      {
+        "id": "school:my:wesley-methodist-school-penang-international",
+        "canonicalName": "Wesley Methodist School Penang (International)",
+        "shortName": "Wesley Methodist Penang",
+        "slug": "wesley-methodist-school-penang-international",
         "countryCode": "MY",
         "status": "operating",
         "ownership": "Not published by the school"
@@ -2647,6 +2683,46 @@
         "city": "Penang",
         "citySlug": "penang",
         "region": "Mainland Penang · Bukit Mertajam",
+        "campusType": "unknown"
+      },
+      {
+        "id": "campus:my:fairview-international-school-penang:main",
+        "schoolId": "school:my:fairview-international-school-penang",
+        "name": "Fairview Penang main campus",
+        "countryCode": "MY",
+        "city": "Penang",
+        "citySlug": "penang",
+        "region": "Penang Island · Bayan Lepas",
+        "campusType": "unknown"
+      },
+      {
+        "id": "campus:my:al-mashoor-idrissi-international-school:main",
+        "schoolId": "school:my:al-mashoor-idrissi-international-school",
+        "name": "Al Mashoor-Idrissi main campus",
+        "countryCode": "MY",
+        "city": "Penang",
+        "citySlug": "penang",
+        "region": "Penang Island · George Town",
+        "campusType": "unknown"
+      },
+      {
+        "id": "campus:my:pelita-international-school:main",
+        "schoolId": "school:my:pelita-international-school",
+        "name": "Pelita International School main campus",
+        "countryCode": "MY",
+        "city": "Penang",
+        "citySlug": "penang",
+        "region": "Penang Island · Tanjung Bungah",
+        "campusType": "unknown"
+      },
+      {
+        "id": "campus:my:wesley-methodist-school-penang-international:main",
+        "schoolId": "school:my:wesley-methodist-school-penang-international",
+        "name": "Wesley Methodist Penang main campus",
+        "countryCode": "MY",
+        "city": "Penang",
+        "citySlug": "penang",
+        "region": "Penang Island · George Town",
         "campusType": "unknown"
       }
     ],
@@ -4617,6 +4693,55 @@
         "campusId": "campus:my:assumption-international-secondary-school:main",
         "programme": "IGCSE Cambridge",
         "sourceId": "source:my:assumption-international-secondary-school:official"
+      },
+      {
+        "id": "programme:my:fairview-international-school-penang:1",
+        "schoolId": "school:my:fairview-international-school-penang",
+        "campusId": "campus:my:fairview-international-school-penang:main",
+        "programme": "IB Primary Years Programme",
+        "sourceId": "source:my:fairview-international-school-penang:official"
+      },
+      {
+        "id": "programme:my:fairview-international-school-penang:2",
+        "schoolId": "school:my:fairview-international-school-penang",
+        "campusId": "campus:my:fairview-international-school-penang:main",
+        "programme": "Middle Years Programme",
+        "sourceId": "source:my:fairview-international-school-penang:official"
+      },
+      {
+        "id": "programme:my:fairview-international-school-penang:3",
+        "schoolId": "school:my:fairview-international-school-penang",
+        "campusId": "campus:my:fairview-international-school-penang:main",
+        "programme": "UK National curriculum",
+        "sourceId": "source:my:fairview-international-school-penang:official"
+      },
+      {
+        "id": "programme:my:al-mashoor-idrissi-international-school:1",
+        "schoolId": "school:my:al-mashoor-idrissi-international-school",
+        "campusId": "campus:my:al-mashoor-idrissi-international-school:main",
+        "programme": "Cambridge International Curriculum",
+        "sourceId": "source:my:al-mashoor-idrissi-international-school:official"
+      },
+      {
+        "id": "programme:my:al-mashoor-idrissi-international-school:2",
+        "schoolId": "school:my:al-mashoor-idrissi-international-school",
+        "campusId": "campus:my:al-mashoor-idrissi-international-school:main",
+        "programme": "IGCSE",
+        "sourceId": "source:my:al-mashoor-idrissi-international-school:official"
+      },
+      {
+        "id": "programme:my:pelita-international-school:1",
+        "schoolId": "school:my:pelita-international-school",
+        "campusId": "campus:my:pelita-international-school:main",
+        "programme": "Cambridge programme",
+        "sourceId": "source:my:pelita-international-school:official"
+      },
+      {
+        "id": "programme:my:wesley-methodist-school-penang-international:1",
+        "schoolId": "school:my:wesley-methodist-school-penang-international",
+        "campusId": "campus:my:wesley-methodist-school-penang-international:main",
+        "programme": "Cambridge International curriculum",
+        "sourceId": "source:my:wesley-methodist-school-penang-international:official"
       }
     ],
     "accreditations": [
@@ -5262,6 +5387,13 @@
         "schoolId": "school:my:international-school-of-penang-uplands",
         "accreditation": "IB World School",
         "sourceId": "source:my:international-school-of-penang-uplands:official",
+        "status": "recorded"
+      },
+      {
+        "id": "accreditation:my:al-mashoor-idrissi-international-school:1",
+        "schoolId": "school:my:al-mashoor-idrissi-international-school",
+        "accreditation": "Ministry of Education Malaysia",
+        "sourceId": "source:my:al-mashoor-idrissi-international-school:official",
         "status": "recorded"
       }
     ],
@@ -7320,6 +7452,66 @@
           "age-range",
           "language"
         ]
+      },
+      {
+        "id": "source:my:fairview-international-school-penang:official",
+        "schoolId": "school:my:fairview-international-school-penang",
+        "type": "official-school",
+        "publisher": "Fairview International School Penang",
+        "url": "https://fairview.edu.my/our-campuses/location-penang/",
+        "observedOn": "2026-12-20",
+        "supports": [
+          "identity",
+          "location",
+          "curriculum",
+          "age-range",
+          "language"
+        ]
+      },
+      {
+        "id": "source:my:al-mashoor-idrissi-international-school:official",
+        "schoolId": "school:my:al-mashoor-idrissi-international-school",
+        "type": "official-school",
+        "publisher": "Al Mashoor-Idrissi International School",
+        "url": "https://www.idrissischool.edu.my/penang/",
+        "observedOn": "2026-12-20",
+        "supports": [
+          "identity",
+          "location",
+          "curriculum",
+          "age-range",
+          "language"
+        ]
+      },
+      {
+        "id": "source:my:pelita-international-school:official",
+        "schoolId": "school:my:pelita-international-school",
+        "type": "official-school",
+        "publisher": "Pelita International School",
+        "url": "https://www.pelitaschool.edu.my/admissions",
+        "observedOn": "2026-12-20",
+        "supports": [
+          "identity",
+          "location",
+          "curriculum",
+          "age-range",
+          "language"
+        ]
+      },
+      {
+        "id": "source:my:wesley-methodist-school-penang-international:official",
+        "schoolId": "school:my:wesley-methodist-school-penang-international",
+        "type": "official-school",
+        "publisher": "Wesley Methodist School Penang (International)",
+        "url": "https://penang-international.wms.edu.my/about-us/our-fundamental-philosophy/",
+        "observedOn": "2026-12-20",
+        "supports": [
+          "identity",
+          "location",
+          "curriculum",
+          "age-range",
+          "language"
+        ]
       }
     ],
     "verifications": [
@@ -8554,6 +8746,42 @@
         "verifiedOn": "2026-12-19",
         "sourceIds": [
           "source:my:assumption-international-secondary-school:official"
+        ]
+      },
+      {
+        "id": "verification:my:fairview-international-school-penang:2026-12-20",
+        "schoolId": "school:my:fairview-international-school-penang",
+        "level": "core",
+        "verifiedOn": "2026-12-20",
+        "sourceIds": [
+          "source:my:fairview-international-school-penang:official"
+        ]
+      },
+      {
+        "id": "verification:my:al-mashoor-idrissi-international-school:2026-12-20",
+        "schoolId": "school:my:al-mashoor-idrissi-international-school",
+        "level": "core",
+        "verifiedOn": "2026-12-20",
+        "sourceIds": [
+          "source:my:al-mashoor-idrissi-international-school:official"
+        ]
+      },
+      {
+        "id": "verification:my:pelita-international-school:2026-12-20",
+        "schoolId": "school:my:pelita-international-school",
+        "level": "core",
+        "verifiedOn": "2026-12-20",
+        "sourceIds": [
+          "source:my:pelita-international-school:official"
+        ]
+      },
+      {
+        "id": "verification:my:wesley-methodist-school-penang-international:2026-12-20",
+        "schoolId": "school:my:wesley-methodist-school-penang-international",
+        "level": "core",
+        "verifiedOn": "2026-12-20",
+        "sourceIds": [
+          "source:my:wesley-methodist-school-penang-international:official"
         ]
       }
     ]
@@ -11977,6 +12205,103 @@
       "website": "https://assumption.edu.my/",
       "sourceUrl": "https://assumption.edu.my/",
       "verifiedOn": "2026-12-19",
+      "indexable": false
+    },
+    {
+      "name": "Fairview International School Penang",
+      "shortName": "Fairview Penang",
+      "slug": "fairview-international-school-penang",
+      "country": "Malaysia",
+      "countrySlug": "malaysia",
+      "countryCode": "MY",
+      "city": "Penang",
+      "citySlug": "penang",
+      "region": "Penang Island · Bayan Lepas",
+      "curricula": [
+        "IB Primary Years Programme",
+        "Middle Years Programme",
+        "UK National curriculum"
+      ],
+      "ageRange": "3–16",
+      "language": "Not published by the school",
+      "schoolType": "Not published by the school",
+      "ownership": "Not published by the school",
+      "accreditation": [],
+      "website": "https://fairview.edu.my/our-campuses/location-penang/",
+      "sourceUrl": "https://fairview.edu.my/our-campuses/location-penang/",
+      "verifiedOn": "2026-12-20",
+      "indexable": false
+    },
+    {
+      "name": "Al Mashoor-Idrissi International School",
+      "shortName": "Al Mashoor-Idrissi",
+      "slug": "al-mashoor-idrissi-international-school",
+      "country": "Malaysia",
+      "countrySlug": "malaysia",
+      "countryCode": "MY",
+      "city": "Penang",
+      "citySlug": "penang",
+      "region": "Penang Island · George Town",
+      "curricula": [
+        "Cambridge International Curriculum",
+        "IGCSE"
+      ],
+      "ageRange": "Not published by the school",
+      "language": "Not published by the school",
+      "schoolType": "Not published by the school",
+      "ownership": "Not published by the school",
+      "accreditation": [
+        "Ministry of Education Malaysia"
+      ],
+      "website": "https://www.idrissischool.edu.my/penang/",
+      "sourceUrl": "https://www.idrissischool.edu.my/penang/",
+      "verifiedOn": "2026-12-20",
+      "indexable": false
+    },
+    {
+      "name": "Pelita International School",
+      "shortName": "Pelita International School",
+      "slug": "pelita-international-school",
+      "country": "Malaysia",
+      "countrySlug": "malaysia",
+      "countryCode": "MY",
+      "city": "Penang",
+      "citySlug": "penang",
+      "region": "Penang Island · Tanjung Bungah",
+      "curricula": [
+        "Cambridge programme"
+      ],
+      "ageRange": "4–17",
+      "language": "Not published by the school",
+      "schoolType": "Not published by the school",
+      "ownership": "Not published by the school",
+      "accreditation": [],
+      "website": "https://www.pelitaschool.edu.my/",
+      "sourceUrl": "https://www.pelitaschool.edu.my/admissions",
+      "verifiedOn": "2026-12-20",
+      "indexable": false
+    },
+    {
+      "name": "Wesley Methodist School Penang (International)",
+      "shortName": "Wesley Methodist Penang",
+      "slug": "wesley-methodist-school-penang-international",
+      "country": "Malaysia",
+      "countrySlug": "malaysia",
+      "countryCode": "MY",
+      "city": "Penang",
+      "citySlug": "penang",
+      "region": "Penang Island · George Town",
+      "curricula": [
+        "Cambridge International curriculum"
+      ],
+      "ageRange": "Not published by the school",
+      "language": "Not published by the school",
+      "schoolType": "Not published by the school",
+      "ownership": "Not published by the school",
+      "accreditation": [],
+      "website": "https://penang-international.wms.edu.my/",
+      "sourceUrl": "https://penang-international.wms.edu.my/about-us/our-fundamental-philosophy/",
+      "verifiedOn": "2026-12-20",
       "indexable": false
     }
   ]

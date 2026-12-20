@@ -1,0 +1,131 @@
+{
+  "id": "my-penang-wesley-methodist-school-penang-international",
+  "name": "Wesley Methodist School Penang (International)",
+  "former_names": [],
+  "status": "active",
+  "location": {
+    "country": "Malaysia",
+    "city": "Penang",
+    "district": null,
+    "address": "1 Lebuh Sungai Pinang 1, 11600 Penang",
+    "lat": null,
+    "lng": null
+  },
+  "founded": 2018,
+  "school_type": null,
+  "curricula": [
+    "Cambridge International curriculum"
+  ],
+  "age_range": {
+    "min": null,
+    "max": null
+  },
+  "year_groups": [],
+  "accreditations": [],
+  "fees": {
+    "published": false,
+    "currency": null,
+    "academic_year": null,
+    "fee_basis": null,
+    "by_year_group": [],
+    "additional": {
+      "application": null,
+      "enrolment": null,
+      "capital_levy": null,
+      "bus": null,
+      "lunch": null,
+      "uniform": null
+    },
+    "sibling_discount": null,
+    "early_payment_discount": null
+  },
+  "enrolment": {
+    "nationalities_count": null,
+    "largest_nationality": null,
+    "largest_nationality_pct": null
+  },
+  "staffing": {
+    "avg_class_size": null,
+    "expat_teacher_pct": null
+  },
+  "languages": {
+    "instruction": [],
+    "offered": [],
+    "eal_provision": {
+      "offered": null,
+      "model": null,
+      "additional_cost": null
+    }
+  },
+  "outcomes": {
+    "ib_average": null,
+    "ib_year": null,
+    "igcse_a_star_a_pct": null,
+    "university_destinations": []
+  },
+  "admissions": {
+    "application_deadline": null,
+    "assessment_required": null,
+    "waitlist": null
+  },
+  "facilities": [],
+  "contact": {
+    "website": "https://penang-international.wms.edu.my/",
+    "admissions_url": null,
+    "phone": null,
+    "email": null
+  },
+  "provenance": {
+    "name": {
+      "source_url": "https://penang-international.wms.edu.my/",
+      "retrieved_date": "2026-12-20",
+      "evidence": "Wesley Methodist School Penang (International)",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "location.country": {
+      "source_url": "https://penang-international.wms.edu.my/about-us/our-fundamental-philosophy/",
+      "retrieved_date": "2026-12-20",
+      "evidence": "responsible citizenship within Malaysia’s diverse society.",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "location.city": {
+      "source_url": "https://penang-international.wms.edu.my/contact-us/",
+      "retrieved_date": "2026-12-20",
+      "evidence": "1 Lebuh Sungai Pinang 1 11600 Penang",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "location.address": {
+      "source_url": "https://penang-international.wms.edu.my/contact-us/",
+      "retrieved_date": "2026-12-20",
+      "evidence": "1 Lebuh Sungai Pinang 1, 11600 Penang",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "founded": {
+      "source_url": "https://penang-international.wms.edu.my/about-us/our-fundamental-philosophy/",
+      "retrieved_date": "2026-12-20",
+      "evidence": "Established in 2018",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "curricula[0]": {
+      "source_url": "https://penang-international.wms.edu.my/about-us/our-fundamental-philosophy/",
+      "retrieved_date": "2026-12-20",
+      "evidence": "We deliver the Cambridge International curriculum",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    }
+  },
+  "completeness_score": 5,
+  "indexable": false,
+  "last_verified": "2026-12-20"
+}

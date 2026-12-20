@@ -1,0 +1,165 @@
+{
+  "id": "my-penang-fairview-international-school-penang",
+  "name": "Fairview International School Penang",
+  "former_names": [],
+  "status": "active",
+  "location": {
+    "country": "Malaysia",
+    "city": "Penang",
+    "district": null,
+    "address": "Tingkat Bukit Jambul 1, Bukit Jambul Indah, 11900 Bayan Lepas, Pulau Pinang, Malaysia.",
+    "lat": null,
+    "lng": null
+  },
+  "founded": 2006,
+  "school_type": null,
+  "curricula": [
+    "IB Primary Years Programme",
+    "Middle Years Programme",
+    "UK National curriculum"
+  ],
+  "age_range": {
+    "min": 3,
+    "max": 16
+  },
+  "year_groups": [],
+  "accreditations": [],
+  "fees": {
+    "published": false,
+    "currency": null,
+    "academic_year": null,
+    "fee_basis": null,
+    "by_year_group": [],
+    "additional": {
+      "application": null,
+      "enrolment": null,
+      "capital_levy": null,
+      "bus": null,
+      "lunch": null,
+      "uniform": null
+    },
+    "sibling_discount": null,
+    "early_payment_discount": null
+  },
+  "enrolment": {
+    "nationalities_count": null,
+    "largest_nationality": null,
+    "largest_nationality_pct": null
+  },
+  "staffing": {
+    "avg_class_size": null,
+    "expat_teacher_pct": null
+  },
+  "languages": {
+    "instruction": [],
+    "offered": [],
+    "eal_provision": {
+      "offered": null,
+      "model": null,
+      "additional_cost": null
+    }
+  },
+  "outcomes": {
+    "ib_average": null,
+    "ib_year": null,
+    "igcse_a_star_a_pct": null,
+    "university_destinations": []
+  },
+  "admissions": {
+    "application_deadline": null,
+    "assessment_required": null,
+    "waitlist": null
+  },
+  "facilities": [],
+  "contact": {
+    "website": "https://fairview.edu.my/our-campuses/location-penang/",
+    "admissions_url": null,
+    "phone": null,
+    "email": null
+  },
+  "provenance": {
+    "name": {
+      "source_url": "https://fairview.edu.my/our-campuses/location-penang/",
+      "retrieved_date": "2026-12-20",
+      "evidence": "Fairview International School Penang",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "location.country": {
+      "source_url": "https://fairview.edu.my/our-campuses/location-penang/",
+      "retrieved_date": "2026-12-20",
+      "evidence": "Tingkat Bukit Jambul 1, Bukit Jambul Indah, 11900 Bayan Lepas, Pulau Pinang, Malaysia.",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "location.city": {
+      "source_url": "https://fairview.edu.my/our-campuses/location-penang/",
+      "retrieved_date": "2026-12-20",
+      "evidence": "Welcome to Fairview Penang",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "location.address": {
+      "source_url": "https://fairview.edu.my/our-campuses/location-penang/",
+      "retrieved_date": "2026-12-20",
+      "evidence": "Tingkat Bukit Jambul 1, Bukit Jambul Indah, 11900 Bayan Lepas, Pulau Pinang, Malaysia.",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "founded": {
+      "source_url": "https://fairview.edu.my/our-campuses/location-penang/",
+      "retrieved_date": "2026-12-20",
+      "evidence": "Established in late 2006",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "curricula[0]": {
+      "source_url": "https://fairview.edu.my/our-campuses/location-penang/",
+      "retrieved_date": "2026-12-20",
+      "evidence": "offers the IB Primary Years Programme and Middle Years Programme",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "curricula[1]": {
+      "source_url": "https://fairview.edu.my/our-campuses/location-penang/",
+      "retrieved_date": "2026-12-20",
+      "evidence": "offers the IB Primary Years Programme and Middle Years Programme",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "curricula[2]": {
+      "source_url": "https://fairview.edu.my/our-campuses/location-penang/",
+      "retrieved_date": "2026-12-20",
+      "evidence": "We follow the UK National curriculum.",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "age_range.min": {
+      "source_url": "https://fairview.edu.my/our-campuses/location-penang/",
+      "retrieved_date": "2026-12-20",
+      "evidence": "learners aged 3 to 16",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "age_range.max": {
+      "source_url": "https://fairview.edu.my/our-campuses/location-penang/",
+      "retrieved_date": "2026-12-20",
+      "evidence": "learners aged 3 to 16",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    }
+  },
+  "completeness_score": 6,
+  "indexable": false,
+  "last_verified": "2026-12-20"
+}

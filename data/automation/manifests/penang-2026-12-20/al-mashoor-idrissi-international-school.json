@@ -1,0 +1,18 @@
+{
+  "id": "my-penang-al-mashoor-idrissi-international-school",
+  "status": "active",
+  "fetch_log": "data/raw/malaysia/al-mashoor-idrissi-international-school/2026-12-20.fetch.json",
+  "output": "data/schools/malaysia/al-mashoor-idrissi-international-school.json",
+  "claims": [
+    {"path":"contact.website","value":"https://www.idrissischool.edu.my/penang/"},
+    {"path":"name","value":"Al Mashoor-Idrissi International School","source_url":"https://www.idrissischool.edu.my/penang/","retrieved_date":"2026-12-20","evidence":"Al Mashoor-Idrissi International School"},
+    {"path":"location.country","value":"Malaysia","source_url":"https://www.idrissischool.edu.my/penang/","retrieved_date":"2026-12-20","evidence":"Medan Lim Cheng Teik, Pulau Tikus, 10350 George Town, Pulau Pinang, Malaysia"},
+    {"path":"location.city","value":"Penang","source_url":"https://www.idrissischool.edu.my/penang/","retrieved_date":"2026-12-20","evidence":"Welcome to Al Mashoor-Idrissi International School in George Town, Penang!"},
+    {"path":"location.address","value":"Medan Lim Cheng Teik, Pulau Tikus, 10350 George Town, Pulau Pinang, Malaysia","source_url":"https://www.idrissischool.edu.my/penang/","retrieved_date":"2026-12-20","evidence":"Medan Lim Cheng Teik, Pulau Tikus, 10350 George Town, Pulau Pinang, Malaysia"},
+    {"path":"curricula[0]","value":"Cambridge International Curriculum","source_url":"https://www.idrissischool.edu.my/penang/","retrieved_date":"2026-12-20","evidence":"Cambridge International Curriculum"},
+    {"path":"curricula[1]","value":"IGCSE","source_url":"https://www.idrissischool.edu.my/penang/","retrieved_date":"2026-12-20","evidence":"Cambridge International Curriculum IGCSE Pathways"},
+    {"path":"age_range.min","value":3,"source_url":"https://www.idrissischool.edu.my/penang/","retrieved_date":"2026-12-20","evidence":"AGES 3-5"},
+    {"path":"accreditations[0].body","value":"Ministry of Education Malaysia","source_url":"https://www.idrissischool.edu.my/penang/","retrieved_date":"2026-12-20","evidence":"5-Star MOE Rating Ministry of Education Malaysia"},
+    {"path":"accreditations[0].status","value":"5-Star MOE Rating","source_url":"https://www.idrissischool.edu.my/penang/","retrieved_date":"2026-12-20","evidence":"5-Star MOE Rating Ministry of Education Malaysia"}
+  ]
+}
