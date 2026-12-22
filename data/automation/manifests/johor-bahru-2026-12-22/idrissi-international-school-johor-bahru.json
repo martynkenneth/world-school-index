@@ -1,0 +1,19 @@
+{
+  "id": "my-johor-bahru-idrissi-international-school-johor-bahru",
+  "status": "active",
+  "fetch_log": "data/raw/malaysia/idrissi-international-school-johor-bahru/2026-12-22.fetch.json",
+  "output": "data/schools/malaysia/idrissi-international-school-johor-bahru.json",
+  "claims": [
+    {"path":"contact.website","value":"https://www.idrissischool.edu.my/johor-bahru/"},
+    {"path":"name","value":"IDRISSI International School Johor Bahru","source_url":"https://www.idrissischool.edu.my/johor-bahru/","retrieved_date":"2026-12-22","evidence":"IDRISSI International School Johor Bahru"},
+    {"path":"location.country","value":"Malaysia","source_url":"https://www.idrissischool.edu.my/johor-bahru/","retrieved_date":"2026-12-22","evidence":"Ministry of Education Malaysia"},
+    {"path":"location.city","value":"Iskandar Puteri","source_url":"https://www.idrissischool.edu.my/johor-bahru/reach-us/","retrieved_date":"2026-12-22","evidence":"79200 Iskandar Puteri, Johor"},
+    {"path":"location.address","value":"Block A, EduCity Complex, 2, Persiaran Canselor 1, Educity, 79200 Iskandar Puteri, Johor","source_url":"https://www.idrissischool.edu.my/johor-bahru/reach-us/","retrieved_date":"2026-12-22","evidence":"Block A, EduCity Complex, 2, Persiaran Canselor 1, Educity, 79200 Iskandar Puteri, Johor"},
+    {"path":"curricula[0]","value":"Cambridge International Curriculum","source_url":"https://www.idrissischool.edu.my/johor-bahru/","retrieved_date":"2026-12-22","evidence":"Cambridge International Curriculum"},
+    {"path":"accreditations[0].body","value":"Ministry of Education Malaysia","source_url":"https://www.idrissischool.edu.my/johor-bahru/","retrieved_date":"2026-12-22","evidence":"5-Star MOE Rating Ministry of Education Malaysia"},
+    {"path":"accreditations[0].status","value":"5-Star MOE Rating","source_url":"https://www.idrissischool.edu.my/johor-bahru/","retrieved_date":"2026-12-22","evidence":"5-Star MOE Rating Ministry of Education Malaysia"},
+    {"path":"languages.instruction[0]","value":"English","source_url":"https://www.idrissischool.edu.my/johor-bahru/","retrieved_date":"2026-12-22","evidence":"Trilingual: English, Bahasa Malaysia, Arabic"},
+    {"path":"languages.instruction[1]","value":"Bahasa Malaysia","source_url":"https://www.idrissischool.edu.my/johor-bahru/","retrieved_date":"2026-12-22","evidence":"Trilingual: English, Bahasa Malaysia, Arabic"},
+    {"path":"languages.instruction[2]","value":"Arabic","source_url":"https://www.idrissischool.edu.my/johor-bahru/","retrieved_date":"2026-12-22","evidence":"Trilingual: English, Bahasa Malaysia, Arabic"}
+  ]
+}

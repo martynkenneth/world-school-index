@@ -1,0 +1,140 @@
+{
+  "id": "my-johor-bahru-fairview-international-school-johor-bahru",
+  "name": "Fairview International School Johor Bahru",
+  "former_names": [],
+  "status": "active",
+  "location": {
+    "country": "Malaysia",
+    "city": "Johor Bahru",
+    "district": null,
+    "address": "Lot PTD 168450, Jalan Dato’ Onn Utama, Bandar Dato’ Onn, Mukim Tebrau, 81100 Johor Bahru. Malaysia.",
+    "lat": null,
+    "lng": null
+  },
+  "founded": 2008,
+  "school_type": null,
+  "curricula": [
+    "IB Primary Years Programme",
+    "Middle Years Programme"
+  ],
+  "age_range": {
+    "min": null,
+    "max": null
+  },
+  "year_groups": [],
+  "accreditations": [],
+  "fees": {
+    "published": false,
+    "currency": null,
+    "academic_year": null,
+    "fee_basis": null,
+    "by_year_group": [],
+    "additional": {
+      "application": null,
+      "enrolment": null,
+      "capital_levy": null,
+      "bus": null,
+      "lunch": null,
+      "uniform": null
+    },
+    "sibling_discount": null,
+    "early_payment_discount": null
+  },
+  "enrolment": {
+    "nationalities_count": null,
+    "largest_nationality": null,
+    "largest_nationality_pct": null
+  },
+  "staffing": {
+    "avg_class_size": null,
+    "expat_teacher_pct": null
+  },
+  "languages": {
+    "instruction": [],
+    "offered": [],
+    "eal_provision": {
+      "offered": null,
+      "model": null,
+      "additional_cost": null
+    }
+  },
+  "outcomes": {
+    "ib_average": null,
+    "ib_year": null,
+    "igcse_a_star_a_pct": null,
+    "university_destinations": []
+  },
+  "admissions": {
+    "application_deadline": null,
+    "assessment_required": null,
+    "waitlist": null
+  },
+  "facilities": [],
+  "contact": {
+    "website": "https://fairview.edu.my/our-campuses/location-johor-bahru/",
+    "admissions_url": null,
+    "phone": null,
+    "email": null
+  },
+  "provenance": {
+    "name": {
+      "source_url": "https://fairview.edu.my/our-campuses/location-johor-bahru/",
+      "retrieved_date": "2026-12-22",
+      "evidence": "Fairview International School Johor Bahru",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "location.country": {
+      "source_url": "https://fairview.edu.my/our-campuses/location-johor-bahru/",
+      "retrieved_date": "2026-12-22",
+      "evidence": "Mukim Tebrau, 81100 Johor Bahru. Malaysia.",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "location.city": {
+      "source_url": "https://fairview.edu.my/our-campuses/location-johor-bahru/",
+      "retrieved_date": "2026-12-22",
+      "evidence": "Welcome to Fairview Johor Bahru",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "location.address": {
+      "source_url": "https://fairview.edu.my/our-campuses/location-johor-bahru/",
+      "retrieved_date": "2026-12-22",
+      "evidence": "Lot PTD 168450, Jalan Dato’ Onn Utama, Bandar Dato’ Onn, Mukim Tebrau, 81100 Johor Bahru. Malaysia.",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "founded": {
+      "source_url": "https://fairview.edu.my/our-campuses/location-johor-bahru/",
+      "retrieved_date": "2026-12-22",
+      "evidence": "officially opened on 14 January 2008",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "curricula[0]": {
+      "source_url": "https://fairview.edu.my/our-campuses/location-johor-bahru/",
+      "retrieved_date": "2026-12-22",
+      "evidence": "IB Primary Years Programme and Middle Years Programme",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "curricula[1]": {
+      "source_url": "https://fairview.edu.my/our-campuses/location-johor-bahru/",
+      "retrieved_date": "2026-12-22",
+      "evidence": "IB Primary Years Programme and Middle Years Programme",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    }
+  },
+  "completeness_score": 5,
+  "indexable": false,
+  "last_verified": "2026-12-22"
+}

@@ -1,8 +1,8 @@
 {
   "schemaVersion": "2.0",
-  "generatedOn": "2026-12-20",
+  "generatedOn": "2026-12-22",
   "country": "Malaysia",
-  "recordCount": 23,
+  "recordCount": 30,
   "coverage": {
     "name": "Malaysia",
     "slug": "malaysia",
@@ -10,7 +10,7 @@
     "region": "Southeast Asia",
     "stage": "published",
     "stageLabel": "Published · expanding",
-    "nextStep": "Start the Johor Bahru candidate inventory and revisit Kuala Lumpur and Penang evidence gaps.",
+    "nextStep": "Complete the four pending Greater Johor Bahru candidates and retain the recorded country-evidence and access gaps.",
     "wave": 2
   },
   "entities": {
@@ -218,6 +218,69 @@
         "canonicalName": "Wesley Methodist School Penang (International)",
         "shortName": "Wesley Methodist Penang",
         "slug": "wesley-methodist-school-penang-international",
+        "countryCode": "MY",
+        "status": "operating",
+        "ownership": "Not published by the school"
+      },
+      {
+        "id": "school:my:marlborough-college-malaysia",
+        "canonicalName": "Marlborough College Malaysia",
+        "shortName": "Marlborough College Malaysia",
+        "slug": "marlborough-college-malaysia",
+        "countryCode": "MY",
+        "status": "operating",
+        "ownership": "Not published by the school"
+      },
+      {
+        "id": "school:my:raffles-american-school",
+        "canonicalName": "Raffles American School",
+        "shortName": "Raffles American School",
+        "slug": "raffles-american-school",
+        "countryCode": "MY",
+        "status": "operating",
+        "ownership": "Not published by the school"
+      },
+      {
+        "id": "school:my:fairview-international-school-johor-bahru",
+        "canonicalName": "Fairview International School Johor Bahru",
+        "shortName": "Fairview Johor Bahru",
+        "slug": "fairview-international-school-johor-bahru",
+        "countryCode": "MY",
+        "status": "operating",
+        "ownership": "Not published by the school"
+      },
+      {
+        "id": "school:my:sunway-international-school-iskandar-puteri",
+        "canonicalName": "Sunway International School Iskandar Puteri",
+        "shortName": "Sunway Iskandar Puteri",
+        "slug": "sunway-international-school-iskandar-puteri",
+        "countryCode": "MY",
+        "status": "operating",
+        "ownership": "Not published by the school"
+      },
+      {
+        "id": "school:my:idrissi-international-school-johor-bahru",
+        "canonicalName": "IDRISSI International School Johor Bahru",
+        "shortName": "IDRISSI Johor Bahru",
+        "slug": "idrissi-international-school-johor-bahru",
+        "countryCode": "MY",
+        "status": "operating",
+        "ownership": "Not published by the school"
+      },
+      {
+        "id": "school:my:stellar-international-school",
+        "canonicalName": "Stellar International School",
+        "shortName": "Stellar International School",
+        "slug": "stellar-international-school",
+        "countryCode": "MY",
+        "status": "operating",
+        "ownership": "Not published by the school"
+      },
+      {
+        "id": "school:my:austin-heights-international-school",
+        "canonicalName": "Austin Heights International School",
+        "shortName": "Austin Heights International School",
+        "slug": "austin-heights-international-school",
         "countryCode": "MY",
         "status": "operating",
         "ownership": "Not published by the school"
@@ -452,6 +515,76 @@
         "city": "Penang",
         "citySlug": "penang",
         "region": "Penang Island · George Town",
+        "campusType": "unknown"
+      },
+      {
+        "id": "campus:my:marlborough-college-malaysia:main",
+        "schoolId": "school:my:marlborough-college-malaysia",
+        "name": "Marlborough College Malaysia main campus",
+        "countryCode": "MY",
+        "city": "Johor Bahru",
+        "citySlug": "johor-bahru",
+        "region": "Greater Johor Bahru · Iskandar Puteri",
+        "campusType": "unknown"
+      },
+      {
+        "id": "campus:my:raffles-american-school:main",
+        "schoolId": "school:my:raffles-american-school",
+        "name": "Raffles American School main campus",
+        "countryCode": "MY",
+        "city": "Johor Bahru",
+        "citySlug": "johor-bahru",
+        "region": "Greater Johor Bahru · Iskandar Puteri",
+        "campusType": "unknown"
+      },
+      {
+        "id": "campus:my:fairview-international-school-johor-bahru:main",
+        "schoolId": "school:my:fairview-international-school-johor-bahru",
+        "name": "Fairview Johor Bahru main campus",
+        "countryCode": "MY",
+        "city": "Johor Bahru",
+        "citySlug": "johor-bahru",
+        "region": "Johor Bahru · Bandar Dato’ Onn",
+        "campusType": "unknown"
+      },
+      {
+        "id": "campus:my:sunway-international-school-iskandar-puteri:main",
+        "schoolId": "school:my:sunway-international-school-iskandar-puteri",
+        "name": "Sunway Iskandar Puteri main campus",
+        "countryCode": "MY",
+        "city": "Johor Bahru",
+        "citySlug": "johor-bahru",
+        "region": "Greater Johor Bahru · Iskandar Puteri",
+        "campusType": "unknown"
+      },
+      {
+        "id": "campus:my:idrissi-international-school-johor-bahru:main",
+        "schoolId": "school:my:idrissi-international-school-johor-bahru",
+        "name": "IDRISSI Johor Bahru main campus",
+        "countryCode": "MY",
+        "city": "Johor Bahru",
+        "citySlug": "johor-bahru",
+        "region": "Greater Johor Bahru · Iskandar Puteri",
+        "campusType": "unknown"
+      },
+      {
+        "id": "campus:my:stellar-international-school:main",
+        "schoolId": "school:my:stellar-international-school",
+        "name": "Stellar International School main campus",
+        "countryCode": "MY",
+        "city": "Johor Bahru",
+        "citySlug": "johor-bahru",
+        "region": "Greater Johor Bahru · Iskandar Puteri",
+        "campusType": "unknown"
+      },
+      {
+        "id": "campus:my:austin-heights-international-school:main",
+        "schoolId": "school:my:austin-heights-international-school",
+        "name": "Austin Heights International School main campus",
+        "countryCode": "MY",
+        "city": "Johor Bahru",
+        "citySlug": "johor-bahru",
+        "region": "Johor Bahru · Mount Austin",
         "campusType": "unknown"
       }
     ],
@@ -721,6 +854,76 @@
         "campusId": "campus:my:wesley-methodist-school-penang-international:main",
         "programme": "Cambridge International curriculum",
         "sourceId": "source:my:wesley-methodist-school-penang-international:official"
+      },
+      {
+        "id": "programme:my:marlborough-college-malaysia:1",
+        "schoolId": "school:my:marlborough-college-malaysia",
+        "campusId": "campus:my:marlborough-college-malaysia:main",
+        "programme": "British Curriculum",
+        "sourceId": "source:my:marlborough-college-malaysia:official"
+      },
+      {
+        "id": "programme:my:raffles-american-school:1",
+        "schoolId": "school:my:raffles-american-school",
+        "campusId": "campus:my:raffles-american-school:main",
+        "programme": "American curriculum",
+        "sourceId": "source:my:raffles-american-school:official"
+      },
+      {
+        "id": "programme:my:fairview-international-school-johor-bahru:1",
+        "schoolId": "school:my:fairview-international-school-johor-bahru",
+        "campusId": "campus:my:fairview-international-school-johor-bahru:main",
+        "programme": "IB Primary Years Programme",
+        "sourceId": "source:my:fairview-international-school-johor-bahru:official"
+      },
+      {
+        "id": "programme:my:fairview-international-school-johor-bahru:2",
+        "schoolId": "school:my:fairview-international-school-johor-bahru",
+        "campusId": "campus:my:fairview-international-school-johor-bahru:main",
+        "programme": "Middle Years Programme",
+        "sourceId": "source:my:fairview-international-school-johor-bahru:official"
+      },
+      {
+        "id": "programme:my:sunway-international-school-iskandar-puteri:1",
+        "schoolId": "school:my:sunway-international-school-iskandar-puteri",
+        "campusId": "campus:my:sunway-international-school-iskandar-puteri:main",
+        "programme": "International Baccalaureate",
+        "sourceId": "source:my:sunway-international-school-iskandar-puteri:official"
+      },
+      {
+        "id": "programme:my:sunway-international-school-iskandar-puteri:2",
+        "schoolId": "school:my:sunway-international-school-iskandar-puteri",
+        "campusId": "campus:my:sunway-international-school-iskandar-puteri:main",
+        "programme": "Canadian Curriculum",
+        "sourceId": "source:my:sunway-international-school-iskandar-puteri:official"
+      },
+      {
+        "id": "programme:my:idrissi-international-school-johor-bahru:1",
+        "schoolId": "school:my:idrissi-international-school-johor-bahru",
+        "campusId": "campus:my:idrissi-international-school-johor-bahru:main",
+        "programme": "Cambridge International Curriculum",
+        "sourceId": "source:my:idrissi-international-school-johor-bahru:official"
+      },
+      {
+        "id": "programme:my:stellar-international-school:1",
+        "schoolId": "school:my:stellar-international-school",
+        "campusId": "campus:my:stellar-international-school:main",
+        "programme": "British",
+        "sourceId": "source:my:stellar-international-school:official"
+      },
+      {
+        "id": "programme:my:stellar-international-school:2",
+        "schoolId": "school:my:stellar-international-school",
+        "campusId": "campus:my:stellar-international-school:main",
+        "programme": "Singaporean",
+        "sourceId": "source:my:stellar-international-school:official"
+      },
+      {
+        "id": "programme:my:austin-heights-international-school:1",
+        "schoolId": "school:my:austin-heights-international-school",
+        "campusId": "campus:my:austin-heights-international-school:main",
+        "programme": "Cambridge IGCSE",
+        "sourceId": "source:my:austin-heights-international-school:official"
       }
     ],
     "accreditations": [
@@ -764,6 +967,13 @@
         "schoolId": "school:my:al-mashoor-idrissi-international-school",
         "accreditation": "Ministry of Education Malaysia",
         "sourceId": "source:my:al-mashoor-idrissi-international-school:official",
+        "status": "recorded"
+      },
+      {
+        "id": "accreditation:my:idrissi-international-school-johor-bahru:1",
+        "schoolId": "school:my:idrissi-international-school-johor-bahru",
+        "accreditation": "Ministry of Education Malaysia",
+        "sourceId": "source:my:idrissi-international-school-johor-bahru:official",
         "status": "recorded"
       }
     ],
@@ -1112,6 +1322,111 @@
           "age-range",
           "language"
         ]
+      },
+      {
+        "id": "source:my:marlborough-college-malaysia:official",
+        "schoolId": "school:my:marlborough-college-malaysia",
+        "type": "official-school",
+        "publisher": "Marlborough College Malaysia",
+        "url": "https://www.marlboroughcollegemalaysia.org/contact-us/",
+        "observedOn": "2026-12-22",
+        "supports": [
+          "identity",
+          "location",
+          "curriculum",
+          "age-range",
+          "language"
+        ]
+      },
+      {
+        "id": "source:my:raffles-american-school:official",
+        "schoolId": "school:my:raffles-american-school",
+        "type": "official-school",
+        "publisher": "Raffles American School",
+        "url": "https://raffles-american-school.edu.my/academics/",
+        "observedOn": "2026-12-22",
+        "supports": [
+          "identity",
+          "location",
+          "curriculum",
+          "age-range",
+          "language"
+        ]
+      },
+      {
+        "id": "source:my:fairview-international-school-johor-bahru:official",
+        "schoolId": "school:my:fairview-international-school-johor-bahru",
+        "type": "official-school",
+        "publisher": "Fairview International School Johor Bahru",
+        "url": "https://fairview.edu.my/our-campuses/location-johor-bahru/",
+        "observedOn": "2026-12-22",
+        "supports": [
+          "identity",
+          "location",
+          "curriculum",
+          "age-range",
+          "language"
+        ]
+      },
+      {
+        "id": "source:my:sunway-international-school-iskandar-puteri:official",
+        "schoolId": "school:my:sunway-international-school-iskandar-puteri",
+        "type": "official-school",
+        "publisher": "Sunway International School Iskandar Puteri",
+        "url": "https://sunwayschools.edu.my/sisj",
+        "observedOn": "2026-12-22",
+        "supports": [
+          "identity",
+          "location",
+          "curriculum",
+          "age-range",
+          "language"
+        ]
+      },
+      {
+        "id": "source:my:idrissi-international-school-johor-bahru:official",
+        "schoolId": "school:my:idrissi-international-school-johor-bahru",
+        "type": "official-school",
+        "publisher": "IDRISSI International School Johor Bahru",
+        "url": "https://www.idrissischool.edu.my/johor-bahru/",
+        "observedOn": "2026-12-22",
+        "supports": [
+          "identity",
+          "location",
+          "curriculum",
+          "age-range",
+          "language"
+        ]
+      },
+      {
+        "id": "source:my:stellar-international-school:official",
+        "schoolId": "school:my:stellar-international-school",
+        "type": "official-school",
+        "publisher": "Stellar International School",
+        "url": "https://stellar.edu.my/about-stellar/",
+        "observedOn": "2026-12-22",
+        "supports": [
+          "identity",
+          "location",
+          "curriculum",
+          "age-range",
+          "language"
+        ]
+      },
+      {
+        "id": "source:my:austin-heights-international-school:official",
+        "schoolId": "school:my:austin-heights-international-school",
+        "type": "official-school",
+        "publisher": "Austin Heights International School",
+        "url": "https://www.austinheights.edu.my/en/",
+        "observedOn": "2026-12-22",
+        "supports": [
+          "identity",
+          "location",
+          "curriculum",
+          "age-range",
+          "language"
+        ]
       }
     ],
     "verifications": [
@@ -1320,6 +1635,69 @@
         "verifiedOn": "2026-12-20",
         "sourceIds": [
           "source:my:wesley-methodist-school-penang-international:official"
+        ]
+      },
+      {
+        "id": "verification:my:marlborough-college-malaysia:2026-12-22",
+        "schoolId": "school:my:marlborough-college-malaysia",
+        "level": "core",
+        "verifiedOn": "2026-12-22",
+        "sourceIds": [
+          "source:my:marlborough-college-malaysia:official"
+        ]
+      },
+      {
+        "id": "verification:my:raffles-american-school:2026-12-22",
+        "schoolId": "school:my:raffles-american-school",
+        "level": "core",
+        "verifiedOn": "2026-12-22",
+        "sourceIds": [
+          "source:my:raffles-american-school:official"
+        ]
+      },
+      {
+        "id": "verification:my:fairview-international-school-johor-bahru:2026-12-22",
+        "schoolId": "school:my:fairview-international-school-johor-bahru",
+        "level": "core",
+        "verifiedOn": "2026-12-22",
+        "sourceIds": [
+          "source:my:fairview-international-school-johor-bahru:official"
+        ]
+      },
+      {
+        "id": "verification:my:sunway-international-school-iskandar-puteri:2026-12-22",
+        "schoolId": "school:my:sunway-international-school-iskandar-puteri",
+        "level": "core",
+        "verifiedOn": "2026-12-22",
+        "sourceIds": [
+          "source:my:sunway-international-school-iskandar-puteri:official"
+        ]
+      },
+      {
+        "id": "verification:my:idrissi-international-school-johor-bahru:2026-12-22",
+        "schoolId": "school:my:idrissi-international-school-johor-bahru",
+        "level": "core",
+        "verifiedOn": "2026-12-22",
+        "sourceIds": [
+          "source:my:idrissi-international-school-johor-bahru:official"
+        ]
+      },
+      {
+        "id": "verification:my:stellar-international-school:2026-12-22",
+        "schoolId": "school:my:stellar-international-school",
+        "level": "core",
+        "verifiedOn": "2026-12-22",
+        "sourceIds": [
+          "source:my:stellar-international-school:official"
+        ]
+      },
+      {
+        "id": "verification:my:austin-heights-international-school:2026-12-22",
+        "schoolId": "school:my:austin-heights-international-school",
+        "level": "core",
+        "verifiedOn": "2026-12-22",
+        "sourceIds": [
+          "source:my:austin-heights-international-school:official"
         ]
       }
     ]
@@ -1879,6 +2257,172 @@
       "website": "https://penang-international.wms.edu.my/",
       "sourceUrl": "https://penang-international.wms.edu.my/about-us/our-fundamental-philosophy/",
       "verifiedOn": "2026-12-20",
+      "indexable": false
+    },
+    {
+      "name": "Marlborough College Malaysia",
+      "shortName": "Marlborough College Malaysia",
+      "slug": "marlborough-college-malaysia",
+      "country": "Malaysia",
+      "countrySlug": "malaysia",
+      "countryCode": "MY",
+      "city": "Johor Bahru",
+      "citySlug": "johor-bahru",
+      "region": "Greater Johor Bahru · Iskandar Puteri",
+      "curricula": [
+        "British Curriculum"
+      ],
+      "ageRange": "3–18",
+      "language": "Not published by the school",
+      "schoolType": "Not published by the school",
+      "ownership": "Not published by the school",
+      "accreditation": [],
+      "website": "https://www.marlboroughcollegemalaysia.org/",
+      "sourceUrl": "https://www.marlboroughcollegemalaysia.org/contact-us/",
+      "verifiedOn": "2026-12-22",
+      "indexable": false
+    },
+    {
+      "name": "Raffles American School",
+      "shortName": "Raffles American School",
+      "slug": "raffles-american-school",
+      "country": "Malaysia",
+      "countrySlug": "malaysia",
+      "countryCode": "MY",
+      "city": "Johor Bahru",
+      "citySlug": "johor-bahru",
+      "region": "Greater Johor Bahru · Iskandar Puteri",
+      "curricula": [
+        "American curriculum"
+      ],
+      "ageRange": "Not published by the school",
+      "language": "Not published by the school",
+      "schoolType": "Not published by the school",
+      "ownership": "Not published by the school",
+      "accreditation": [],
+      "website": "https://raffles-american-school.edu.my/",
+      "sourceUrl": "https://raffles-american-school.edu.my/academics/",
+      "verifiedOn": "2026-12-22",
+      "indexable": false
+    },
+    {
+      "name": "Fairview International School Johor Bahru",
+      "shortName": "Fairview Johor Bahru",
+      "slug": "fairview-international-school-johor-bahru",
+      "country": "Malaysia",
+      "countrySlug": "malaysia",
+      "countryCode": "MY",
+      "city": "Johor Bahru",
+      "citySlug": "johor-bahru",
+      "region": "Johor Bahru · Bandar Dato’ Onn",
+      "curricula": [
+        "IB Primary Years Programme",
+        "Middle Years Programme"
+      ],
+      "ageRange": "Not published by the school",
+      "language": "Not published by the school",
+      "schoolType": "Not published by the school",
+      "ownership": "Not published by the school",
+      "accreditation": [],
+      "website": "https://fairview.edu.my/our-campuses/location-johor-bahru/",
+      "sourceUrl": "https://fairview.edu.my/our-campuses/location-johor-bahru/",
+      "verifiedOn": "2026-12-22",
+      "indexable": false
+    },
+    {
+      "name": "Sunway International School Iskandar Puteri",
+      "shortName": "Sunway Iskandar Puteri",
+      "slug": "sunway-international-school-iskandar-puteri",
+      "country": "Malaysia",
+      "countrySlug": "malaysia",
+      "countryCode": "MY",
+      "city": "Johor Bahru",
+      "citySlug": "johor-bahru",
+      "region": "Greater Johor Bahru · Iskandar Puteri",
+      "curricula": [
+        "International Baccalaureate",
+        "Canadian Curriculum"
+      ],
+      "ageRange": "Not published by the school",
+      "language": "Not published by the school",
+      "schoolType": "Not published by the school",
+      "ownership": "Not published by the school",
+      "accreditation": [],
+      "website": "https://sunwayschools.edu.my/sisj",
+      "sourceUrl": "https://sunwayschools.edu.my/sisj",
+      "verifiedOn": "2026-12-22",
+      "indexable": false
+    },
+    {
+      "name": "IDRISSI International School Johor Bahru",
+      "shortName": "IDRISSI Johor Bahru",
+      "slug": "idrissi-international-school-johor-bahru",
+      "country": "Malaysia",
+      "countrySlug": "malaysia",
+      "countryCode": "MY",
+      "city": "Johor Bahru",
+      "citySlug": "johor-bahru",
+      "region": "Greater Johor Bahru · Iskandar Puteri",
+      "curricula": [
+        "Cambridge International Curriculum"
+      ],
+      "ageRange": "Not published by the school",
+      "language": "English, Bahasa Malaysia, Arabic",
+      "schoolType": "Not published by the school",
+      "ownership": "Not published by the school",
+      "accreditation": [
+        "Ministry of Education Malaysia"
+      ],
+      "website": "https://www.idrissischool.edu.my/johor-bahru/",
+      "sourceUrl": "https://www.idrissischool.edu.my/johor-bahru/",
+      "verifiedOn": "2026-12-22",
+      "indexable": false
+    },
+    {
+      "name": "Stellar International School",
+      "shortName": "Stellar International School",
+      "slug": "stellar-international-school",
+      "country": "Malaysia",
+      "countrySlug": "malaysia",
+      "countryCode": "MY",
+      "city": "Johor Bahru",
+      "citySlug": "johor-bahru",
+      "region": "Greater Johor Bahru · Iskandar Puteri",
+      "curricula": [
+        "British",
+        "Singaporean"
+      ],
+      "ageRange": "3–18",
+      "language": "Not published by the school",
+      "schoolType": "Not published by the school",
+      "ownership": "Not published by the school",
+      "accreditation": [],
+      "website": "https://stellar.edu.my/",
+      "sourceUrl": "https://stellar.edu.my/about-stellar/",
+      "verifiedOn": "2026-12-22",
+      "indexable": false
+    },
+    {
+      "name": "Austin Heights International School",
+      "shortName": "Austin Heights International School",
+      "slug": "austin-heights-international-school",
+      "country": "Malaysia",
+      "countrySlug": "malaysia",
+      "countryCode": "MY",
+      "city": "Johor Bahru",
+      "citySlug": "johor-bahru",
+      "region": "Johor Bahru · Mount Austin",
+      "curricula": [
+        "Cambridge IGCSE"
+      ],
+      "ageRange": "Not published by the school",
+      "language": "Not published by the school",
+      "schoolType": "Not published by the school",
+      "ownership": "Not published by the school",
+      "accreditation": [],
+      "website": "https://www.austinheights.edu.my/en/",
+      "sourceUrl": "https://www.austinheights.edu.my/en/",
+      "verifiedOn": "2026-12-22",
       "indexable": false
     }
   ]

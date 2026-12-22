@@ -1,0 +1,20 @@
+{
+  "id": "my-johor-bahru-marlborough-college-malaysia",
+  "status": "active",
+  "fetch_log": "data/raw/malaysia/marlborough-college-malaysia/2026-12-22.fetch.json",
+  "output": "data/schools/malaysia/marlborough-college-malaysia.json",
+  "claims": [
+    {"path":"contact.website","value":"https://www.marlboroughcollegemalaysia.org/"},
+    {"path":"name","value":"Marlborough College Malaysia","source_url":"https://www.marlboroughcollegemalaysia.org/contact-us/","retrieved_date":"2026-12-22","evidence":"Marlborough College Malaysia"},
+    {"path":"location.country","value":"Malaysia","source_url":"https://www.marlboroughcollegemalaysia.org/contact-us/","retrieved_date":"2026-12-22","evidence":"Marlborough College Malaysia, Jalan Marlborough, Iskandar Puteri, Johor, 79200, Malaysia"},
+    {"path":"location.city","value":"Iskandar Puteri","source_url":"https://www.marlboroughcollegemalaysia.org/contact-us/","retrieved_date":"2026-12-22","evidence":"Marlborough College Malaysia, Jalan Marlborough, Iskandar Puteri, Johor, 79200, Malaysia"},
+    {"path":"location.address","value":"Marlborough College Malaysia, Jalan Marlborough, Iskandar Puteri, Johor, 79200, Malaysia","source_url":"https://www.marlboroughcollegemalaysia.org/contact-us/","retrieved_date":"2026-12-22","evidence":"Marlborough College Malaysia, Jalan Marlborough, Iskandar Puteri, Johor, 79200, Malaysia"},
+    {"path":"curricula[0]","value":"British Curriculum","source_url":"https://www.marlboroughcollegemalaysia.org/contact-us/","retrieved_date":"2026-12-22","evidence":"Experience a British Curriculum"},
+    {"path":"age_range.min","value":3,"source_url":"https://www.marlboroughcollegemalaysia.org/contact-us/","retrieved_date":"2026-12-22","evidence":"welcoming pupils aged 3 to 18"},
+    {"path":"age_range.max","value":18,"source_url":"https://www.marlboroughcollegemalaysia.org/contact-us/","retrieved_date":"2026-12-22","evidence":"welcoming pupils aged 3 to 18"},
+    {"path":"fees.academic_year","value":"2026/2027","source_url":"https://www.marlboroughcollegemalaysia.org/admissions/fees/","retrieved_date":"2026-12-22","evidence":"Fees for Academic Year 2026/2027"},
+    {"path":"fees.currency","value":"MYR","source_url":"https://www.marlboroughcollegemalaysia.org/admissions/fees/","retrieved_date":"2026-12-22","evidence":"Day Pupils Year Group Per Term (MYR) Per Annum (MYR)"},
+    {"path":"fees.by_year_group[0].label","value":"Nursery","source_url":"https://www.marlboroughcollegemalaysia.org/admissions/fees/","retrieved_date":"2026-12-22","evidence":"Nursery 21,000 63,000"},
+    {"path":"fees.by_year_group[0].tuition","value":"21,000","source_url":"https://www.marlboroughcollegemalaysia.org/admissions/fees/","retrieved_date":"2026-12-22","evidence":"Nursery 21,000 63,000"}
+  ]
+}

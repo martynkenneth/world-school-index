@@ -1,0 +1,17 @@
+{
+  "id": "my-johor-bahru-raffles-american-school",
+  "status": "active",
+  "fetch_log": "data/raw/malaysia/raffles-american-school/2026-12-22.fetch.json",
+  "output": "data/schools/malaysia/raffles-american-school.json",
+  "claims": [
+    {"path":"contact.website","value":"https://raffles-american-school.edu.my/"},
+    {"path":"name","value":"Raffles American School","source_url":"https://raffles-american-school.edu.my/contact-us/","retrieved_date":"2026-12-22","evidence":"Raffles American School"},
+    {"path":"location.country","value":"Malaysia","source_url":"https://raffles-american-school.edu.my/contact-us/","retrieved_date":"2026-12-22","evidence":"Raffles American School, Jalan Raffles, 79050 Iskandar Puteri, Johor Darul Takzim, Malaysia"},
+    {"path":"location.city","value":"Iskandar Puteri","source_url":"https://raffles-american-school.edu.my/contact-us/","retrieved_date":"2026-12-22","evidence":"Raffles American School, Jalan Raffles, 79050 Iskandar Puteri, Johor Darul Takzim, Malaysia"},
+    {"path":"location.address","value":"Raffles American School, Jalan Raffles, 79050 Iskandar Puteri, Johor Darul Takzim, Malaysia","source_url":"https://raffles-american-school.edu.my/contact-us/","retrieved_date":"2026-12-22","evidence":"Raffles American School, Jalan Raffles, 79050 Iskandar Puteri, Johor Darul Takzim, Malaysia"},
+    {"path":"curricula[0]","value":"American curriculum","source_url":"https://raffles-american-school.edu.my/academics/","retrieved_date":"2026-12-22","evidence":"Our standards-based American curriculum educates the whole child."},
+    {"path":"fees.academic_year","value":"2026–27","source_url":"https://raffles-american-school.edu.my/admissions/tuition-fees/","retrieved_date":"2026-12-22","evidence":"2026–27 school year."},
+    {"path":"fees.by_year_group[0].label","value":"Pre-K3","source_url":"https://raffles-american-school.edu.my/admissions/tuition-fees/","retrieved_date":"2026-12-22","evidence":"from Pre-K3 to Grade 12"},
+    {"path":"fees.by_year_group[0].tuition","value":"RM 40,500 half day","source_url":"https://raffles-american-school.edu.my/admissions/tuition-fees/","retrieved_date":"2026-12-22","evidence":"RM 40,500 half day RM 66,500 full day"}
+  ]
+}

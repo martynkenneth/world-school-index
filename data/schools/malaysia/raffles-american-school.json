@@ -1,0 +1,152 @@
+{
+  "id": "my-johor-bahru-raffles-american-school",
+  "name": "Raffles American School",
+  "former_names": [],
+  "status": "active",
+  "location": {
+    "country": "Malaysia",
+    "city": "Iskandar Puteri",
+    "district": null,
+    "address": "Raffles American School, Jalan Raffles, 79050 Iskandar Puteri, Johor Darul Takzim, Malaysia",
+    "lat": null,
+    "lng": null
+  },
+  "founded": null,
+  "school_type": null,
+  "curricula": [
+    "American curriculum"
+  ],
+  "age_range": {
+    "min": null,
+    "max": null
+  },
+  "year_groups": [],
+  "accreditations": [],
+  "fees": {
+    "published": true,
+    "currency": null,
+    "academic_year": "2026–27",
+    "fee_basis": null,
+    "by_year_group": [
+      {
+        "label": "Pre-K3",
+        "tuition": "RM 40,500 half day"
+      }
+    ],
+    "additional": {
+      "application": null,
+      "enrolment": null,
+      "capital_levy": null,
+      "bus": null,
+      "lunch": null,
+      "uniform": null
+    },
+    "sibling_discount": null,
+    "early_payment_discount": null
+  },
+  "enrolment": {
+    "nationalities_count": null,
+    "largest_nationality": null,
+    "largest_nationality_pct": null
+  },
+  "staffing": {
+    "avg_class_size": null,
+    "expat_teacher_pct": null
+  },
+  "languages": {
+    "instruction": [],
+    "offered": [],
+    "eal_provision": {
+      "offered": null,
+      "model": null,
+      "additional_cost": null
+    }
+  },
+  "outcomes": {
+    "ib_average": null,
+    "ib_year": null,
+    "igcse_a_star_a_pct": null,
+    "university_destinations": []
+  },
+  "admissions": {
+    "application_deadline": null,
+    "assessment_required": null,
+    "waitlist": null
+  },
+  "facilities": [],
+  "contact": {
+    "website": "https://raffles-american-school.edu.my/",
+    "admissions_url": null,
+    "phone": null,
+    "email": null
+  },
+  "provenance": {
+    "name": {
+      "source_url": "https://raffles-american-school.edu.my/contact-us/",
+      "retrieved_date": "2026-12-22",
+      "evidence": "Raffles American School",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "location.country": {
+      "source_url": "https://raffles-american-school.edu.my/contact-us/",
+      "retrieved_date": "2026-12-22",
+      "evidence": "Raffles American School, Jalan Raffles, 79050 Iskandar Puteri, Johor Darul Takzim, Malaysia",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "location.city": {
+      "source_url": "https://raffles-american-school.edu.my/contact-us/",
+      "retrieved_date": "2026-12-22",
+      "evidence": "Raffles American School, Jalan Raffles, 79050 Iskandar Puteri, Johor Darul Takzim, Malaysia",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "location.address": {
+      "source_url": "https://raffles-american-school.edu.my/contact-us/",
+      "retrieved_date": "2026-12-22",
+      "evidence": "Raffles American School, Jalan Raffles, 79050 Iskandar Puteri, Johor Darul Takzim, Malaysia",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "curricula[0]": {
+      "source_url": "https://raffles-american-school.edu.my/academics/",
+      "retrieved_date": "2026-12-22",
+      "evidence": "Our standards-based American curriculum educates the whole child.",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.academic_year": {
+      "source_url": "https://raffles-american-school.edu.my/admissions/tuition-fees/",
+      "retrieved_date": "2026-12-22",
+      "evidence": "2026–27 school year.",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[0].label": {
+      "source_url": "https://raffles-american-school.edu.my/admissions/tuition-fees/",
+      "retrieved_date": "2026-12-22",
+      "evidence": "from Pre-K3 to Grade 12",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[0].tuition": {
+      "source_url": "https://raffles-american-school.edu.my/admissions/tuition-fees/",
+      "retrieved_date": "2026-12-22",
+      "evidence": "RM 40,500 half day RM 66,500 full day",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    }
+  },
+  "completeness_score": 6,
+  "indexable": false,
+  "last_verified": "2026-12-22"
+}

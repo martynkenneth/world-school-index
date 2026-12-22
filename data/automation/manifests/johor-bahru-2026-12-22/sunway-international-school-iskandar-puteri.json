@@ -1,0 +1,15 @@
+{
+  "id": "my-johor-bahru-sunway-international-school-iskandar-puteri",
+  "status": "active",
+  "fetch_log": "data/raw/malaysia/sunway-international-school-iskandar-puteri/2026-12-22.fetch.json",
+  "output": "data/schools/malaysia/sunway-international-school-iskandar-puteri.json",
+  "claims": [
+    {"path":"contact.website","value":"https://sunwayschools.edu.my/sisj"},
+    {"path":"name","value":"SUNWAY INTERNATIONAL SCHOOL ISKANDAR PUTERI","source_url":"https://sunwayschools.edu.my/sisj","retrieved_date":"2026-12-22","evidence":"SUNWAY INTERNATIONAL SCHOOL ISKANDAR PUTERI"},
+    {"path":"location.country","value":"Malaysia","source_url":"https://sunwayschools.edu.my/sisj/contact","retrieved_date":"2026-12-22","evidence":"Johor Darul Takzim Malaysia."},
+    {"path":"location.city","value":"Iskandar Puteri","source_url":"https://sunwayschools.edu.my/sisj/contact","retrieved_date":"2026-12-22","evidence":"Jalan Persiaran Medini 3, Sunway City Iskandar Puteri, 79250 Iskandar Puteri"},
+    {"path":"location.address","value":"Jalan Persiaran Medini 3, Sunway City Iskandar Puteri, 79250 Iskandar Puteri, Johor Darul Takzim Malaysia.","source_url":"https://sunwayschools.edu.my/sisj/contact","retrieved_date":"2026-12-22","evidence":"Jalan Persiaran Medini 3, Sunway City Iskandar Puteri, 79250 Iskandar Puteri, Johor Darul Takzim Malaysia."},
+    {"path":"curricula[0]","value":"International Baccalaureate","source_url":"https://sunwayschools.edu.my/sisj","retrieved_date":"2026-12-22","evidence":"International Baccalaureate"},
+    {"path":"curricula[1]","value":"Canadian Curriculum","source_url":"https://sunwayschools.edu.my/sisj","retrieved_date":"2026-12-22","evidence":"Canadian Curriculum"}
+  ]
+}

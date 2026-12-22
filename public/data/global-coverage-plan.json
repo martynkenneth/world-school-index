@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedOn": "2026-12-20",
+  "generatedOn": "2026-12-22",
   "countries": [
     {
       "name": "Vietnam",
@@ -39,7 +39,7 @@
       "region": "Southeast Asia",
       "stage": "published",
       "stageLabel": "Published · expanding",
-      "nextStep": "Start the Johor Bahru candidate inventory and revisit Kuala Lumpur and Penang evidence gaps.",
+      "nextStep": "Complete the four pending Greater Johor Bahru candidates and retain the recorded country-evidence and access gaps.",
       "wave": 2
     },
     {
@@ -239,6 +239,18 @@
       "url": "https://studypenang.gov.my/",
       "authority": "association",
       "geographicScope": "Penang, Malaysia",
+      "useFor": [
+        "candidate discovery",
+        "campus location screening"
+      ],
+      "reviewCadenceDays": 90
+    },
+    {
+      "id": "educity-iskandar-institutions",
+      "name": "EduCity Iskandar institutions directory",
+      "url": "https://www.educity.com.my/",
+      "authority": "government",
+      "geographicScope": "Iskandar Puteri, Johor, Malaysia",
       "useFor": [
         "candidate discovery",
         "campus location screening"

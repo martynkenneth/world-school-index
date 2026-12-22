@@ -1,0 +1,17 @@
+{
+  "id": "my-johor-bahru-stellar-international-school",
+  "status": "active",
+  "fetch_log": "data/raw/malaysia/stellar-international-school/2026-12-22.fetch.json",
+  "output": "data/schools/malaysia/stellar-international-school.json",
+  "claims": [
+    {"path":"contact.website","value":"https://stellar.edu.my/"},
+    {"path":"name","value":"Stellar International School","source_url":"https://stellar.edu.my/about-stellar/","retrieved_date":"2026-12-22","evidence":"Stellar International School"},
+    {"path":"location.country","value":"Malaysia","source_url":"https://stellar.edu.my/about-stellar/","retrieved_date":"2026-12-22","evidence":"Iskandar Puteri, 79250 Nusajaya, Johor, Malaysia"},
+    {"path":"location.city","value":"Iskandar Puteri","source_url":"https://stellar.edu.my/about-stellar/","retrieved_date":"2026-12-22","evidence":"Iskandar Puteri, 79250 Nusajaya, Johor, Malaysia"},
+    {"path":"location.address","value":"RA-1-3, Almas, Persiaran Laksamana, Pengkalan Puteri, Iskandar Puteri, 79250 Nusajaya, Johor, Malaysia","source_url":"https://stellar.edu.my/about-stellar/","retrieved_date":"2026-12-22","evidence":"RA-1-3, Almas, Persiaran Laksamana, Pengkalan Puteri, Iskandar Puteri, 79250 Nusajaya, Johor, Malaysia"},
+    {"path":"curricula[0]","value":"British","source_url":"https://stellar.edu.my/about-stellar/","retrieved_date":"2026-12-22","evidence":"with British and Singaporean education"},
+    {"path":"curricula[1]","value":"Singaporean","source_url":"https://stellar.edu.my/about-stellar/","retrieved_date":"2026-12-22","evidence":"with British and Singaporean education"},
+    {"path":"age_range.min","value":3,"source_url":"https://stellar.edu.my/about-stellar/","retrieved_date":"2026-12-22","evidence":"guides students aged 3 to 18"},
+    {"path":"age_range.max","value":18,"source_url":"https://stellar.edu.my/about-stellar/","retrieved_date":"2026-12-22","evidence":"guides students aged 3 to 18"}
+  ]
+}

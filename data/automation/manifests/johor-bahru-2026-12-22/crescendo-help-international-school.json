@@ -1,0 +1,16 @@
+{
+  "id": "my-johor-bahru-crescendo-help-international-school",
+  "status": "active",
+  "fetch_log": "data/raw/malaysia/crescendo-help-international-school/2026-12-22.fetch.json",
+  "output": "data/schools/malaysia/crescendo-help-international-school.json",
+  "claims": [
+    {"path":"contact.website","value":"https://chis.edu.my/"},
+    {"path":"name","value":"Crescendo-HELP International School","source_url":"https://eng.chis.edu.my/","retrieved_date":"2026-12-22","evidence":"Crescendo-HELP International School"},
+    {"path":"location.city","value":"Ulu Tiram","source_url":"https://eng.chis.edu.my/","retrieved_date":"2026-12-22","evidence":"81800 Ulu Tiram Johor."},
+    {"path":"location.address","value":"3, Lebuh Cemerlang, Taman Desa Cemerlang, 81800 Ulu Tiram Johor.","source_url":"https://eng.chis.edu.my/","retrieved_date":"2026-12-22","evidence":"3, Lebuh Cemerlang, Taman Desa Cemerlang, 81800 Ulu Tiram Johor."},
+    {"path":"founded","value":2017,"source_url":"https://eng.chis.edu.my/","retrieved_date":"2026-12-22","evidence":"Since its establishment in 2017"},
+    {"path":"curricula[0]","value":"International Primary Curriculum","source_url":"https://eng.chis.edu.my/","retrieved_date":"2026-12-22","evidence":"International Primary Curriculum (IPC)"},
+    {"path":"curricula[1]","value":"IGCSE","source_url":"https://eng.chis.edu.my/","retrieved_date":"2026-12-22","evidence":"Secondary School - IGCSE"},
+    {"path":"curricula[2]","value":"Cambridge A Level","source_url":"https://eng.chis.edu.my/","retrieved_date":"2026-12-22","evidence":"Cambridge A Level"}
+  ]
+}

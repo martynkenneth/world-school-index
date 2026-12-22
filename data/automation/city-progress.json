@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-19",
+  "updated_at": "2026-12-22",
   "selection_order": [
     "Vietnam",
     "Thailand",
@@ -1288,6 +1288,88 @@
       "sheet_claims_imported": 0,
       "sheet_claims_blocked": 0,
       "next_action": "Start Johor Bahru, Malaysia, with a source-backed candidate inventory. Retain Dalat's access block and Stonyhurst's missing country evidence in the manual backlog."
+    },
+    {
+      "country": "Malaysia",
+      "city": "Johor Bahru",
+      "city_slug": "johor-bahru",
+      "status": "in_progress",
+      "coverage_scope": "Greater Johor Bahru and the Iskandar Malaysia education corridor, with each school's literal municipality retained: Johor Bahru, Iskandar Puteri, Ulu Tiram, Masai/Bandar Seri Alam, and Pekan Nanas.",
+      "schools_discovered": 14,
+      "schools_processed": 10,
+      "school_ids": [
+        "school:my:marlborough-college-malaysia",
+        "school:my:raffles-american-school",
+        "school:my:fairview-international-school-johor-bahru",
+        "school:my:sunway-international-school-iskandar-puteri",
+        "school:my:idrissi-international-school-johor-bahru",
+        "school:my:stellar-international-school",
+        "school:my:crescendo-help-international-school",
+        "school:my:austin-heights-international-school",
+        "school:my:tenby-schools-setia-eco-gardens",
+        "school:my:invictus-international-school-horizon-hills",
+        "school:my:paragon-international-school",
+        "school:my:real-international-school-johor-bahru",
+        "school:my:invictus-international-school-spring-hills",
+        "school:my:link-international-school"
+      ],
+      "school_results": [
+        {"school_id":"school:my:marlborough-college-malaysia","result":"strict_provisional_profile_added_with_2026_27_fee_row","completeness_score":7,"indexable":false,"unresolved_fields":["accreditations","languages.instruction","fees.fee_basis"]},
+        {"school_id":"school:my:raffles-american-school","result":"strict_provisional_profile_added_with_2026_27_fee_row","completeness_score":6,"indexable":false,"unresolved_fields":["age_range","accreditations","languages.instruction","fees.currency","fees.fee_basis"]},
+        {"school_id":"school:my:fairview-international-school-johor-bahru","result":"strict_provisional_profile_added","completeness_score":5,"indexable":false,"unresolved_fields":["age_range","accreditations","fees.by_year_group","languages.instruction"]},
+        {"school_id":"school:my:sunway-international-school-iskandar-puteri","result":"strict_provisional_profile_added","completeness_score":5,"indexable":false,"unresolved_fields":["age_range","accreditations","fees.by_year_group","languages.instruction"]},
+        {"school_id":"school:my:idrissi-international-school-johor-bahru","result":"strict_provisional_profile_added","completeness_score":7,"indexable":false,"unresolved_fields":["age_range","fees.by_year_group"]},
+        {"school_id":"school:my:stellar-international-school","result":"strict_provisional_profile_added","completeness_score":6,"indexable":false,"unresolved_fields":["accreditations","fees.by_year_group","languages.instruction"]},
+        {"school_id":"school:my:crescendo-help-international-school","result":"strict_record_extracted_country_unresolved_no_profile","completeness_score":5,"indexable":false,"unresolved_fields":["location.country","age_range","accreditations","fees.by_year_group","languages.instruction"]},
+        {"school_id":"school:my:austin-heights-international-school","result":"strict_provisional_profile_added","completeness_score":5,"indexable":false,"unresolved_fields":["age_range","accreditations","fees.by_year_group","languages.instruction"]},
+        {"school_id":"school:my:tenby-schools-setia-eco-gardens","result":"strict_record_extracted_country_name_unresolved_no_profile","completeness_score":7,"indexable":false,"unresolved_fields":["location.country","accreditations","languages.instruction","fees.currency","fees.fee_basis"]},
+        {"school_id":"school:my:invictus-international-school-horizon-hills","result":"source_access_block_authority_historical_no_record","completeness_score":0,"indexable":false,"unresolved_fields":["name","location.country","location.city","location.address","curricula","age_range","accreditations","fees.by_year_group","languages.instruction","contact.website"]}
+      ],
+      "source_urls": [
+        "https://www.marlboroughcollegemalaysia.org/",
+        "https://www.marlboroughcollegemalaysia.org/contact-us/",
+        "https://www.marlboroughcollegemalaysia.org/admissions/fees/",
+        "https://raffles-american-school.edu.my/contact-us/",
+        "https://raffles-american-school.edu.my/academics/",
+        "https://raffles-american-school.edu.my/admissions/tuition-fees/",
+        "https://fairview.edu.my/our-campuses/location-johor-bahru/",
+        "https://sunwayschools.edu.my/sisj",
+        "https://sunwayschools.edu.my/sisj/contact",
+        "https://www.idrissischool.edu.my/johor-bahru/",
+        "https://www.idrissischool.edu.my/johor-bahru/reach-us/",
+        "https://www.idrissischool.edu.my/johor-bahru/admissions/",
+        "https://stellar.edu.my/",
+        "https://stellar.edu.my/about-stellar/",
+        "https://stellar.edu.my/contact-us/",
+        "https://chis.edu.my/",
+        "https://eng.chis.edu.my/",
+        "https://www.austinheights.edu.my/en/",
+        "https://www.tenby.edu.my/setia-eco-gardens",
+        "https://www.tenby.edu.my/setia-eco-gardens/contact-us",
+        "https://www.tenby.edu.my/setia-eco-gardens/admissions/tuition-fees",
+        "https://www.invictus.edu.my/horizon-hills",
+        "https://www.invictus.edu.my/contact-us",
+        "https://www.horizonhills.com.my/invictus-to-take-on-horizon-hills/",
+        "https://paragon.edu.my/",
+        "https://realschools.edu.my/johor-bahru-campus/international-school-johor-bahru/",
+        "https://www.invictus.edu.my/spring-hills",
+        "https://link.edu.my/"
+      ],
+      "last_run_date": "2026-12-22",
+      "unresolved_conflicts": [],
+      "source_access_blocks": [
+        {"school_id":"school:my:invictus-international-school-horizon-hills","source_url":"https://www.invictus.edu.my/horizon-hills","reason":"All four requested official pages failed closed because robots.txt returned HTTP 429. The permitted Horizon Hills developer alternative was fetched, but its school article described a future 2023 opening and was not used as current operating evidence."}
+      ],
+      "pending_candidates": [
+        "school:my:paragon-international-school",
+        "school:my:real-international-school-johor-bahru",
+        "school:my:invictus-international-school-spring-hills",
+        "school:my:link-international-school"
+      ],
+      "sheet_claims_ready": 0,
+      "sheet_claims_imported": 0,
+      "sheet_claims_blocked": 0,
+      "next_action": "Resume Johor Bahru with Paragon International School, REAL International School Johor Bahru, Invictus Spring Hills, and LINK International School. Retain the Invictus Horizon Hills HTTP 429 block and the Crescendo-HELP and Tenby country-name gaps for manual verification."
     }
   ]
 }

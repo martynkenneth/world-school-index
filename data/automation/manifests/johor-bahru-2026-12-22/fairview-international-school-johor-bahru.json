@@ -1,0 +1,16 @@
+{
+  "id": "my-johor-bahru-fairview-international-school-johor-bahru",
+  "status": "active",
+  "fetch_log": "data/raw/malaysia/fairview-international-school-johor-bahru/2026-12-22.fetch.json",
+  "output": "data/schools/malaysia/fairview-international-school-johor-bahru.json",
+  "claims": [
+    {"path":"contact.website","value":"https://fairview.edu.my/our-campuses/location-johor-bahru/"},
+    {"path":"name","value":"Fairview International School Johor Bahru","source_url":"https://fairview.edu.my/our-campuses/location-johor-bahru/","retrieved_date":"2026-12-22","evidence":"Fairview International School Johor Bahru"},
+    {"path":"location.country","value":"Malaysia","source_url":"https://fairview.edu.my/our-campuses/location-johor-bahru/","retrieved_date":"2026-12-22","evidence":"Mukim Tebrau, 81100 Johor Bahru. Malaysia."},
+    {"path":"location.city","value":"Johor Bahru","source_url":"https://fairview.edu.my/our-campuses/location-johor-bahru/","retrieved_date":"2026-12-22","evidence":"Welcome to Fairview Johor Bahru"},
+    {"path":"location.address","value":"Lot PTD 168450, Jalan Dato’ Onn Utama, Bandar Dato’ Onn, Mukim Tebrau, 81100 Johor Bahru. Malaysia.","source_url":"https://fairview.edu.my/our-campuses/location-johor-bahru/","retrieved_date":"2026-12-22","evidence":"Lot PTD 168450, Jalan Dato’ Onn Utama, Bandar Dato’ Onn, Mukim Tebrau, 81100 Johor Bahru. Malaysia."},
+    {"path":"founded","value":2008,"source_url":"https://fairview.edu.my/our-campuses/location-johor-bahru/","retrieved_date":"2026-12-22","evidence":"officially opened on 14 January 2008"},
+    {"path":"curricula[0]","value":"IB Primary Years Programme","source_url":"https://fairview.edu.my/our-campuses/location-johor-bahru/","retrieved_date":"2026-12-22","evidence":"IB Primary Years Programme and Middle Years Programme"},
+    {"path":"curricula[1]","value":"Middle Years Programme","source_url":"https://fairview.edu.my/our-campuses/location-johor-bahru/","retrieved_date":"2026-12-22","evidence":"IB Primary Years Programme and Middle Years Programme"}
+  ]
+}

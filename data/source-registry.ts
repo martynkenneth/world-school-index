@@ -108,4 +108,13 @@ export const globalSourceRegistry: DiscoverySource[] = [
     useFor: ["candidate discovery", "campus location screening"],
     reviewCadenceDays: 90,
   },
+  {
+    id: "educity-iskandar-institutions",
+    name: "EduCity Iskandar institutions directory",
+    url: "https://www.educity.com.my/",
+    authority: "government",
+    geographicScope: "Iskandar Puteri, Johor, Malaysia",
+    useFor: ["candidate discovery", "campus location screening"],
+    reviewCadenceDays: 90,
+  },
 ];

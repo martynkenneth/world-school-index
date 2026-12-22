@@ -1,0 +1,20 @@
+{
+  "id": "my-johor-bahru-tenby-schools-setia-eco-gardens",
+  "status": "active",
+  "fetch_log": "data/raw/malaysia/tenby-schools-setia-eco-gardens/2026-12-22.fetch.json",
+  "output": "data/schools/malaysia/tenby-schools-setia-eco-gardens.json",
+  "claims": [
+    {"path":"contact.website","value":"https://www.tenby.edu.my/setia-eco-gardens"},
+    {"path":"name","value":"Tenby Schools Setia Eco Gardens","source_url":"https://www.tenby.edu.my/setia-eco-gardens/contact-us","retrieved_date":"2026-12-22","evidence":"Tenby Schools Setia Eco Gardens"},
+    {"path":"location.country","value":"MY","source_url":"https://www.tenby.edu.my/setia-eco-gardens/contact-us","retrieved_date":"2026-12-22","evidence":"Pekan Nanas, Johor, MY"},
+    {"path":"location.city","value":"Pekan Nanas","source_url":"https://www.tenby.edu.my/setia-eco-gardens/contact-us","retrieved_date":"2026-12-22","evidence":"Pekan Nanas, Johor, MY"},
+    {"path":"location.address","value":"7, Laman Setia Utama, Setia Eco Gardens Pekan Nanas, Johor, MY","source_url":"https://www.tenby.edu.my/setia-eco-gardens/contact-us","retrieved_date":"2026-12-22","evidence":"7, Laman Setia Utama, Setia Eco Gardens Pekan Nanas, Johor, MY"},
+    {"path":"curricula[0]","value":"British International School","source_url":"https://www.tenby.edu.my/setia-eco-gardens","retrieved_date":"2026-12-22","evidence":"British International School"},
+    {"path":"curricula[1]","value":"IGCSE","source_url":"https://www.tenby.edu.my/setia-eco-gardens","retrieved_date":"2026-12-22","evidence":"Students achieve excellent results in IGCSE"},
+    {"path":"age_range.min","value":3,"source_url":"https://www.tenby.edu.my/setia-eco-gardens","retrieved_date":"2026-12-22","evidence":"Students aged 3-18"},
+    {"path":"age_range.max","value":18,"source_url":"https://www.tenby.edu.my/setia-eco-gardens","retrieved_date":"2026-12-22","evidence":"Students aged 3-18"},
+    {"path":"fees.academic_year","value":"2027","source_url":"https://www.tenby.edu.my/setia-eco-gardens/admissions/tuition-fees","retrieved_date":"2026-12-22","evidence":"2027 Academic Year"},
+    {"path":"fees.by_year_group[0].label","value":"Nursery","source_url":"https://www.tenby.edu.my/setia-eco-gardens/admissions/tuition-fees","retrieved_date":"2026-12-22","evidence":"Nursery 4 6,750 3,375"},
+    {"path":"fees.by_year_group[0].tuition","value":"6,750","source_url":"https://www.tenby.edu.my/setia-eco-gardens/admissions/tuition-fees","retrieved_date":"2026-12-22","evidence":"Nursery 4 6,750 3,375"}
+  ]
+}

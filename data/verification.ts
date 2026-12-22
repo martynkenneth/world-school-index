@@ -111,6 +111,15 @@ import fairviewInternationalSchoolPenang from "./schools/malaysia/fairview-inter
 import alMashoorIdrissiInternationalSchool from "./schools/malaysia/al-mashoor-idrissi-international-school.json";
 import pelitaInternationalSchool from "./schools/malaysia/pelita-international-school.json";
 import wesleyMethodistSchoolPenangInternational from "./schools/malaysia/wesley-methodist-school-penang-international.json";
+import austinHeightsInternationalSchool from "./schools/malaysia/austin-heights-international-school.json";
+import crescendoHelpInternationalSchool from "./schools/malaysia/crescendo-help-international-school.json";
+import fairviewInternationalSchoolJohorBahru from "./schools/malaysia/fairview-international-school-johor-bahru.json";
+import idrissiInternationalSchoolJohorBahru from "./schools/malaysia/idrissi-international-school-johor-bahru.json";
+import marlboroughCollegeMalaysia from "./schools/malaysia/marlborough-college-malaysia.json";
+import rafflesAmericanSchool from "./schools/malaysia/raffles-american-school.json";
+import stellarInternationalSchool from "./schools/malaysia/stellar-international-school.json";
+import sunwayInternationalSchoolIskandarPuteri from "./schools/malaysia/sunway-international-school-iskandar-puteri.json";
+import tenbySchoolsSetiaEcoGardens from "./schools/malaysia/tenby-schools-setia-eco-gardens.json";
 
 type ProvenanceEntry = {
   conflict: boolean;
@@ -257,6 +266,15 @@ const strictRecords: Record<string, StrictSchoolRecord> = {
   "al-mashoor-idrissi-international-school": alMashoorIdrissiInternationalSchool as StrictSchoolRecord,
   "pelita-international-school": pelitaInternationalSchool as StrictSchoolRecord,
   "wesley-methodist-school-penang-international": wesleyMethodistSchoolPenangInternational as StrictSchoolRecord,
+  "austin-heights-international-school": austinHeightsInternationalSchool as StrictSchoolRecord,
+  "crescendo-help-international-school": crescendoHelpInternationalSchool as StrictSchoolRecord,
+  "fairview-international-school-johor-bahru": fairviewInternationalSchoolJohorBahru as StrictSchoolRecord,
+  "idrissi-international-school-johor-bahru": idrissiInternationalSchoolJohorBahru as StrictSchoolRecord,
+  "marlborough-college-malaysia": marlboroughCollegeMalaysia as StrictSchoolRecord,
+  "raffles-american-school": rafflesAmericanSchool as StrictSchoolRecord,
+  "stellar-international-school": stellarInternationalSchool as StrictSchoolRecord,
+  "sunway-international-school-iskandar-puteri": sunwayInternationalSchoolIskandarPuteri as StrictSchoolRecord,
+  "tenby-schools-setia-eco-gardens": tenbySchoolsSetiaEcoGardens as StrictSchoolRecord,
 };
 
 export function getStrictRecord(slug: string) {

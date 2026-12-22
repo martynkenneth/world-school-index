@@ -1,0 +1,14 @@
+{
+  "id": "my-johor-bahru-austin-heights-international-school",
+  "status": "active",
+  "fetch_log": "data/raw/malaysia/austin-heights-international-school/2026-12-22.fetch.json",
+  "output": "data/schools/malaysia/austin-heights-international-school.json",
+  "claims": [
+    {"path":"contact.website","value":"https://www.austinheights.edu.my/en/"},
+    {"path":"name","value":"Austin Heights International School","source_url":"https://www.austinheights.edu.my/en/","retrieved_date":"2026-12-22","evidence":"Austin Heights International School"},
+    {"path":"location.country","value":"Malaysia","source_url":"https://www.austinheights.edu.my/en/","retrieved_date":"2026-12-22","evidence":"81100 Johor Bahru, Malaysia."},
+    {"path":"location.city","value":"Johor Bahru","source_url":"https://www.austinheights.edu.my/en/","retrieved_date":"2026-12-22","evidence":"81100 Johor Bahru, Malaysia."},
+    {"path":"location.address","value":"No.2, Jalan Austin Heights 3/1, Taman Mount Austin, 81100 Johor Bahru, Malaysia.","source_url":"https://www.austinheights.edu.my/en/","retrieved_date":"2026-12-22","evidence":"No.2, Jalan Austin Heights 3/1, Taman Mount Austin, 81100 Johor Bahru, Malaysia."},
+    {"path":"curricula[0]","value":"Cambridge IGCSE","source_url":"https://www.austinheights.edu.my/en/","retrieved_date":"2026-12-22","evidence":"Cambridge IGCSE examinations"}
+  ]
+}

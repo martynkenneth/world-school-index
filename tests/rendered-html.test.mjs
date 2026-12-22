@@ -409,35 +409,41 @@ test("renders the nine new Singapore provisional profiles without indexing them"
   }
 });
 
-test("exports and renders the completed Kuala Lumpur and Penang collections without indexing thin records", async () => {
+test("exports and renders the Malaysia city collections without indexing thin records", async () => {
   const dataExport = JSON.parse(await readFile(
     new URL("../public/data/malaysia-schools.json", import.meta.url),
     "utf8",
   ));
-  const [countryResponse, cityResponse, penangResponse, schoolResponse, penangSchoolResponse, pelitaResponse] = await Promise.all([
+  const [countryResponse, cityResponse, penangResponse, johorResponse, schoolResponse, penangSchoolResponse, pelitaResponse, johorSchoolResponse] = await Promise.all([
     render("/countries/malaysia"),
     render("/cities/kuala-lumpur"),
     render("/cities/penang"),
+    render("/cities/johor-bahru"),
     render("/schools/cempaka-damansara-heights"),
     render("/schools/straits-international-school-penang"),
     render("/schools/pelita-international-school"),
+    render("/schools/marlborough-college-malaysia"),
   ]);
   assert.equal(dataExport.schemaVersion, "2.0");
-  assert.equal(dataExport.recordCount, 23);
-  assert.equal(dataExport.entities.schools.length, 23);
+  assert.equal(dataExport.recordCount, 30);
+  assert.equal(dataExport.entities.schools.length, 30);
   assert.equal(countryResponse.status, 200);
   assert.equal(cityResponse.status, 200);
   assert.equal(penangResponse.status, 200);
+  assert.equal(johorResponse.status, 200);
   assert.equal(schoolResponse.status, 200);
   assert.equal(penangSchoolResponse.status, 200);
   assert.equal(pelitaResponse.status, 200);
+  assert.equal(johorSchoolResponse.status, 200);
   const countryHtml = await countryResponse.text();
   const schoolHtml = await schoolResponse.text();
   const penangHtml = await penangResponse.text();
+  const johorHtml = await johorResponse.text();
   const penangSchoolHtml = await penangSchoolResponse.text();
   const pelitaHtml = await pelitaResponse.text();
+  const johorSchoolHtml = await johorSchoolResponse.text();
   assert.match(countryHtml, /International Schools in Malaysia/);
-  assert.match(countryHtml, /23<\/strong><span>school profiles/);
+  assert.match(countryHtml, /30<\/strong><span>school profiles/);
   assert.match(countryHtml, /href="\/data\/malaysia-schools\.json"/);
   assert.match(schoolHtml, /Cempaka Damansara Heights/);
   assert.match(schoolHtml, /name="robots" content="noindex,\s*follow"/);
@@ -451,6 +457,11 @@ test("exports and renders the completed Kuala Lumpur and Penang collections with
   assert.match(pelitaHtml, /Tuition \(<!-- -->as published<!-- -->\)/);
   assert.match(pelitaHtml, />10,320<\/td>/);
   assert.match(pelitaHtml, /name="robots" content="noindex,\s*follow"/);
+  assert.match(johorHtml, /International Schools in Johor Bahru/);
+  assert.match(johorHtml, /7<!-- --> official-source-linked profiles/);
+  assert.match(johorSchoolHtml, /Marlborough College Malaysia/);
+  assert.match(johorSchoolHtml, /name="robots" content="noindex,\s*follow"/);
+  assert.match(johorSchoolHtml, /Official sources checked/);
 });
 
 test("surfaces the source-backed Bangkok fee answer on the existing city hub", async () => {
