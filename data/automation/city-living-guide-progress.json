@@ -148,6 +148,14 @@
       "completed_articles": [],
       "unresolved_questions": [],
       "next_recommended_topic": "living-in-the-city-orientation"
+    },
+    {
+      "country": "Malaysia",
+      "city": "Johor Bahru",
+      "city_slug": "johor-bahru",
+      "completed_articles": [],
+      "unresolved_questions": [],
+      "next_recommended_topic": "living-in-the-city-orientation"
     }
   ]
 }

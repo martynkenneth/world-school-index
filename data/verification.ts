@@ -120,6 +120,9 @@ import rafflesAmericanSchool from "./schools/malaysia/raffles-american-school.js
 import stellarInternationalSchool from "./schools/malaysia/stellar-international-school.json";
 import sunwayInternationalSchoolIskandarPuteri from "./schools/malaysia/sunway-international-school-iskandar-puteri.json";
 import tenbySchoolsSetiaEcoGardens from "./schools/malaysia/tenby-schools-setia-eco-gardens.json";
+import paragonInternationalSchool from "./schools/malaysia/paragon-international-school.json";
+import realInternationalSchoolJohorBahru from "./schools/malaysia/real-international-school-johor-bahru.json";
+import linkInternationalSchool from "./schools/malaysia/link-international-school.json";
 
 type ProvenanceEntry = {
   conflict: boolean;
@@ -275,6 +278,9 @@ const strictRecords: Record<string, StrictSchoolRecord> = {
   "stellar-international-school": stellarInternationalSchool as StrictSchoolRecord,
   "sunway-international-school-iskandar-puteri": sunwayInternationalSchoolIskandarPuteri as StrictSchoolRecord,
   "tenby-schools-setia-eco-gardens": tenbySchoolsSetiaEcoGardens as StrictSchoolRecord,
+  "paragon-international-school": paragonInternationalSchool as StrictSchoolRecord,
+  "real-international-school-johor-bahru": realInternationalSchoolJohorBahru as StrictSchoolRecord,
+  "link-international-school": linkInternationalSchool as StrictSchoolRecord,
 };
 
 export function getStrictRecord(slug: string) {

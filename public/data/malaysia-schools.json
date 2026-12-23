@@ -1,8 +1,8 @@
 {
   "schemaVersion": "2.0",
-  "generatedOn": "2026-12-22",
+  "generatedOn": "2026-12-23",
   "country": "Malaysia",
-  "recordCount": 30,
+  "recordCount": 33,
   "coverage": {
     "name": "Malaysia",
     "slug": "malaysia",
@@ -10,7 +10,7 @@
     "region": "Southeast Asia",
     "stage": "published",
     "stageLabel": "Published · expanding",
-    "nextStep": "Complete the four pending Greater Johor Bahru candidates and retain the recorded country-evidence and access gaps.",
+    "nextStep": "Start the Ipoh candidate inventory and retain the recorded Malaysia access and country-evidence gaps.",
     "wave": 2
   },
   "entities": {
@@ -281,6 +281,33 @@
         "canonicalName": "Austin Heights International School",
         "shortName": "Austin Heights International School",
         "slug": "austin-heights-international-school",
+        "countryCode": "MY",
+        "status": "operating",
+        "ownership": "Not published by the school"
+      },
+      {
+        "id": "school:my:paragon-international-school",
+        "canonicalName": "Paragon Private & International School",
+        "shortName": "Paragon International School",
+        "slug": "paragon-international-school",
+        "countryCode": "MY",
+        "status": "operating",
+        "ownership": "Not published by the school"
+      },
+      {
+        "id": "school:my:real-international-school-johor-bahru",
+        "canonicalName": "REAL International School Johor Bahru",
+        "shortName": "REAL Johor Bahru",
+        "slug": "real-international-school-johor-bahru",
+        "countryCode": "MY",
+        "status": "operating",
+        "ownership": "Not published by the school"
+      },
+      {
+        "id": "school:my:link-international-school",
+        "canonicalName": "LINK International School",
+        "shortName": "LINK International School",
+        "slug": "link-international-school",
         "countryCode": "MY",
         "status": "operating",
         "ownership": "Not published by the school"
@@ -585,6 +612,36 @@
         "city": "Johor Bahru",
         "citySlug": "johor-bahru",
         "region": "Johor Bahru · Mount Austin",
+        "campusType": "unknown"
+      },
+      {
+        "id": "campus:my:paragon-international-school:main",
+        "schoolId": "school:my:paragon-international-school",
+        "name": "Paragon International School main campus",
+        "countryCode": "MY",
+        "city": "Johor Bahru",
+        "citySlug": "johor-bahru",
+        "region": "Greater Johor Bahru · Plentong",
+        "campusType": "unknown"
+      },
+      {
+        "id": "campus:my:real-international-school-johor-bahru:main",
+        "schoolId": "school:my:real-international-school-johor-bahru",
+        "name": "REAL Johor Bahru main campus",
+        "countryCode": "MY",
+        "city": "Johor Bahru",
+        "citySlug": "johor-bahru",
+        "region": "Greater Johor Bahru · Masai",
+        "campusType": "unknown"
+      },
+      {
+        "id": "campus:my:link-international-school:main",
+        "schoolId": "school:my:link-international-school",
+        "name": "LINK International School main campus",
+        "countryCode": "MY",
+        "city": "Johor Bahru",
+        "citySlug": "johor-bahru",
+        "region": "Greater Johor Bahru · Iskandar Puteri",
         "campusType": "unknown"
       }
     ],
@@ -924,6 +981,48 @@
         "campusId": "campus:my:austin-heights-international-school:main",
         "programme": "Cambridge IGCSE",
         "sourceId": "source:my:austin-heights-international-school:official"
+      },
+      {
+        "id": "programme:my:paragon-international-school:1",
+        "schoolId": "school:my:paragon-international-school",
+        "campusId": "campus:my:paragon-international-school:main",
+        "programme": "Cambridge",
+        "sourceId": "source:my:paragon-international-school:official"
+      },
+      {
+        "id": "programme:my:paragon-international-school:2",
+        "schoolId": "school:my:paragon-international-school",
+        "campusId": "campus:my:paragon-international-school:main",
+        "programme": "IGCSE",
+        "sourceId": "source:my:paragon-international-school:official"
+      },
+      {
+        "id": "programme:my:real-international-school-johor-bahru:1",
+        "schoolId": "school:my:real-international-school-johor-bahru",
+        "campusId": "campus:my:real-international-school-johor-bahru:main",
+        "programme": "Cambridge",
+        "sourceId": "source:my:real-international-school-johor-bahru:official"
+      },
+      {
+        "id": "programme:my:real-international-school-johor-bahru:2",
+        "schoolId": "school:my:real-international-school-johor-bahru",
+        "campusId": "campus:my:real-international-school-johor-bahru:main",
+        "programme": "IGCSE",
+        "sourceId": "source:my:real-international-school-johor-bahru:official"
+      },
+      {
+        "id": "programme:my:link-international-school:1",
+        "schoolId": "school:my:link-international-school",
+        "campusId": "campus:my:link-international-school:main",
+        "programme": "Cambridge",
+        "sourceId": "source:my:link-international-school:official"
+      },
+      {
+        "id": "programme:my:link-international-school:2",
+        "schoolId": "school:my:link-international-school",
+        "campusId": "campus:my:link-international-school:main",
+        "programme": "IGCSE",
+        "sourceId": "source:my:link-international-school:official"
       }
     ],
     "accreditations": [
@@ -974,6 +1073,13 @@
         "schoolId": "school:my:idrissi-international-school-johor-bahru",
         "accreditation": "Ministry of Education Malaysia",
         "sourceId": "source:my:idrissi-international-school-johor-bahru:official",
+        "status": "recorded"
+      },
+      {
+        "id": "accreditation:my:real-international-school-johor-bahru:1",
+        "schoolId": "school:my:real-international-school-johor-bahru",
+        "accreditation": "Cambridge Assessment International Education",
+        "sourceId": "source:my:real-international-school-johor-bahru:official",
         "status": "recorded"
       }
     ],
@@ -1427,6 +1533,51 @@
           "age-range",
           "language"
         ]
+      },
+      {
+        "id": "source:my:paragon-international-school:official",
+        "schoolId": "school:my:paragon-international-school",
+        "type": "official-school",
+        "publisher": "Paragon Private & International School",
+        "url": "https://paragon.edu.my/international-secondary-school/",
+        "observedOn": "2026-12-23",
+        "supports": [
+          "identity",
+          "location",
+          "curriculum",
+          "age-range",
+          "language"
+        ]
+      },
+      {
+        "id": "source:my:real-international-school-johor-bahru:official",
+        "schoolId": "school:my:real-international-school-johor-bahru",
+        "type": "official-school",
+        "publisher": "REAL International School Johor Bahru",
+        "url": "https://realschools.edu.my/johor-bahru-campus/fees-structure-jb/",
+        "observedOn": "2026-12-23",
+        "supports": [
+          "identity",
+          "location",
+          "curriculum",
+          "age-range",
+          "language"
+        ]
+      },
+      {
+        "id": "source:my:link-international-school:official",
+        "schoolId": "school:my:link-international-school",
+        "type": "official-school",
+        "publisher": "LINK International School",
+        "url": "https://link.edu.my/contact-us",
+        "observedOn": "2026-12-23",
+        "supports": [
+          "identity",
+          "location",
+          "curriculum",
+          "age-range",
+          "language"
+        ]
       }
     ],
     "verifications": [
@@ -1698,6 +1849,33 @@
         "verifiedOn": "2026-12-22",
         "sourceIds": [
           "source:my:austin-heights-international-school:official"
+        ]
+      },
+      {
+        "id": "verification:my:paragon-international-school:2026-12-23",
+        "schoolId": "school:my:paragon-international-school",
+        "level": "core",
+        "verifiedOn": "2026-12-23",
+        "sourceIds": [
+          "source:my:paragon-international-school:official"
+        ]
+      },
+      {
+        "id": "verification:my:real-international-school-johor-bahru:2026-12-23",
+        "schoolId": "school:my:real-international-school-johor-bahru",
+        "level": "core",
+        "verifiedOn": "2026-12-23",
+        "sourceIds": [
+          "source:my:real-international-school-johor-bahru:official"
+        ]
+      },
+      {
+        "id": "verification:my:link-international-school:2026-12-23",
+        "schoolId": "school:my:link-international-school",
+        "level": "core",
+        "verifiedOn": "2026-12-23",
+        "sourceIds": [
+          "source:my:link-international-school:official"
         ]
       }
     ]
@@ -2423,6 +2601,80 @@
       "website": "https://www.austinheights.edu.my/en/",
       "sourceUrl": "https://www.austinheights.edu.my/en/",
       "verifiedOn": "2026-12-22",
+      "indexable": false
+    },
+    {
+      "name": "Paragon Private & International School",
+      "shortName": "Paragon International School",
+      "slug": "paragon-international-school",
+      "country": "Malaysia",
+      "countrySlug": "malaysia",
+      "countryCode": "MY",
+      "city": "Johor Bahru",
+      "citySlug": "johor-bahru",
+      "region": "Greater Johor Bahru · Plentong",
+      "curricula": [
+        "Cambridge",
+        "IGCSE"
+      ],
+      "ageRange": "Not published by the school",
+      "language": "English",
+      "schoolType": "Not published by the school",
+      "ownership": "Not published by the school",
+      "accreditation": [],
+      "website": "https://paragon.edu.my/",
+      "sourceUrl": "https://paragon.edu.my/international-secondary-school/",
+      "verifiedOn": "2026-12-23",
+      "indexable": false
+    },
+    {
+      "name": "REAL International School Johor Bahru",
+      "shortName": "REAL Johor Bahru",
+      "slug": "real-international-school-johor-bahru",
+      "country": "Malaysia",
+      "countrySlug": "malaysia",
+      "countryCode": "MY",
+      "city": "Johor Bahru",
+      "citySlug": "johor-bahru",
+      "region": "Greater Johor Bahru · Masai",
+      "curricula": [
+        "Cambridge",
+        "IGCSE"
+      ],
+      "ageRange": "5–16",
+      "language": "Not published by the school",
+      "schoolType": "Not published by the school",
+      "ownership": "Not published by the school",
+      "accreditation": [
+        "Cambridge Assessment International Education"
+      ],
+      "website": "https://realschools.edu.my/johor-bahru-campus/international-school-johor-bahru/",
+      "sourceUrl": "https://realschools.edu.my/johor-bahru-campus/fees-structure-jb/",
+      "verifiedOn": "2026-12-23",
+      "indexable": true
+    },
+    {
+      "name": "LINK International School",
+      "shortName": "LINK International School",
+      "slug": "link-international-school",
+      "country": "Malaysia",
+      "countrySlug": "malaysia",
+      "countryCode": "MY",
+      "city": "Johor Bahru",
+      "citySlug": "johor-bahru",
+      "region": "Greater Johor Bahru · Iskandar Puteri",
+      "curricula": [
+        "Cambridge",
+        "IGCSE"
+      ],
+      "ageRange": "Not published by the school",
+      "language": "Not published by the school",
+      "schoolType": "Not published by the school",
+      "ownership": "Not published by the school",
+      "accreditation": [],
+      "website": "https://link.edu.my/",
+      "sourceUrl": "https://link.edu.my/contact-us",
+      "verifiedOn": "2026-12-23",
       "indexable": false
     }
   ]

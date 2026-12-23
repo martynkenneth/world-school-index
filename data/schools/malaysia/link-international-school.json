@@ -1,0 +1,164 @@
+{
+  "id": "my-johor-bahru-link-international-school",
+  "name": "LINK International School",
+  "former_names": [],
+  "status": "active",
+  "location": {
+    "country": "Malaysia",
+    "city": "Iskandar Puteri",
+    "district": null,
+    "address": "Block C & D, Educity Complex 2, Persiaran Canselor 1, 79200 Iskandar Puteri, Johor, Malaysia.",
+    "lat": null,
+    "lng": null
+  },
+  "founded": null,
+  "school_type": null,
+  "curricula": [
+    "Cambridge",
+    "IGCSE"
+  ],
+  "age_range": {
+    "min": null,
+    "max": null
+  },
+  "year_groups": [],
+  "accreditations": [],
+  "fees": {
+    "published": true,
+    "currency": null,
+    "academic_year": null,
+    "fee_basis": null,
+    "by_year_group": [],
+    "additional": {
+      "application": "RM 500",
+      "enrolment": "RM 1,000",
+      "capital_levy": null,
+      "bus": null,
+      "lunch": null,
+      "uniform": null
+    },
+    "sibling_discount": null,
+    "early_payment_discount": null
+  },
+  "enrolment": {
+    "nationalities_count": null,
+    "largest_nationality": null,
+    "largest_nationality_pct": null
+  },
+  "staffing": {
+    "avg_class_size": null,
+    "expat_teacher_pct": null
+  },
+  "languages": {
+    "instruction": [],
+    "offered": [],
+    "eal_provision": {
+      "offered": null,
+      "model": null,
+      "additional_cost": null
+    }
+  },
+  "outcomes": {
+    "ib_average": null,
+    "ib_year": null,
+    "igcse_a_star_a_pct": null,
+    "university_destinations": []
+  },
+  "admissions": {
+    "application_deadline": null,
+    "assessment_required": null,
+    "waitlist": null
+  },
+  "facilities": [],
+  "contact": {
+    "website": "https://link.edu.my/",
+    "admissions_url": null,
+    "phone": "+6018 666 1353",
+    "email": "enquiry@link.edu.my"
+  },
+  "provenance": {
+    "name": {
+      "source_url": "https://link.edu.my/contact-us",
+      "retrieved_date": "2026-12-23",
+      "evidence": "LINK International School",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "location.country": {
+      "source_url": "https://link.edu.my/contact-us",
+      "retrieved_date": "2026-12-23",
+      "evidence": "Block C & D, Educity Complex 2, Persiaran Canselor 1, 79200 Iskandar Puteri, Johor, Malaysia.",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "location.city": {
+      "source_url": "https://link.edu.my/contact-us",
+      "retrieved_date": "2026-12-23",
+      "evidence": "Block C & D, Educity Complex 2, Persiaran Canselor 1, 79200 Iskandar Puteri, Johor, Malaysia.",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "location.address": {
+      "source_url": "https://link.edu.my/contact-us",
+      "retrieved_date": "2026-12-23",
+      "evidence": "Block C & D, Educity Complex 2, Persiaran Canselor 1, 79200 Iskandar Puteri, Johor, Malaysia.",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "curricula[0]": {
+      "source_url": "https://link.edu.my/",
+      "retrieved_date": "2026-12-23",
+      "evidence": "Cambridge Primary Cambridge Secondary",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "curricula[1]": {
+      "source_url": "https://link.edu.my/",
+      "retrieved_date": "2026-12-23",
+      "evidence": "International General Certificate of Secondary Education (IGCSE)",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.additional.application": {
+      "source_url": "https://link.edu.my/school-fee",
+      "retrieved_date": "2026-12-23",
+      "evidence": "Application & Assessment Fee RM 500",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.additional.enrolment": {
+      "source_url": "https://link.edu.my/school-fee",
+      "retrieved_date": "2026-12-23",
+      "evidence": "Registration Fee RM 1,000",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "contact.phone": {
+      "source_url": "https://link.edu.my/contact-us",
+      "retrieved_date": "2026-12-23",
+      "evidence": "+6018 666 1353",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "contact.email": {
+      "source_url": "https://link.edu.my/contact-us",
+      "retrieved_date": "2026-12-23",
+      "evidence": "enquiry@link.edu.my",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    }
+  },
+  "completeness_score": 5,
+  "indexable": false,
+  "last_verified": "2026-12-23"
+}

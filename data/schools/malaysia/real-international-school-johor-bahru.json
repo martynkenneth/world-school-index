@@ -1,0 +1,436 @@
+{
+  "id": "my-johor-bahru-real-international-school-johor-bahru",
+  "name": "REAL International School Johor Bahru",
+  "former_names": [],
+  "status": "active",
+  "location": {
+    "country": "Malaysia",
+    "city": "Masai",
+    "district": null,
+    "address": "Lot 2361, Jalan Persiaran Sri Plentong, Bandar Baru Permas Jaya, 81750 Masai, Johor, Malaysia",
+    "lat": null,
+    "lng": null
+  },
+  "founded": null,
+  "school_type": null,
+  "curricula": [
+    "Cambridge",
+    "IGCSE"
+  ],
+  "age_range": {
+    "min": 5,
+    "max": 16
+  },
+  "year_groups": [],
+  "accreditations": [
+    {
+      "body": "Cambridge Assessment International Education",
+      "status": "accredited",
+      "granted": null,
+      "expires": null
+    }
+  ],
+  "fees": {
+    "published": true,
+    "currency": null,
+    "academic_year": "2026/2027",
+    "fee_basis": null,
+    "by_year_group": [
+      {
+        "label": "Early Years",
+        "tuition": "13,760"
+      },
+      {
+        "label": "Year 1",
+        "tuition": "22,540"
+      },
+      {
+        "label": "Year 2",
+        "tuition": "22,540"
+      },
+      {
+        "label": "Year 3",
+        "tuition": "24,270"
+      },
+      {
+        "label": "Year 4",
+        "tuition": "24,580"
+      },
+      {
+        "label": "Year 5",
+        "tuition": "24,580"
+      },
+      {
+        "label": "Year 6",
+        "tuition": "24,580"
+      },
+      {
+        "label": "Year 7",
+        "tuition": "26,110"
+      },
+      {
+        "label": "Year 8",
+        "tuition": "26,900"
+      },
+      {
+        "label": "Year 9",
+        "tuition": "27,260"
+      },
+      {
+        "label": "Year 10",
+        "tuition": "30,210"
+      },
+      {
+        "label": "Year 11",
+        "tuition": "30,210"
+      }
+    ],
+    "additional": {
+      "application": null,
+      "enrolment": null,
+      "capital_levy": null,
+      "bus": null,
+      "lunch": null,
+      "uniform": null
+    },
+    "sibling_discount": null,
+    "early_payment_discount": null
+  },
+  "enrolment": {
+    "nationalities_count": null,
+    "largest_nationality": null,
+    "largest_nationality_pct": null
+  },
+  "staffing": {
+    "avg_class_size": null,
+    "expat_teacher_pct": null
+  },
+  "languages": {
+    "instruction": [],
+    "offered": [],
+    "eal_provision": {
+      "offered": null,
+      "model": null,
+      "additional_cost": null
+    }
+  },
+  "outcomes": {
+    "ib_average": null,
+    "ib_year": null,
+    "igcse_a_star_a_pct": null,
+    "university_destinations": []
+  },
+  "admissions": {
+    "application_deadline": null,
+    "assessment_required": null,
+    "waitlist": null
+  },
+  "facilities": [],
+  "contact": {
+    "website": "https://realschools.edu.my/johor-bahru-campus/international-school-johor-bahru/",
+    "admissions_url": null,
+    "phone": "+607 386 4468",
+    "email": "enquiry_jb@real.edu.my"
+  },
+  "provenance": {
+    "name": {
+      "source_url": "https://realschools.edu.my/johor-bahru-campus/international-school-johor-bahru/",
+      "retrieved_date": "2026-12-23",
+      "evidence": "REAL International School Johor Bahru",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "location.country": {
+      "source_url": "https://realschools.edu.my/johor-bahru-campus/international-school-johor-bahru/",
+      "retrieved_date": "2026-12-23",
+      "evidence": "Lot 2361, Jalan Persiaran Sri Plentong, Bandar Baru Permas Jaya, 81750 Masai, Johor, Malaysia",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "location.city": {
+      "source_url": "https://realschools.edu.my/johor-bahru-campus/international-school-johor-bahru/",
+      "retrieved_date": "2026-12-23",
+      "evidence": "Lot 2361, Jalan Persiaran Sri Plentong, Bandar Baru Permas Jaya, 81750 Masai, Johor, Malaysia",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "location.address": {
+      "source_url": "https://realschools.edu.my/johor-bahru-campus/international-school-johor-bahru/",
+      "retrieved_date": "2026-12-23",
+      "evidence": "Lot 2361, Jalan Persiaran Sri Plentong, Bandar Baru Permas Jaya, 81750 Masai, Johor, Malaysia",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "curricula[0]": {
+      "source_url": "https://realschools.edu.my/johor-bahru-campus/international-school-johor-bahru/",
+      "retrieved_date": "2026-12-23",
+      "evidence": "REAL International School Johor Bahru offers the globally recognised Cambridge curriculum",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "curricula[1]": {
+      "source_url": "https://realschools.edu.my/johor-bahru-campus/international-school-johor-bahru/",
+      "retrieved_date": "2026-12-23",
+      "evidence": "leading to the International General Certificate of Secondary Education (IGCSE).",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "age_range.min": {
+      "source_url": "https://realschools.edu.my/johor-bahru-campus/international-school-johor-bahru/",
+      "retrieved_date": "2026-12-23",
+      "evidence": "Students are typically around 5 to 16 years old",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "age_range.max": {
+      "source_url": "https://realschools.edu.my/johor-bahru-campus/international-school-johor-bahru/",
+      "retrieved_date": "2026-12-23",
+      "evidence": "Students are typically around 5 to 16 years old",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "accreditations[0].body": {
+      "source_url": "https://realschools.edu.my/johor-bahru-campus/fees-structure-jb/",
+      "retrieved_date": "2026-12-23",
+      "evidence": "accredited by Cambridge Assessment International Education (CAIE)",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "accreditations[0].status": {
+      "source_url": "https://realschools.edu.my/johor-bahru-campus/fees-structure-jb/",
+      "retrieved_date": "2026-12-23",
+      "evidence": "accredited by Cambridge Assessment International Education (CAIE)",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.academic_year": {
+      "source_url": "https://realschools.edu.my/johor-bahru-campus/fees-structure-jb/",
+      "retrieved_date": "2026-12-23",
+      "evidence": "International School Fee Structure 2026/2027",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[0].label": {
+      "source_url": "https://realschools.edu.my/johor-bahru-campus/fees-structure-jb/",
+      "retrieved_date": "2026-12-23",
+      "evidence": "Early Years Academic Level Term 1 Term 2 Term 3 Annual Tuition Fee",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[0].tuition": {
+      "source_url": "https://realschools.edu.my/johor-bahru-campus/fees-structure-jb/",
+      "retrieved_date": "2026-12-23",
+      "evidence": "RM 5,504 4,128 4,128 13,760",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[1].label": {
+      "source_url": "https://realschools.edu.my/johor-bahru-campus/fees-structure-jb/",
+      "retrieved_date": "2026-12-23",
+      "evidence": "Year 1 (RM) 9,016 6,762 6,762 22,540",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[1].tuition": {
+      "source_url": "https://realschools.edu.my/johor-bahru-campus/fees-structure-jb/",
+      "retrieved_date": "2026-12-23",
+      "evidence": "Year 1 (RM) 9,016 6,762 6,762 22,540",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[2].label": {
+      "source_url": "https://realschools.edu.my/johor-bahru-campus/fees-structure-jb/",
+      "retrieved_date": "2026-12-23",
+      "evidence": "Year 2 (RM) 9,016 6,762 6,762 22,540",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[2].tuition": {
+      "source_url": "https://realschools.edu.my/johor-bahru-campus/fees-structure-jb/",
+      "retrieved_date": "2026-12-23",
+      "evidence": "Year 2 (RM) 9,016 6,762 6,762 22,540",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[3].label": {
+      "source_url": "https://realschools.edu.my/johor-bahru-campus/fees-structure-jb/",
+      "retrieved_date": "2026-12-23",
+      "evidence": "Year 3 (RM) 9,708 7,281 7,281 24,270",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[3].tuition": {
+      "source_url": "https://realschools.edu.my/johor-bahru-campus/fees-structure-jb/",
+      "retrieved_date": "2026-12-23",
+      "evidence": "Year 3 (RM) 9,708 7,281 7,281 24,270",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[4].label": {
+      "source_url": "https://realschools.edu.my/johor-bahru-campus/fees-structure-jb/",
+      "retrieved_date": "2026-12-23",
+      "evidence": "Year 4 (RM) 9,832 7,374 7,374 24,580",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[4].tuition": {
+      "source_url": "https://realschools.edu.my/johor-bahru-campus/fees-structure-jb/",
+      "retrieved_date": "2026-12-23",
+      "evidence": "Year 4 (RM) 9,832 7,374 7,374 24,580",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[5].label": {
+      "source_url": "https://realschools.edu.my/johor-bahru-campus/fees-structure-jb/",
+      "retrieved_date": "2026-12-23",
+      "evidence": "Year 5 (RM) 9,832 7,374 7,374 24,580",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[5].tuition": {
+      "source_url": "https://realschools.edu.my/johor-bahru-campus/fees-structure-jb/",
+      "retrieved_date": "2026-12-23",
+      "evidence": "Year 5 (RM) 9,832 7,374 7,374 24,580",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[6].label": {
+      "source_url": "https://realschools.edu.my/johor-bahru-campus/fees-structure-jb/",
+      "retrieved_date": "2026-12-23",
+      "evidence": "Year 6 (RM) 9,832 7,374 7,374 24,580",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[6].tuition": {
+      "source_url": "https://realschools.edu.my/johor-bahru-campus/fees-structure-jb/",
+      "retrieved_date": "2026-12-23",
+      "evidence": "Year 6 (RM) 9,832 7,374 7,374 24,580",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[7].label": {
+      "source_url": "https://realschools.edu.my/johor-bahru-campus/fees-structure-jb/",
+      "retrieved_date": "2026-12-23",
+      "evidence": "Year 7 (RM) 10,444 7,833 7,833 26,110",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[7].tuition": {
+      "source_url": "https://realschools.edu.my/johor-bahru-campus/fees-structure-jb/",
+      "retrieved_date": "2026-12-23",
+      "evidence": "Year 7 (RM) 10,444 7,833 7,833 26,110",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[8].label": {
+      "source_url": "https://realschools.edu.my/johor-bahru-campus/fees-structure-jb/",
+      "retrieved_date": "2026-12-23",
+      "evidence": "Year 8 (RM) 10,760 8,070 8,070 26,900",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[8].tuition": {
+      "source_url": "https://realschools.edu.my/johor-bahru-campus/fees-structure-jb/",
+      "retrieved_date": "2026-12-23",
+      "evidence": "Year 8 (RM) 10,760 8,070 8,070 26,900",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[9].label": {
+      "source_url": "https://realschools.edu.my/johor-bahru-campus/fees-structure-jb/",
+      "retrieved_date": "2026-12-23",
+      "evidence": "Year 9 (RM) 10,904 8,178 8,178 27,260",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[9].tuition": {
+      "source_url": "https://realschools.edu.my/johor-bahru-campus/fees-structure-jb/",
+      "retrieved_date": "2026-12-23",
+      "evidence": "Year 9 (RM) 10,904 8,178 8,178 27,260",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[10].label": {
+      "source_url": "https://realschools.edu.my/johor-bahru-campus/fees-structure-jb/",
+      "retrieved_date": "2026-12-23",
+      "evidence": "Year 10 (RM) 12,084 9,063 9,063 30,210",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[10].tuition": {
+      "source_url": "https://realschools.edu.my/johor-bahru-campus/fees-structure-jb/",
+      "retrieved_date": "2026-12-23",
+      "evidence": "Year 10 (RM) 12,084 9,063 9,063 30,210",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[11].label": {
+      "source_url": "https://realschools.edu.my/johor-bahru-campus/fees-structure-jb/",
+      "retrieved_date": "2026-12-23",
+      "evidence": "Year 11 (RM) 12,084 9,063 9,063 30,210",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[11].tuition": {
+      "source_url": "https://realschools.edu.my/johor-bahru-campus/fees-structure-jb/",
+      "retrieved_date": "2026-12-23",
+      "evidence": "Year 11 (RM) 12,084 9,063 9,063 30,210",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "contact.phone": {
+      "source_url": "https://realschools.edu.my/johor-bahru-campus/international-school-johor-bahru/",
+      "retrieved_date": "2026-12-23",
+      "evidence": "Telephone +607 386 4468",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "contact.email": {
+      "source_url": "https://realschools.edu.my/johor-bahru-campus/international-school-johor-bahru/",
+      "retrieved_date": "2026-12-23",
+      "evidence": "Email enquiry_jb@real.edu.my",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    }
+  },
+  "completeness_score": 8,
+  "indexable": true,
+  "last_verified": "2026-12-23"
+}

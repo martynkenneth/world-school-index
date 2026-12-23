@@ -1,0 +1,18 @@
+{
+  "id": "my-johor-bahru-paragon-international-school",
+  "status": "active",
+  "fetch_log": "data/raw/malaysia/paragon-international-school/2026-12-23.fetch.json",
+  "output": "data/schools/malaysia/paragon-international-school.json",
+  "claims": [
+    {"path":"contact.website","value":"https://paragon.edu.my/"},
+    {"path":"name","value":"Paragon Private & International School","source_url":"https://paragon.edu.my/","retrieved_date":"2026-12-23","evidence":"Paragon Private & International School"},
+    {"path":"location.country","value":"Malaysia","source_url":"https://paragon.edu.my/contact-us/","retrieved_date":"2026-12-23","evidence":"No 3, Jalan Mutiara Utama, Taman Perindustrian Plentong, Mukim Plentong, 81750 Johor Bahru, Johor, Malaysia"},
+    {"path":"location.city","value":"Johor Bahru","source_url":"https://paragon.edu.my/contact-us/","retrieved_date":"2026-12-23","evidence":"No 3, Jalan Mutiara Utama, Taman Perindustrian Plentong, Mukim Plentong, 81750 Johor Bahru, Johor, Malaysia"},
+    {"path":"location.address","value":"No 3, Jalan Mutiara Utama, Taman Perindustrian Plentong, Mukim Plentong, 81750 Johor Bahru, Johor, Malaysia","source_url":"https://paragon.edu.my/contact-us/","retrieved_date":"2026-12-23","evidence":"No 3, Jalan Mutiara Utama, Taman Perindustrian Plentong, Mukim Plentong, 81750 Johor Bahru, Johor, Malaysia"},
+    {"path":"curricula[0]","value":"Cambridge","source_url":"https://paragon.edu.my/international-secondary-school/","retrieved_date":"2026-12-23","evidence":"Cambridge programmes instill students with skills"},
+    {"path":"curricula[1]","value":"IGCSE","source_url":"https://paragon.edu.my/international-secondary-school/","retrieved_date":"2026-12-23","evidence":"Cambridge IGCSE Examination"},
+    {"path":"languages.instruction[0]","value":"English","source_url":"https://paragon.edu.my/international-primary-school/","retrieved_date":"2026-12-23","evidence":"English is taught daily with a strong emphasis on the development of speaking, listening, reading and writing skills."},
+    {"path":"contact.phone","value":"07-361 9696","source_url":"https://paragon.edu.my/contact-us/","retrieved_date":"2026-12-23","evidence":"07-361 9696"},
+    {"path":"contact.email","value":"info@paragon.edu.my","source_url":"https://paragon.edu.my/contact-us/","retrieved_date":"2026-12-23","evidence":"info@paragon.edu.my"}
+  ]
+}

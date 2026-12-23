@@ -1,0 +1,19 @@
+{
+  "id": "my-johor-bahru-link-international-school",
+  "status": "active",
+  "fetch_log": "data/raw/malaysia/link-international-school/2026-12-23.fetch.json",
+  "output": "data/schools/malaysia/link-international-school.json",
+  "claims": [
+    {"path":"contact.website","value":"https://link.edu.my/"},
+    {"path":"name","value":"LINK International School","source_url":"https://link.edu.my/contact-us","retrieved_date":"2026-12-23","evidence":"LINK International School"},
+    {"path":"location.country","value":"Malaysia","source_url":"https://link.edu.my/contact-us","retrieved_date":"2026-12-23","evidence":"Block C & D, Educity Complex 2, Persiaran Canselor 1, 79200 Iskandar Puteri, Johor, Malaysia."},
+    {"path":"location.city","value":"Iskandar Puteri","source_url":"https://link.edu.my/contact-us","retrieved_date":"2026-12-23","evidence":"Block C & D, Educity Complex 2, Persiaran Canselor 1, 79200 Iskandar Puteri, Johor, Malaysia."},
+    {"path":"location.address","value":"Block C & D, Educity Complex 2, Persiaran Canselor 1, 79200 Iskandar Puteri, Johor, Malaysia.","source_url":"https://link.edu.my/contact-us","retrieved_date":"2026-12-23","evidence":"Block C & D, Educity Complex 2, Persiaran Canselor 1, 79200 Iskandar Puteri, Johor, Malaysia."},
+    {"path":"curricula[0]","value":"Cambridge","source_url":"https://link.edu.my/","retrieved_date":"2026-12-23","evidence":"Cambridge Primary Cambridge Secondary"},
+    {"path":"curricula[1]","value":"IGCSE","source_url":"https://link.edu.my/","retrieved_date":"2026-12-23","evidence":"International General Certificate of Secondary Education (IGCSE)"},
+    {"path":"fees.additional.application","value":"RM 500","source_url":"https://link.edu.my/school-fee","retrieved_date":"2026-12-23","evidence":"Application & Assessment Fee RM 500"},
+    {"path":"fees.additional.enrolment","value":"RM 1,000","source_url":"https://link.edu.my/school-fee","retrieved_date":"2026-12-23","evidence":"Registration Fee RM 1,000"},
+    {"path":"contact.phone","value":"+6018 666 1353","source_url":"https://link.edu.my/contact-us","retrieved_date":"2026-12-23","evidence":"+6018 666 1353"},
+    {"path":"contact.email","value":"enquiry@link.edu.my","source_url":"https://link.edu.my/contact-us","retrieved_date":"2026-12-23","evidence":"enquiry@link.edu.my"}
+  ]
+}

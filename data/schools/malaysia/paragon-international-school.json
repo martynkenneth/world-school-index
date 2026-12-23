@@ -1,0 +1,158 @@
+{
+  "id": "my-johor-bahru-paragon-international-school",
+  "name": "Paragon Private & International School",
+  "former_names": [],
+  "status": "active",
+  "location": {
+    "country": "Malaysia",
+    "city": "Johor Bahru",
+    "district": null,
+    "address": "No 3, Jalan Mutiara Utama, Taman Perindustrian Plentong, Mukim Plentong, 81750 Johor Bahru, Johor, Malaysia",
+    "lat": null,
+    "lng": null
+  },
+  "founded": null,
+  "school_type": null,
+  "curricula": [
+    "Cambridge",
+    "IGCSE"
+  ],
+  "age_range": {
+    "min": null,
+    "max": null
+  },
+  "year_groups": [],
+  "accreditations": [],
+  "fees": {
+    "published": false,
+    "currency": null,
+    "academic_year": null,
+    "fee_basis": null,
+    "by_year_group": [],
+    "additional": {
+      "application": null,
+      "enrolment": null,
+      "capital_levy": null,
+      "bus": null,
+      "lunch": null,
+      "uniform": null
+    },
+    "sibling_discount": null,
+    "early_payment_discount": null
+  },
+  "enrolment": {
+    "nationalities_count": null,
+    "largest_nationality": null,
+    "largest_nationality_pct": null
+  },
+  "staffing": {
+    "avg_class_size": null,
+    "expat_teacher_pct": null
+  },
+  "languages": {
+    "instruction": [
+      "English"
+    ],
+    "offered": [],
+    "eal_provision": {
+      "offered": null,
+      "model": null,
+      "additional_cost": null
+    }
+  },
+  "outcomes": {
+    "ib_average": null,
+    "ib_year": null,
+    "igcse_a_star_a_pct": null,
+    "university_destinations": []
+  },
+  "admissions": {
+    "application_deadline": null,
+    "assessment_required": null,
+    "waitlist": null
+  },
+  "facilities": [],
+  "contact": {
+    "website": "https://paragon.edu.my/",
+    "admissions_url": null,
+    "phone": "07-361 9696",
+    "email": "info@paragon.edu.my"
+  },
+  "provenance": {
+    "name": {
+      "source_url": "https://paragon.edu.my/",
+      "retrieved_date": "2026-12-23",
+      "evidence": "Paragon Private & International School",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "location.country": {
+      "source_url": "https://paragon.edu.my/contact-us/",
+      "retrieved_date": "2026-12-23",
+      "evidence": "No 3, Jalan Mutiara Utama, Taman Perindustrian Plentong, Mukim Plentong, 81750 Johor Bahru, Johor, Malaysia",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "location.city": {
+      "source_url": "https://paragon.edu.my/contact-us/",
+      "retrieved_date": "2026-12-23",
+      "evidence": "No 3, Jalan Mutiara Utama, Taman Perindustrian Plentong, Mukim Plentong, 81750 Johor Bahru, Johor, Malaysia",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "location.address": {
+      "source_url": "https://paragon.edu.my/contact-us/",
+      "retrieved_date": "2026-12-23",
+      "evidence": "No 3, Jalan Mutiara Utama, Taman Perindustrian Plentong, Mukim Plentong, 81750 Johor Bahru, Johor, Malaysia",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "curricula[0]": {
+      "source_url": "https://paragon.edu.my/international-secondary-school/",
+      "retrieved_date": "2026-12-23",
+      "evidence": "Cambridge programmes instill students with skills",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "curricula[1]": {
+      "source_url": "https://paragon.edu.my/international-secondary-school/",
+      "retrieved_date": "2026-12-23",
+      "evidence": "Cambridge IGCSE Examination",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "languages.instruction[0]": {
+      "source_url": "https://paragon.edu.my/international-primary-school/",
+      "retrieved_date": "2026-12-23",
+      "evidence": "English is taught daily with a strong emphasis on the development of speaking, listening, reading and writing skills.",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "contact.phone": {
+      "source_url": "https://paragon.edu.my/contact-us/",
+      "retrieved_date": "2026-12-23",
+      "evidence": "07-361 9696",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "contact.email": {
+      "source_url": "https://paragon.edu.my/contact-us/",
+      "retrieved_date": "2026-12-23",
+      "evidence": "info@paragon.edu.my",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    }
+  },
+  "completeness_score": 6,
+  "indexable": false,
+  "last_verified": "2026-12-23"
+}
