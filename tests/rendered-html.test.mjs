@@ -426,8 +426,8 @@ test("exports and renders the Malaysia city collections without indexing thin re
     render("/schools/real-international-school-johor-bahru"),
   ]);
   assert.equal(dataExport.schemaVersion, "2.0");
-  assert.equal(dataExport.recordCount, 33);
-  assert.equal(dataExport.entities.schools.length, 33);
+  assert.equal(dataExport.recordCount, 39);
+  assert.equal(dataExport.entities.schools.length, 39);
   assert.equal(countryResponse.status, 200);
   assert.equal(cityResponse.status, 200);
   assert.equal(penangResponse.status, 200);
@@ -446,7 +446,7 @@ test("exports and renders the Malaysia city collections without indexing thin re
   const johorSchoolHtml = await johorSchoolResponse.text();
   const realHtml = await realResponse.text();
   assert.match(countryHtml, /International Schools in Malaysia/);
-  assert.match(countryHtml, /33<\/strong><span>school profiles/);
+  assert.match(countryHtml, /39<\/strong><span>school profiles/);
   assert.match(countryHtml, /href="\/data\/malaysia-schools\.json"/);
   assert.match(schoolHtml, /Cempaka Damansara Heights/);
   assert.match(schoolHtml, /name="robots" content="noindex,\s*follow"/);
@@ -469,6 +469,27 @@ test("exports and renders the Malaysia city collections without indexing thin re
   assert.match(realHtml, /Tuition \(<!-- -->as published<!-- -->\)/);
   assert.match(realHtml, />30,210<\/td>/);
   assert.match(realHtml, /name="robots" content="index,\s*follow"/);
+});
+
+test("publishes the Ipoh hub and applies the school index gate", async () => {
+  const [city, tenby, fairview, wesley] = await Promise.all([
+    render("/cities/ipoh"),
+    render("/schools/tenby-schools-ipoh"),
+    render("/schools/fairview-international-school-ipoh"),
+    render("/schools/wesley-methodist-school-ipoh-international"),
+  ]);
+  assert.equal(city.status, 200);
+  assert.equal(tenby.status, 200);
+  assert.equal(fairview.status, 200);
+  assert.equal(wesley.status, 404);
+  const cityHtml = await city.text();
+  const tenbyHtml = await tenby.text();
+  const fairviewHtml = await fairview.text();
+  assert.match(cityHtml, /International Schools in Ipoh/);
+  assert.match(cityHtml, /6<!-- --> official-source-linked profiles/);
+  assert.match(tenbyHtml, /name="robots" content="index,\s*follow"/);
+  assert.match(tenbyHtml, />18,633<\/td>/);
+  assert.match(fairviewHtml, /name="robots" content="noindex,\s*follow"/);
 });
 
 test("surfaces the source-backed Bangkok fee answer on the existing city hub", async () => {

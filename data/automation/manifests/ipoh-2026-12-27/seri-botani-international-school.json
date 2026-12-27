@@ -1,0 +1,20 @@
+{
+  "id": "my-ipoh-seri-botani-international-school",
+  "status": "active",
+  "fetch_log": "data/raw/malaysia/seri-botani-international-school/2026-12-25.fetch.json",
+  "output": "data/schools/malaysia/seri-botani-international-school.json",
+  "claims": [
+    {"path":"contact.website","value":"https://sbis.edu.my/"},
+    {"path":"name","value":"Seri Botani International School","source_url":"https://sbis.edu.my/contact-us/","retrieved_date":"2026-12-25","evidence":"Seri Botani International School"},
+    {"path":"location.city","value":"Ipoh","source_url":"https://sbis.edu.my/contact-us/","retrieved_date":"2026-12-25","evidence":"2, Dataran Botani 1A, Bandar Seri Botani, 31350, Ipoh, Perak, Malaysia"},
+    {"path":"location.address","value":"2, Dataran Botani 1A, Bandar Seri Botani, 31350, Ipoh, Perak, Malaysia","source_url":"https://sbis.edu.my/contact-us/","retrieved_date":"2026-12-25","evidence":"2, Dataran Botani 1A, Bandar Seri Botani, 31350, Ipoh, Perak, Malaysia"},
+    {"path":"location.country","value":"Malaysia","source_url":"https://sbis.edu.my/contact-us/","retrieved_date":"2026-12-25","evidence":"2, Dataran Botani 1A, Bandar Seri Botani, 31350, Ipoh, Perak, Malaysia"},
+    {"path":"curricula[0]","value":"Cambridge International Curriculum","source_url":"https://sbis.edu.my/","retrieved_date":"2026-12-25","evidence":"Cambridge International Curriculum"},
+    {"path":"curricula[1]","value":"IGCSE","source_url":"https://sbis.edu.my/","retrieved_date":"2026-12-25","evidence":"IGCSE"},
+    {"path":"age_range.min","value":null,"source_url":"https://sbis.edu.my/","retrieved_date":"2026-12-25","evidence":"EARLY YEARS Ages 3–5","method":"conflict","conflict":true,"candidates":[{"value":3,"source_url":"https://sbis.edu.my/","retrieved_date":"2026-12-25","evidence":"EARLY YEARS Ages 3–5"},{"value":4,"source_url":"https://sbis.edu.my/","retrieved_date":"2026-12-25","evidence":"EARLY YEARS Ages 4–6"}]},
+    {"path":"age_range.max","value":16,"source_url":"https://sbis.edu.my/","retrieved_date":"2026-12-25","evidence":"UPPER SECONDARY Ages 14–16"},
+    {"path":"founded","value":2020,"source_url":"https://sbis.edu.my/","retrieved_date":"2026-12-25","evidence":"Established in 2020"},
+    {"path":"contact.phone","value":"+605-226 2020","source_url":"https://sbis.edu.my/contact-us/","retrieved_date":"2026-12-25","evidence":"+605-226 2020"},
+    {"path":"contact.email","value":"info@sbis.edu.my","source_url":"https://sbis.edu.my/contact-us/","retrieved_date":"2026-12-25","evidence":"info@sbis.edu.my"}
+  ]
+}

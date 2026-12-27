@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-23",
+  "updated_at": "2026-12-27",
   "selection_order": [
     "Vietnam",
     "Thailand",
@@ -1381,6 +1381,196 @@
       "sheet_claims_imported": 0,
       "sheet_claims_blocked": 0,
       "next_action": "Start Ipoh, Malaysia, with a source-backed candidate inventory. Retain both Invictus HTTP 429 blocks and the Crescendo-HELP and Tenby country-name gaps for manual verification."
+    },
+    {
+      "country": "Malaysia",
+      "city": "Ipoh",
+      "city_slug": "ipoh",
+      "status": "complete",
+      "coverage_scope": "International K–12 school campuses with a published Ipoh address in Perak, including Falim, Meru Raya and Bandar Seri Botani. Excludes separate learning centres and campuses outside Ipoh. Compiled from school and operator pages, with a registration coverage gap at SMIPS.",
+      "schools_discovered": 7,
+      "schools_processed": 7,
+      "school_ids": [
+        "school:my:tenby-schools-ipoh",
+        "school:my:fairview-international-school-ipoh",
+        "school:my:imperial-international-school-ipoh",
+        "school:my:knewton-global-school-ipoh",
+        "school:my:seri-botani-international-school",
+        "school:my:rochfords-international-school-ipoh",
+        "school:my:wesley-methodist-school-ipoh-international"
+      ],
+      "school_results": [
+        {
+          "school_id": "school:my:tenby-schools-ipoh",
+          "result": "strict_indexable_profile_added_with_2026_27_term_fees",
+          "completeness_score": 8,
+          "indexable": true,
+          "unresolved_fields": [
+            "languages.instruction",
+            "fees.currency"
+          ]
+        },
+        {
+          "school_id": "school:my:fairview-international-school-ipoh",
+          "result": "strict_provisional_profile_added",
+          "completeness_score": 6,
+          "indexable": false,
+          "unresolved_fields": [
+            "age_range",
+            "fees.by_year_group",
+            "languages.instruction"
+          ]
+        },
+        {
+          "school_id": "school:my:imperial-international-school-ipoh",
+          "result": "strict_provisional_profile_added",
+          "completeness_score": 5,
+          "indexable": false,
+          "unresolved_fields": [
+            "age_range",
+            "accreditations",
+            "fees.by_year_group",
+            "languages.instruction"
+          ]
+        },
+        {
+          "school_id": "school:my:knewton-global-school-ipoh",
+          "result": "strict_provisional_profile_added_with_entry_age_conflict",
+          "completeness_score": 5,
+          "indexable": false,
+          "unresolved_fields": [
+            "age_range",
+            "accreditations",
+            "fees.by_year_group",
+            "languages.instruction"
+          ]
+        },
+        {
+          "school_id": "school:my:seri-botani-international-school",
+          "result": "strict_provisional_profile_added_with_entry_age_conflict",
+          "completeness_score": 5,
+          "indexable": false,
+          "unresolved_fields": [
+            "age_range",
+            "accreditations",
+            "fees.by_year_group",
+            "languages.instruction"
+          ]
+        },
+        {
+          "school_id": "school:my:rochfords-international-school-ipoh",
+          "result": "strict_provisional_profile_added_with_term_fees",
+          "completeness_score": 7,
+          "indexable": false,
+          "unresolved_fields": [
+            "age_range",
+            "accreditations",
+            "name",
+            "fees.currency",
+            "fees.academic_year"
+          ]
+        },
+        {
+          "school_id": "school:my:wesley-methodist-school-ipoh-international",
+          "result": "strict_record_extracted_country_unresolved_no_profile",
+          "completeness_score": 5,
+          "indexable": false,
+          "unresolved_fields": [
+            "age_range",
+            "accreditations",
+            "fees.by_year_group",
+            "languages.instruction",
+            "location.country"
+          ]
+        }
+      ],
+      "source_urls": [
+        "https://www.tenby.edu.my/ipoh",
+        "https://www.tenby.edu.my/ipoh/learning-journey/international-curriculum/secondary-international-curriculum",
+        "https://www.tenby.edu.my/ipoh/admissions/tuition-fees",
+        "https://fairview.edu.my/our-campuses/location-ipoh/",
+        "https://fairview.edu.my/contact-us/",
+        "https://imperial.edu.my/",
+        "https://imperial.edu.my/about-us/",
+        "https://imperial.edu.my/admissions/",
+        "https://ipoh.knewton.edu.my/",
+        "https://ipoh.knewton.edu.my/learning/",
+        "https://ipoh.knewton.edu.my/learning/international-school/",
+        "https://ipoh.knewton.edu.my/about-us/",
+        "https://ipoh.knewton.edu.my/school-fees/",
+        "https://sbis.edu.my/",
+        "https://sbis.edu.my/about-us/",
+        "https://sbis.edu.my/academics/",
+        "https://sbis.edu.my/contact-us/",
+        "https://rochfords.edu.my/",
+        "https://rochfords.edu.my/pages/contact/",
+        "https://rochfords.edu.my/pages/faq/",
+        "https://edquest.edu.my/pages/contact",
+        "https://ipoh.wms.edu.my/senior-school/",
+        "https://ipoh.wms.edu.my/junior-school/",
+        "https://ipoh.wms.edu.my/fee-structure/",
+        "https://smips.moe.gov.my/",
+        "https://www.moe.gov.my/semakan-sekolah-2",
+        "https://www.cambridgeinternational.org/why-choose-us/find-a-cambridge-school/?City=Ipoh&Location=Malaysia",
+        "https://imperial.edu.my/contact-us/",
+        "https://imperial.edu.my/curriculum/",
+        "https://ibo.org/school/050393/",
+        "https://ipoh.wms.edu.my/",
+        "https://ipoh.wms.edu.my/contact-us/",
+        "https://www.mcoe.edu.my/index.cfm?menuid=15",
+        "https://wms.edu.my/",
+        "https://sbis.edu.my/homepage/contact-us/"
+      ],
+      "last_run_date": "2026-12-27",
+      "unresolved_conflicts": [
+        {
+          "school_id": "school:my:knewton-global-school-ipoh",
+          "field": "age_range.min",
+          "reason": "The official homepage and primary programme give age 5, while the official Learning overview gives age 6. Both candidates are preserved in strict provenance."
+        },
+        {
+          "school_id": "school:my:seri-botani-international-school",
+          "field": "age_range.min",
+          "reason": "Two Early Years sections of the same cached homepage give ages 3–5 and 4–6. Both candidates are preserved in strict provenance."
+        }
+      ],
+      "source_access_blocks": [
+        {
+          "school_id": "school:my:fairview-international-school-ipoh",
+          "source_url": "https://ibo.org/school/050393/",
+          "reason": "IB directory robots.txt returned HTTP 403. The school’s permitted campus page supplied its IB authorization claim."
+        },
+        {
+          "school_id": "school:my:imperial-international-school-ipoh",
+          "source_url": "https://imperial.edu.my/curriculum/",
+          "reason": "The December 27 retry failed closed at robots.txt with no HTTP response; the contact request also failed. The official About Us page supplied location and curricula. The permitted Cambridge directory returned HTTP 200, but did not expose an Imperial listing in the cached page."
+        },
+        {
+          "school_id": "school:my:seri-botani-international-school",
+          "source_url": "https://sbis.edu.my/academics/",
+          "reason": "The generic academics and about paths returned HTTP 404. The permitted school homepage and canonical contact page supplied the recorded fields."
+        },
+        {
+          "school_id": "school:my:rochfords-international-school-ipoh",
+          "source_url": "https://edquest.edu.my/pages/contact",
+          "reason": "EdQuest contact was disallowed by robots.txt. The permitted Rochford’s contact page identifies its main Falim campus. Leave the EdQuest naming lead for manual review and avoid a duplicate Falim profile."
+        },
+        {
+          "school_id": "school:my:wesley-methodist-school-ipoh-international",
+          "source_url": "https://ipoh.wms.edu.my/fee-structure/",
+          "reason": "The fee and junior programme URLs failed closed at robots.txt with no HTTP response. The official senior programme succeeded on retry, and the Methodist Council directory confirmed identity. The fetched sources did not explicitly state the campus country."
+        },
+        {
+          "school_id": null,
+          "source_url": "https://smips.moe.gov.my/",
+          "reason": "The Malaysian private education register failed closed at robots.txt with no HTTP response. The permitted Ministry landing page confirms SMIPS is the registration lookup, but provides no Ipoh campus roster. The candidate inventory is based on verified school and operator pages."
+        }
+      ],
+      "pending_candidates": [],
+      "sheet_claims_ready": 0,
+      "sheet_claims_imported": 0,
+      "sheet_claims_blocked": 0,
+      "next_action": "Start Melaka with a source-backed candidate inventory. Keep the SMIPS register access gap, the two entry-age conflicts, Wesley’s campus country and fees, and the EdQuest naming lead in the Ipoh re-verification backlog. Knewton’s fetched fee table covers 2025/2026 promotional fees; confirm a current schedule. Tenby bills Year 11 in two terms and charges five terms over Years 12–13."
     }
   ]
 }

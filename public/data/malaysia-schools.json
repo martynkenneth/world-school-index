@@ -1,8 +1,8 @@
 {
   "schemaVersion": "2.0",
-  "generatedOn": "2026-12-23",
+  "generatedOn": "2026-12-27",
   "country": "Malaysia",
-  "recordCount": 33,
+  "recordCount": 39,
   "coverage": {
     "name": "Malaysia",
     "slug": "malaysia",
@@ -10,7 +10,7 @@
     "region": "Southeast Asia",
     "stage": "published",
     "stageLabel": "Published · expanding",
-    "nextStep": "Start the Ipoh candidate inventory and retain the recorded Malaysia access and country-evidence gaps.",
+    "nextStep": "Start the Melaka candidate inventory and retain the recorded Malaysia access and evidence gaps.",
     "wave": 2
   },
   "entities": {
@@ -308,6 +308,60 @@
         "canonicalName": "LINK International School",
         "shortName": "LINK International School",
         "slug": "link-international-school",
+        "countryCode": "MY",
+        "status": "operating",
+        "ownership": "Not published by the school"
+      },
+      {
+        "id": "school:my:tenby-schools-ipoh",
+        "canonicalName": "Tenby Schools Ipoh",
+        "shortName": "Tenby Schools Ipoh",
+        "slug": "tenby-schools-ipoh",
+        "countryCode": "MY",
+        "status": "operating",
+        "ownership": "Not published by the school"
+      },
+      {
+        "id": "school:my:fairview-international-school-ipoh",
+        "canonicalName": "Fairview International School, Ipoh",
+        "shortName": "Fairview International School, Ipoh",
+        "slug": "fairview-international-school-ipoh",
+        "countryCode": "MY",
+        "status": "operating",
+        "ownership": "Not published by the school"
+      },
+      {
+        "id": "school:my:imperial-international-school-ipoh",
+        "canonicalName": "Imperial International School, Ipoh",
+        "shortName": "Imperial International School, Ipoh",
+        "slug": "imperial-international-school-ipoh",
+        "countryCode": "MY",
+        "status": "operating",
+        "ownership": "Not published by the school"
+      },
+      {
+        "id": "school:my:knewton-global-school-ipoh",
+        "canonicalName": "Knewton Global School - Ipoh",
+        "shortName": "Knewton Global School - Ipoh",
+        "slug": "knewton-global-school-ipoh",
+        "countryCode": "MY",
+        "status": "operating",
+        "ownership": "Not published by the school"
+      },
+      {
+        "id": "school:my:seri-botani-international-school",
+        "canonicalName": "Seri Botani International School",
+        "shortName": "Seri Botani International School",
+        "slug": "seri-botani-international-school",
+        "countryCode": "MY",
+        "status": "operating",
+        "ownership": "Not published by the school"
+      },
+      {
+        "id": "school:my:rochfords-international-school-ipoh",
+        "canonicalName": "Rochford's International School",
+        "shortName": "Rochford's International School",
+        "slug": "rochfords-international-school-ipoh",
         "countryCode": "MY",
         "status": "operating",
         "ownership": "Not published by the school"
@@ -642,6 +696,66 @@
         "city": "Johor Bahru",
         "citySlug": "johor-bahru",
         "region": "Greater Johor Bahru · Iskandar Puteri",
+        "campusType": "unknown"
+      },
+      {
+        "id": "campus:my:tenby-schools-ipoh:main",
+        "schoolId": "school:my:tenby-schools-ipoh",
+        "name": "Tenby Schools Ipoh main campus",
+        "countryCode": "MY",
+        "city": "Ipoh",
+        "citySlug": "ipoh",
+        "region": "Perak",
+        "campusType": "unknown"
+      },
+      {
+        "id": "campus:my:fairview-international-school-ipoh:main",
+        "schoolId": "school:my:fairview-international-school-ipoh",
+        "name": "Fairview International School, Ipoh main campus",
+        "countryCode": "MY",
+        "city": "Ipoh",
+        "citySlug": "ipoh",
+        "region": "Perak",
+        "campusType": "unknown"
+      },
+      {
+        "id": "campus:my:imperial-international-school-ipoh:main",
+        "schoolId": "school:my:imperial-international-school-ipoh",
+        "name": "Imperial International School, Ipoh main campus",
+        "countryCode": "MY",
+        "city": "Ipoh",
+        "citySlug": "ipoh",
+        "region": "Perak",
+        "campusType": "unknown"
+      },
+      {
+        "id": "campus:my:knewton-global-school-ipoh:main",
+        "schoolId": "school:my:knewton-global-school-ipoh",
+        "name": "Knewton Global School - Ipoh main campus",
+        "countryCode": "MY",
+        "city": "Ipoh",
+        "citySlug": "ipoh",
+        "region": "Perak",
+        "campusType": "unknown"
+      },
+      {
+        "id": "campus:my:seri-botani-international-school:main",
+        "schoolId": "school:my:seri-botani-international-school",
+        "name": "Seri Botani International School main campus",
+        "countryCode": "MY",
+        "city": "Ipoh",
+        "citySlug": "ipoh",
+        "region": "Perak",
+        "campusType": "unknown"
+      },
+      {
+        "id": "campus:my:rochfords-international-school-ipoh:main",
+        "schoolId": "school:my:rochfords-international-school-ipoh",
+        "name": "Rochford's International School main campus",
+        "countryCode": "MY",
+        "city": "Ipoh",
+        "citySlug": "ipoh",
+        "region": "Perak",
         "campusType": "unknown"
       }
     ],
@@ -1023,6 +1137,111 @@
         "campusId": "campus:my:link-international-school:main",
         "programme": "IGCSE",
         "sourceId": "source:my:link-international-school:official"
+      },
+      {
+        "id": "programme:my:tenby-schools-ipoh:1",
+        "schoolId": "school:my:tenby-schools-ipoh",
+        "campusId": "campus:my:tenby-schools-ipoh:main",
+        "programme": "National Curriculum for England",
+        "sourceId": "source:my:tenby-schools-ipoh:official"
+      },
+      {
+        "id": "programme:my:tenby-schools-ipoh:2",
+        "schoolId": "school:my:tenby-schools-ipoh",
+        "campusId": "campus:my:tenby-schools-ipoh:main",
+        "programme": "International Primary Curriculum",
+        "sourceId": "source:my:tenby-schools-ipoh:official"
+      },
+      {
+        "id": "programme:my:tenby-schools-ipoh:3",
+        "schoolId": "school:my:tenby-schools-ipoh",
+        "campusId": "campus:my:tenby-schools-ipoh:main",
+        "programme": "Cambridge A Levels",
+        "sourceId": "source:my:tenby-schools-ipoh:official"
+      },
+      {
+        "id": "programme:my:fairview-international-school-ipoh:1",
+        "schoolId": "school:my:fairview-international-school-ipoh",
+        "campusId": "campus:my:fairview-international-school-ipoh:main",
+        "programme": "Primary Years Programme",
+        "sourceId": "source:my:fairview-international-school-ipoh:official"
+      },
+      {
+        "id": "programme:my:fairview-international-school-ipoh:2",
+        "schoolId": "school:my:fairview-international-school-ipoh",
+        "campusId": "campus:my:fairview-international-school-ipoh:main",
+        "programme": "Middle Years Programme",
+        "sourceId": "source:my:fairview-international-school-ipoh:official"
+      },
+      {
+        "id": "programme:my:imperial-international-school-ipoh:1",
+        "schoolId": "school:my:imperial-international-school-ipoh",
+        "campusId": "campus:my:imperial-international-school-ipoh:main",
+        "programme": "Finnish Curriculum",
+        "sourceId": "source:my:imperial-international-school-ipoh:official"
+      },
+      {
+        "id": "programme:my:imperial-international-school-ipoh:2",
+        "schoolId": "school:my:imperial-international-school-ipoh",
+        "campusId": "campus:my:imperial-international-school-ipoh:main",
+        "programme": "Cambridge International curriculum",
+        "sourceId": "source:my:imperial-international-school-ipoh:official"
+      },
+      {
+        "id": "programme:my:imperial-international-school-ipoh:3",
+        "schoolId": "school:my:imperial-international-school-ipoh",
+        "campusId": "campus:my:imperial-international-school-ipoh:main",
+        "programme": "IGCSE",
+        "sourceId": "source:my:imperial-international-school-ipoh:official"
+      },
+      {
+        "id": "programme:my:knewton-global-school-ipoh:1",
+        "schoolId": "school:my:knewton-global-school-ipoh",
+        "campusId": "campus:my:knewton-global-school-ipoh:main",
+        "programme": "British National Curriculum",
+        "sourceId": "source:my:knewton-global-school-ipoh:official"
+      },
+      {
+        "id": "programme:my:knewton-global-school-ipoh:2",
+        "schoolId": "school:my:knewton-global-school-ipoh",
+        "campusId": "campus:my:knewton-global-school-ipoh:main",
+        "programme": "Cambridge International Programmes of Study",
+        "sourceId": "source:my:knewton-global-school-ipoh:official"
+      },
+      {
+        "id": "programme:my:knewton-global-school-ipoh:3",
+        "schoolId": "school:my:knewton-global-school-ipoh",
+        "campusId": "campus:my:knewton-global-school-ipoh:main",
+        "programme": "IGCSE",
+        "sourceId": "source:my:knewton-global-school-ipoh:official"
+      },
+      {
+        "id": "programme:my:seri-botani-international-school:1",
+        "schoolId": "school:my:seri-botani-international-school",
+        "campusId": "campus:my:seri-botani-international-school:main",
+        "programme": "Cambridge International Curriculum",
+        "sourceId": "source:my:seri-botani-international-school:official"
+      },
+      {
+        "id": "programme:my:seri-botani-international-school:2",
+        "schoolId": "school:my:seri-botani-international-school",
+        "campusId": "campus:my:seri-botani-international-school:main",
+        "programme": "IGCSE",
+        "sourceId": "source:my:seri-botani-international-school:official"
+      },
+      {
+        "id": "programme:my:rochfords-international-school-ipoh:1",
+        "schoolId": "school:my:rochfords-international-school-ipoh",
+        "campusId": "campus:my:rochfords-international-school-ipoh:main",
+        "programme": "IGCSE",
+        "sourceId": "source:my:rochfords-international-school-ipoh:official"
+      },
+      {
+        "id": "programme:my:rochfords-international-school-ipoh:2",
+        "schoolId": "school:my:rochfords-international-school-ipoh",
+        "campusId": "campus:my:rochfords-international-school-ipoh:main",
+        "programme": "Cambridge International AS & A Level",
+        "sourceId": "source:my:rochfords-international-school-ipoh:official"
       }
     ],
     "accreditations": [
@@ -1080,6 +1299,20 @@
         "schoolId": "school:my:real-international-school-johor-bahru",
         "accreditation": "Cambridge Assessment International Education",
         "sourceId": "source:my:real-international-school-johor-bahru:official",
+        "status": "recorded"
+      },
+      {
+        "id": "accreditation:my:tenby-schools-ipoh:1",
+        "schoolId": "school:my:tenby-schools-ipoh",
+        "accreditation": "Pearson Edexcel",
+        "sourceId": "source:my:tenby-schools-ipoh:official",
+        "status": "recorded"
+      },
+      {
+        "id": "accreditation:my:fairview-international-school-ipoh:1",
+        "schoolId": "school:my:fairview-international-school-ipoh",
+        "accreditation": "IB World School",
+        "sourceId": "source:my:fairview-international-school-ipoh:official",
         "status": "recorded"
       }
     ],
@@ -1578,6 +1811,96 @@
           "age-range",
           "language"
         ]
+      },
+      {
+        "id": "source:my:tenby-schools-ipoh:official",
+        "schoolId": "school:my:tenby-schools-ipoh",
+        "type": "official-school",
+        "publisher": "Tenby Schools Ipoh",
+        "url": "https://www.tenby.edu.my/ipoh/admissions/tuition-fees",
+        "observedOn": "2026-12-25",
+        "supports": [
+          "identity",
+          "location",
+          "curriculum",
+          "age-range",
+          "language"
+        ]
+      },
+      {
+        "id": "source:my:fairview-international-school-ipoh:official",
+        "schoolId": "school:my:fairview-international-school-ipoh",
+        "type": "official-school",
+        "publisher": "Fairview International School, Ipoh",
+        "url": "https://fairview.edu.my/our-campuses/location-ipoh/",
+        "observedOn": "2026-12-25",
+        "supports": [
+          "identity",
+          "location",
+          "curriculum",
+          "age-range",
+          "language"
+        ]
+      },
+      {
+        "id": "source:my:imperial-international-school-ipoh:official",
+        "schoolId": "school:my:imperial-international-school-ipoh",
+        "type": "official-school",
+        "publisher": "Imperial International School, Ipoh",
+        "url": "https://imperial.edu.my/about-us/",
+        "observedOn": "2026-12-25",
+        "supports": [
+          "identity",
+          "location",
+          "curriculum",
+          "age-range",
+          "language"
+        ]
+      },
+      {
+        "id": "source:my:knewton-global-school-ipoh:official",
+        "schoolId": "school:my:knewton-global-school-ipoh",
+        "type": "official-school",
+        "publisher": "Knewton Global School - Ipoh",
+        "url": "https://ipoh.knewton.edu.my/",
+        "observedOn": "2026-12-27",
+        "supports": [
+          "identity",
+          "location",
+          "curriculum",
+          "age-range",
+          "language"
+        ]
+      },
+      {
+        "id": "source:my:seri-botani-international-school:official",
+        "schoolId": "school:my:seri-botani-international-school",
+        "type": "official-school",
+        "publisher": "Seri Botani International School",
+        "url": "https://sbis.edu.my/contact-us/",
+        "observedOn": "2026-12-25",
+        "supports": [
+          "identity",
+          "location",
+          "curriculum",
+          "age-range",
+          "language"
+        ]
+      },
+      {
+        "id": "source:my:rochfords-international-school-ipoh:official",
+        "schoolId": "school:my:rochfords-international-school-ipoh",
+        "type": "official-school",
+        "publisher": "Rochford's International School",
+        "url": "https://rochfords.edu.my/",
+        "observedOn": "2026-12-27",
+        "supports": [
+          "identity",
+          "location",
+          "curriculum",
+          "age-range",
+          "language"
+        ]
       }
     ],
     "verifications": [
@@ -1876,6 +2199,60 @@
         "verifiedOn": "2026-12-23",
         "sourceIds": [
           "source:my:link-international-school:official"
+        ]
+      },
+      {
+        "id": "verification:my:tenby-schools-ipoh:2026-12-25",
+        "schoolId": "school:my:tenby-schools-ipoh",
+        "level": "core",
+        "verifiedOn": "2026-12-25",
+        "sourceIds": [
+          "source:my:tenby-schools-ipoh:official"
+        ]
+      },
+      {
+        "id": "verification:my:fairview-international-school-ipoh:2026-12-25",
+        "schoolId": "school:my:fairview-international-school-ipoh",
+        "level": "core",
+        "verifiedOn": "2026-12-25",
+        "sourceIds": [
+          "source:my:fairview-international-school-ipoh:official"
+        ]
+      },
+      {
+        "id": "verification:my:imperial-international-school-ipoh:2026-12-25",
+        "schoolId": "school:my:imperial-international-school-ipoh",
+        "level": "core",
+        "verifiedOn": "2026-12-25",
+        "sourceIds": [
+          "source:my:imperial-international-school-ipoh:official"
+        ]
+      },
+      {
+        "id": "verification:my:knewton-global-school-ipoh:2026-12-27",
+        "schoolId": "school:my:knewton-global-school-ipoh",
+        "level": "core",
+        "verifiedOn": "2026-12-27",
+        "sourceIds": [
+          "source:my:knewton-global-school-ipoh:official"
+        ]
+      },
+      {
+        "id": "verification:my:seri-botani-international-school:2026-12-25",
+        "schoolId": "school:my:seri-botani-international-school",
+        "level": "core",
+        "verifiedOn": "2026-12-25",
+        "sourceIds": [
+          "source:my:seri-botani-international-school:official"
+        ]
+      },
+      {
+        "id": "verification:my:rochfords-international-school-ipoh:2026-12-27",
+        "schoolId": "school:my:rochfords-international-school-ipoh",
+        "level": "core",
+        "verifiedOn": "2026-12-27",
+        "sourceIds": [
+          "source:my:rochfords-international-school-ipoh:official"
         ]
       }
     ]
@@ -2675,6 +3052,157 @@
       "website": "https://link.edu.my/",
       "sourceUrl": "https://link.edu.my/contact-us",
       "verifiedOn": "2026-12-23",
+      "indexable": false
+    },
+    {
+      "name": "Tenby Schools Ipoh",
+      "shortName": "Tenby Schools Ipoh",
+      "slug": "tenby-schools-ipoh",
+      "country": "Malaysia",
+      "countrySlug": "malaysia",
+      "countryCode": "MY",
+      "city": "Ipoh",
+      "citySlug": "ipoh",
+      "region": "Perak",
+      "curricula": [
+        "National Curriculum for England",
+        "International Primary Curriculum",
+        "Cambridge A Levels"
+      ],
+      "ageRange": "2–18",
+      "language": "Not published by the school",
+      "schoolType": "Not published by the school",
+      "ownership": "Not published by the school",
+      "accreditation": [
+        "Pearson Edexcel"
+      ],
+      "website": "https://www.tenby.edu.my/ipoh",
+      "sourceUrl": "https://www.tenby.edu.my/ipoh/admissions/tuition-fees",
+      "verifiedOn": "2026-12-25",
+      "indexable": true
+    },
+    {
+      "name": "Fairview International School, Ipoh",
+      "shortName": "Fairview International School, Ipoh",
+      "slug": "fairview-international-school-ipoh",
+      "country": "Malaysia",
+      "countrySlug": "malaysia",
+      "countryCode": "MY",
+      "city": "Ipoh",
+      "citySlug": "ipoh",
+      "region": "Perak",
+      "curricula": [
+        "Primary Years Programme",
+        "Middle Years Programme"
+      ],
+      "ageRange": "Not published by the school",
+      "language": "Not published by the school",
+      "schoolType": "Not published by the school",
+      "ownership": "Not published by the school",
+      "accreditation": [
+        "IB World School"
+      ],
+      "website": "https://fairview.edu.my/our-campuses/location-ipoh/",
+      "sourceUrl": "https://fairview.edu.my/our-campuses/location-ipoh/",
+      "verifiedOn": "2026-12-25",
+      "indexable": false
+    },
+    {
+      "name": "Imperial International School, Ipoh",
+      "shortName": "Imperial International School, Ipoh",
+      "slug": "imperial-international-school-ipoh",
+      "country": "Malaysia",
+      "countrySlug": "malaysia",
+      "countryCode": "MY",
+      "city": "Ipoh",
+      "citySlug": "ipoh",
+      "region": "Perak",
+      "curricula": [
+        "Finnish Curriculum",
+        "Cambridge International curriculum",
+        "IGCSE"
+      ],
+      "ageRange": "Not published by the school",
+      "language": "Not published by the school",
+      "schoolType": "Not published by the school",
+      "ownership": "Not published by the school",
+      "accreditation": [],
+      "website": "https://imperial.edu.my/",
+      "sourceUrl": "https://imperial.edu.my/about-us/",
+      "verifiedOn": "2026-12-25",
+      "indexable": false
+    },
+    {
+      "name": "Knewton Global School - Ipoh",
+      "shortName": "Knewton Global School - Ipoh",
+      "slug": "knewton-global-school-ipoh",
+      "country": "Malaysia",
+      "countrySlug": "malaysia",
+      "countryCode": "MY",
+      "city": "Ipoh",
+      "citySlug": "ipoh",
+      "region": "Perak",
+      "curricula": [
+        "British National Curriculum",
+        "Cambridge International Programmes of Study",
+        "IGCSE"
+      ],
+      "ageRange": "Not published by the school",
+      "language": "Not published by the school",
+      "schoolType": "Not published by the school",
+      "ownership": "Not published by the school",
+      "accreditation": [],
+      "website": "https://ipoh.knewton.edu.my/",
+      "sourceUrl": "https://ipoh.knewton.edu.my/",
+      "verifiedOn": "2026-12-27",
+      "indexable": false
+    },
+    {
+      "name": "Seri Botani International School",
+      "shortName": "Seri Botani International School",
+      "slug": "seri-botani-international-school",
+      "country": "Malaysia",
+      "countrySlug": "malaysia",
+      "countryCode": "MY",
+      "city": "Ipoh",
+      "citySlug": "ipoh",
+      "region": "Perak",
+      "curricula": [
+        "Cambridge International Curriculum",
+        "IGCSE"
+      ],
+      "ageRange": "Not published by the school",
+      "language": "Not published by the school",
+      "schoolType": "Not published by the school",
+      "ownership": "Not published by the school",
+      "accreditation": [],
+      "website": "https://sbis.edu.my/",
+      "sourceUrl": "https://sbis.edu.my/contact-us/",
+      "verifiedOn": "2026-12-25",
+      "indexable": false
+    },
+    {
+      "name": "Rochford's International School",
+      "shortName": "Rochford's International School",
+      "slug": "rochfords-international-school-ipoh",
+      "country": "Malaysia",
+      "countrySlug": "malaysia",
+      "countryCode": "MY",
+      "city": "Ipoh",
+      "citySlug": "ipoh",
+      "region": "Perak",
+      "curricula": [
+        "IGCSE",
+        "Cambridge International AS & A Level"
+      ],
+      "ageRange": "Not published by the school",
+      "language": "English",
+      "schoolType": "Not published by the school",
+      "ownership": "Not published by the school",
+      "accreditation": [],
+      "website": "https://rochfords.edu.my/",
+      "sourceUrl": "https://rochfords.edu.my/",
+      "verifiedOn": "2026-12-27",
       "indexable": false
     }
   ]

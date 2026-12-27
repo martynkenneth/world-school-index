@@ -117,4 +117,22 @@ export const globalSourceRegistry: DiscoverySource[] = [
     useFor: ["candidate discovery", "campus location screening"],
     reviewCadenceDays: 90,
   },
+  {
+    id: "malaysia-smips-private-education-register",
+    name: "Malaysia Ministry of Education private education institution lookup",
+    url: "https://www.moe.gov.my/semakan-sekolah-2",
+    authority: "government",
+    geographicScope: "Malaysia",
+    useFor: ["registration screening","candidate discovery"],
+    reviewCadenceDays: 90,
+  },
+  {
+    id: "malaysia-methodist-council-education-institutions",
+    name: "Methodist Council of Education school directory",
+    url: "https://www.mcoe.edu.my/index.cfm?menuid=15",
+    authority: "association",
+    geographicScope: "Malaysia",
+    useFor: ["candidate discovery","operator and campus identity screening"],
+    reviewCadenceDays: 90,
+  },
 ];

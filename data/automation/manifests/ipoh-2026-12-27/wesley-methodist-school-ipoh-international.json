@@ -1,0 +1,15 @@
+{
+  "id": "my-ipoh-wesley-methodist-school-ipoh-international",
+  "status": "active",
+  "fetch_log": "data/raw/malaysia/wesley-methodist-school-ipoh-international-curriculum/2026-12-27.fetch.json",
+  "output": "data/schools/malaysia/wesley-methodist-school-ipoh-international.json",
+  "claims": [
+    {"path":"contact.website","value":"https://ipoh.wms.edu.my/"},
+    {"path":"name","value":"Wesley Methodist School Ipoh (International)","source_url":"https://ipoh.wms.edu.my/senior-school/","retrieved_date":"2026-12-27","evidence":"Wesley Methodist School Ipoh (International)"},
+    {"path":"location.city","value":"Ipoh","source_url":"https://ipoh.wms.edu.my/senior-school/","retrieved_date":"2026-12-27","evidence":"42, Jalan Silibin, 30100 Ipoh"},
+    {"path":"location.address","value":"42, Jalan Silibin, 30100 Ipoh","source_url":"https://ipoh.wms.edu.my/senior-school/","retrieved_date":"2026-12-27","evidence":"42, Jalan Silibin, 30100 Ipoh"},
+    {"path":"curricula[0]","value":"Cambridge IGCSE","source_url":"https://ipoh.wms.edu.my/senior-school/","retrieved_date":"2026-12-27","evidence":"Cambridge IGCSE"},
+    {"path":"contact.phone","value":"(60)5 254 5122","source_url":"https://ipoh.wms.edu.my/senior-school/","retrieved_date":"2026-12-27","evidence":"(60)5 254 5122"},
+    {"path":"contact.email","value":"info@iph.wms.edu.my","source_url":"https://ipoh.wms.edu.my/senior-school/","retrieved_date":"2026-12-27","evidence":"info@iph.wms.edu.my"}
+  ]
+}

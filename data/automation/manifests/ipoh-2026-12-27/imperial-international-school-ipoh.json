@@ -1,0 +1,19 @@
+{
+  "id": "my-ipoh-imperial-international-school-ipoh",
+  "status": "active",
+  "fetch_log": "data/raw/malaysia/imperial-international-school-ipoh/2026-12-25.fetch.json",
+  "output": "data/schools/malaysia/imperial-international-school-ipoh.json",
+  "claims": [
+    {"path":"contact.website","value":"https://imperial.edu.my/"},
+    {"path":"name","value":"Imperial International School, Ipoh","source_url":"https://imperial.edu.my/about-us/","retrieved_date":"2026-12-25","evidence":"Imperial International School, Ipoh"},
+    {"path":"location.city","value":"Ipoh","source_url":"https://imperial.edu.my/about-us/","retrieved_date":"2026-12-25","evidence":"No. 1, Jalan Kledang Bestari 2, Kledang Bestari, 31450 Ipoh, Perak Darul Ridzuan, Malaysia."},
+    {"path":"location.address","value":"No. 1, Jalan Kledang Bestari 2, Kledang Bestari, 31450 Ipoh, Perak Darul Ridzuan, Malaysia.","source_url":"https://imperial.edu.my/about-us/","retrieved_date":"2026-12-25","evidence":"No. 1, Jalan Kledang Bestari 2, Kledang Bestari, 31450 Ipoh, Perak Darul Ridzuan, Malaysia."},
+    {"path":"location.country","value":"Malaysia","source_url":"https://imperial.edu.my/about-us/","retrieved_date":"2026-12-25","evidence":"No. 1, Jalan Kledang Bestari 2, Kledang Bestari, 31450 Ipoh, Perak Darul Ridzuan, Malaysia."},
+    {"path":"curricula[0]","value":"Finnish Curriculum","source_url":"https://imperial.edu.my/about-us/","retrieved_date":"2026-12-25","evidence":"Finnish Curriculum"},
+    {"path":"curricula[1]","value":"Cambridge International curriculum","source_url":"https://imperial.edu.my/about-us/","retrieved_date":"2026-12-25","evidence":"Cambridge International curriculum"},
+    {"path":"curricula[2]","value":"IGCSE","source_url":"https://imperial.edu.my/about-us/","retrieved_date":"2026-12-25","evidence":"IGCSE"},
+    {"path":"founded","value":2020,"source_url":"https://imperial.edu.my/about-us/","retrieved_date":"2026-12-25","evidence":"Founded in 2020, Imperial International School"},
+    {"path":"contact.phone","value":"+605-237 5188","source_url":"https://imperial.edu.my/about-us/","retrieved_date":"2026-12-25","evidence":"+605-237 5188"},
+    {"path":"contact.email","value":"enquiry@imperial.edu.my","source_url":"https://imperial.edu.my/about-us/","retrieved_date":"2026-12-25","evidence":"enquiry@imperial.edu.my"}
+  ]
+}

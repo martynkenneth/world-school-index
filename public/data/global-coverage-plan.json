@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedOn": "2026-12-23",
+  "generatedOn": "2026-12-27",
   "countries": [
     {
       "name": "Vietnam",
@@ -39,7 +39,7 @@
       "region": "Southeast Asia",
       "stage": "published",
       "stageLabel": "Published · expanding",
-      "nextStep": "Start the Ipoh candidate inventory and retain the recorded Malaysia access and country-evidence gaps.",
+      "nextStep": "Start the Melaka candidate inventory and retain the recorded Malaysia access and evidence gaps.",
       "wave": 2
     },
     {
@@ -254,6 +254,30 @@
       "useFor": [
         "candidate discovery",
         "campus location screening"
+      ],
+      "reviewCadenceDays": 90
+    },
+    {
+      "id": "malaysia-smips-private-education-register",
+      "name": "Malaysia Ministry of Education private education institution lookup",
+      "url": "https://www.moe.gov.my/semakan-sekolah-2",
+      "authority": "government",
+      "geographicScope": "Malaysia",
+      "useFor": [
+        "registration screening",
+        "candidate discovery"
+      ],
+      "reviewCadenceDays": 90
+    },
+    {
+      "id": "malaysia-methodist-council-education-institutions",
+      "name": "Methodist Council of Education school directory",
+      "url": "https://www.mcoe.edu.my/index.cfm?menuid=15",
+      "authority": "association",
+      "geographicScope": "Malaysia",
+      "useFor": [
+        "candidate discovery",
+        "operator and campus identity screening"
       ],
       "reviewCadenceDays": 90
     }

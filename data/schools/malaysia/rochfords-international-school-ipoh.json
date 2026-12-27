@@ -1,0 +1,227 @@
+{
+  "id": "my-ipoh-rochfords-international-school-ipoh",
+  "name": "Rochford's International School",
+  "former_names": [],
+  "status": "active",
+  "location": {
+    "country": "Malaysia",
+    "city": "Ipoh",
+    "district": null,
+    "address": "B-G-7, Kompleks Falim Laluan Falim Indah 3, Taman Falim Indah 30200 Ipoh, Perak, Malaysia",
+    "lat": null,
+    "lng": null
+  },
+  "founded": null,
+  "school_type": null,
+  "curricula": [
+    "IGCSE",
+    "Cambridge International AS & A Level"
+  ],
+  "age_range": {
+    "min": null,
+    "max": null
+  },
+  "year_groups": [],
+  "accreditations": [],
+  "fees": {
+    "published": true,
+    "currency": null,
+    "academic_year": null,
+    "fee_basis": "term",
+    "by_year_group": [
+      {
+        "label": "Grade 1–5",
+        "tuition": "RM 3,400"
+      },
+      {
+        "label": "Grade 6–8",
+        "tuition": "RM 3,900"
+      },
+      {
+        "label": "Grade 9–11",
+        "tuition": "RM 4,900"
+      }
+    ],
+    "additional": {
+      "application": null,
+      "enrolment": null,
+      "capital_levy": null,
+      "bus": null,
+      "lunch": null,
+      "uniform": null
+    },
+    "sibling_discount": null,
+    "early_payment_discount": null
+  },
+  "enrolment": {
+    "nationalities_count": null,
+    "largest_nationality": null,
+    "largest_nationality_pct": null
+  },
+  "staffing": {
+    "avg_class_size": null,
+    "expat_teacher_pct": null
+  },
+  "languages": {
+    "instruction": [
+      "English"
+    ],
+    "offered": [],
+    "eal_provision": {
+      "offered": null,
+      "model": null,
+      "additional_cost": null
+    }
+  },
+  "outcomes": {
+    "ib_average": null,
+    "ib_year": null,
+    "igcse_a_star_a_pct": null,
+    "university_destinations": []
+  },
+  "admissions": {
+    "application_deadline": null,
+    "assessment_required": null,
+    "waitlist": null
+  },
+  "facilities": [],
+  "contact": {
+    "website": "https://rochfords.edu.my/",
+    "admissions_url": null,
+    "phone": "+60 5-281 2806",
+    "email": "contact@rochfords.edu.my"
+  },
+  "provenance": {
+    "name": {
+      "source_url": "https://rochfords.edu.my/pages/contact/",
+      "retrieved_date": "2026-12-27",
+      "evidence": "Rochford's International School — Falim, Ipoh",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "location.city": {
+      "source_url": "https://rochfords.edu.my/pages/contact/",
+      "retrieved_date": "2026-12-27",
+      "evidence": "B-G-7, Kompleks Falim Laluan Falim Indah 3, Taman Falim Indah 30200 Ipoh, Perak, Malaysia",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "location.address": {
+      "source_url": "https://rochfords.edu.my/pages/contact/",
+      "retrieved_date": "2026-12-27",
+      "evidence": "B-G-7, Kompleks Falim Laluan Falim Indah 3, Taman Falim Indah 30200 Ipoh, Perak, Malaysia",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "location.country": {
+      "source_url": "https://rochfords.edu.my/pages/contact/",
+      "retrieved_date": "2026-12-27",
+      "evidence": "B-G-7, Kompleks Falim Laluan Falim Indah 3, Taman Falim Indah 30200 Ipoh, Perak, Malaysia",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "curricula[0]": {
+      "source_url": "https://rochfords.edu.my/",
+      "retrieved_date": "2026-12-27",
+      "evidence": "IGCSE",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "curricula[1]": {
+      "source_url": "https://rochfords.edu.my/",
+      "retrieved_date": "2026-12-27",
+      "evidence": "Cambridge International AS & A Level",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "languages.instruction[0]": {
+      "source_url": "https://rochfords.edu.my/",
+      "retrieved_date": "2026-12-27",
+      "evidence": "All lessons are in English",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.fee_basis": {
+      "source_url": "https://rochfords.edu.my/",
+      "retrieved_date": "2026-12-27",
+      "evidence": "Fees are charged per term over a 4-term year",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[0].label": {
+      "source_url": "https://rochfords.edu.my/",
+      "retrieved_date": "2026-12-27",
+      "evidence": "RM 3,400 per term for Grade 1–5",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[0].tuition": {
+      "source_url": "https://rochfords.edu.my/",
+      "retrieved_date": "2026-12-27",
+      "evidence": "RM 3,400 per term for Grade 1–5",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[1].label": {
+      "source_url": "https://rochfords.edu.my/",
+      "retrieved_date": "2026-12-27",
+      "evidence": "RM 3,900 per term for Grade 6–8",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[1].tuition": {
+      "source_url": "https://rochfords.edu.my/",
+      "retrieved_date": "2026-12-27",
+      "evidence": "RM 3,900 per term for Grade 6–8",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[2].label": {
+      "source_url": "https://rochfords.edu.my/",
+      "retrieved_date": "2026-12-27",
+      "evidence": "RM 4,900 per term for Grade 9–11",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[2].tuition": {
+      "source_url": "https://rochfords.edu.my/",
+      "retrieved_date": "2026-12-27",
+      "evidence": "RM 4,900 per term for Grade 9–11",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "contact.phone": {
+      "source_url": "https://rochfords.edu.my/pages/contact/",
+      "retrieved_date": "2026-12-27",
+      "evidence": "+60 5-281 2806",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "contact.email": {
+      "source_url": "https://rochfords.edu.my/pages/contact/",
+      "retrieved_date": "2026-12-27",
+      "evidence": "contact@rochfords.edu.my",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    }
+  },
+  "completeness_score": 7,
+  "indexable": false,
+  "last_verified": "2026-12-27"
+}

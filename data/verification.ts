@@ -123,6 +123,13 @@ import tenbySchoolsSetiaEcoGardens from "./schools/malaysia/tenby-schools-setia-
 import paragonInternationalSchool from "./schools/malaysia/paragon-international-school.json";
 import realInternationalSchoolJohorBahru from "./schools/malaysia/real-international-school-johor-bahru.json";
 import linkInternationalSchool from "./schools/malaysia/link-international-school.json";
+import tenbySchoolsIpoh from "./schools/malaysia/tenby-schools-ipoh.json";
+import fairviewInternationalSchoolIpoh from "./schools/malaysia/fairview-international-school-ipoh.json";
+import imperialInternationalSchoolIpoh from "./schools/malaysia/imperial-international-school-ipoh.json";
+import knewtonGlobalSchoolIpoh from "./schools/malaysia/knewton-global-school-ipoh.json";
+import seriBotaniInternationalSchool from "./schools/malaysia/seri-botani-international-school.json";
+import rochfordsInternationalSchoolIpoh from "./schools/malaysia/rochfords-international-school-ipoh.json";
+import wesleyMethodistSchoolIpohInternational from "./schools/malaysia/wesley-methodist-school-ipoh-international.json";
 
 type ProvenanceEntry = {
   conflict: boolean;
@@ -281,6 +288,13 @@ const strictRecords: Record<string, StrictSchoolRecord> = {
   "paragon-international-school": paragonInternationalSchool as StrictSchoolRecord,
   "real-international-school-johor-bahru": realInternationalSchoolJohorBahru as StrictSchoolRecord,
   "link-international-school": linkInternationalSchool as StrictSchoolRecord,
+  "tenby-schools-ipoh": tenbySchoolsIpoh as StrictSchoolRecord,
+  "fairview-international-school-ipoh": fairviewInternationalSchoolIpoh as StrictSchoolRecord,
+  "imperial-international-school-ipoh": imperialInternationalSchoolIpoh as StrictSchoolRecord,
+  "knewton-global-school-ipoh": knewtonGlobalSchoolIpoh as StrictSchoolRecord,
+  "seri-botani-international-school": seriBotaniInternationalSchool as StrictSchoolRecord,
+  "rochfords-international-school-ipoh": rochfordsInternationalSchoolIpoh as StrictSchoolRecord,
+  "wesley-methodist-school-ipoh-international": wesleyMethodistSchoolIpohInternational as StrictSchoolRecord,
 };
 
 export function getStrictRecord(slug: string) {

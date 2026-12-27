@@ -1,0 +1,19 @@
+{
+  "id": "my-ipoh-fairview-international-school-ipoh",
+  "status": "active",
+  "fetch_log": "data/raw/malaysia/fairview-international-school-ipoh/2026-12-25.fetch.json",
+  "output": "data/schools/malaysia/fairview-international-school-ipoh.json",
+  "claims": [
+    {"path":"contact.website","value":"https://fairview.edu.my/our-campuses/location-ipoh/"},
+    {"path":"name","value":"Fairview International School, Ipoh","source_url":"https://fairview.edu.my/our-campuses/location-ipoh/","retrieved_date":"2026-12-25","evidence":"Fairview International School, Ipoh"},
+    {"path":"location.city","value":"Ipoh","source_url":"https://fairview.edu.my/our-campuses/location-ipoh/","retrieved_date":"2026-12-25","evidence":"Hala Lapangan Suria, Medan Lapangan Suria, 31350 Ipoh, Perak, Malaysia."},
+    {"path":"location.address","value":"Hala Lapangan Suria, Medan Lapangan Suria, 31350 Ipoh, Perak, Malaysia.","source_url":"https://fairview.edu.my/our-campuses/location-ipoh/","retrieved_date":"2026-12-25","evidence":"Hala Lapangan Suria, Medan Lapangan Suria, 31350 Ipoh, Perak, Malaysia."},
+    {"path":"location.country","value":"Malaysia","source_url":"https://fairview.edu.my/our-campuses/location-ipoh/","retrieved_date":"2026-12-25","evidence":"Hala Lapangan Suria, Medan Lapangan Suria, 31350 Ipoh, Perak, Malaysia."},
+    {"path":"curricula[0]","value":"Primary Years Programme","source_url":"https://fairview.edu.my/our-campuses/location-ipoh/","retrieved_date":"2026-12-25","evidence":"Primary Years Programme"},
+    {"path":"curricula[1]","value":"Middle Years Programme","source_url":"https://fairview.edu.my/our-campuses/location-ipoh/","retrieved_date":"2026-12-25","evidence":"Middle Years Programme"},
+    {"path":"accreditations[0].body","value":"IB World School","source_url":"https://fairview.edu.my/our-campuses/location-ipoh/","retrieved_date":"2026-12-25","evidence":"authorized IB World School"},
+    {"path":"accreditations[0].status","value":"authorized","source_url":"https://fairview.edu.my/our-campuses/location-ipoh/","retrieved_date":"2026-12-25","evidence":"authorized IB World School"},
+    {"path":"contact.phone","value":"+605-313-6888","source_url":"https://fairview.edu.my/our-campuses/location-ipoh/","retrieved_date":"2026-12-25","evidence":"+605-313-6888"},
+    {"path":"contact.email","value":"enquiries_ipoh@fairview.edu.my","source_url":"https://fairview.edu.my/our-campuses/location-ipoh/","retrieved_date":"2026-12-25","evidence":"enquiries_ipoh@fairview.edu.my"}
+  ]
+}

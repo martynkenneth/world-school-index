@@ -1,0 +1,513 @@
+{
+  "id": "my-ipoh-tenby-schools-ipoh",
+  "name": "Tenby Schools Ipoh",
+  "former_names": [],
+  "status": "active",
+  "location": {
+    "country": "Malaysia",
+    "city": "Ipoh",
+    "district": null,
+    "address": "No.16, Persiaran Meru Utama, Bandar Meru Raya, Ipoh, Perak, Malaysia.",
+    "lat": null,
+    "lng": null
+  },
+  "founded": null,
+  "school_type": null,
+  "curricula": [
+    "National Curriculum for England",
+    "International Primary Curriculum",
+    "Cambridge A Levels"
+  ],
+  "age_range": {
+    "min": 2,
+    "max": 18
+  },
+  "year_groups": [],
+  "accreditations": [
+    {
+      "body": "Pearson Edexcel",
+      "status": "accredited",
+      "granted": null,
+      "expires": null
+    }
+  ],
+  "fees": {
+    "published": true,
+    "currency": null,
+    "academic_year": "2026/27",
+    "fee_basis": "term",
+    "by_year_group": [
+      {
+        "label": "Toddler",
+        "tuition": "3,645"
+      },
+      {
+        "label": "Nursery",
+        "tuition": "3,645"
+      },
+      {
+        "label": "Reception",
+        "tuition": "3,645"
+      },
+      {
+        "label": "Year 1",
+        "tuition": "5,470"
+      },
+      {
+        "label": "Year 2",
+        "tuition": "5,720"
+      },
+      {
+        "label": "Year 3",
+        "tuition": "7,382"
+      },
+      {
+        "label": "Year 4",
+        "tuition": "7,382"
+      },
+      {
+        "label": "Year 5",
+        "tuition": "8,967"
+      },
+      {
+        "label": "Year 6",
+        "tuition": "8,967"
+      },
+      {
+        "label": "Year 7",
+        "tuition": "10,815"
+      },
+      {
+        "label": "Year 8",
+        "tuition": "10,815"
+      },
+      {
+        "label": "Year 9",
+        "tuition": "10,815"
+      },
+      {
+        "label": "Year 10",
+        "tuition": "12,422"
+      },
+      {
+        "label": "Year 11",
+        "tuition": "18,633"
+      },
+      {
+        "label": "Year 12-13",
+        "tuition": "10,322"
+      }
+    ],
+    "additional": {
+      "application": null,
+      "enrolment": null,
+      "capital_levy": null,
+      "bus": null,
+      "lunch": null,
+      "uniform": null
+    },
+    "sibling_discount": null,
+    "early_payment_discount": null
+  },
+  "enrolment": {
+    "nationalities_count": null,
+    "largest_nationality": null,
+    "largest_nationality_pct": null
+  },
+  "staffing": {
+    "avg_class_size": null,
+    "expat_teacher_pct": null
+  },
+  "languages": {
+    "instruction": [],
+    "offered": [],
+    "eal_provision": {
+      "offered": null,
+      "model": null,
+      "additional_cost": null
+    }
+  },
+  "outcomes": {
+    "ib_average": null,
+    "ib_year": null,
+    "igcse_a_star_a_pct": null,
+    "university_destinations": []
+  },
+  "admissions": {
+    "application_deadline": null,
+    "assessment_required": null,
+    "waitlist": null
+  },
+  "facilities": [],
+  "contact": {
+    "website": "https://www.tenby.edu.my/ipoh",
+    "admissions_url": null,
+    "phone": "+6055252628",
+    "email": "ipoh@tenby.edu.my"
+  },
+  "provenance": {
+    "name": {
+      "source_url": "https://www.tenby.edu.my/ipoh",
+      "retrieved_date": "2026-12-25",
+      "evidence": "Tenby Schools Ipoh",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "location.city": {
+      "source_url": "https://www.tenby.edu.my/ipoh",
+      "retrieved_date": "2026-12-25",
+      "evidence": "No.16, Persiaran Meru Utama, Bandar Meru Raya, Ipoh, Perak, Malaysia.",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "location.address": {
+      "source_url": "https://www.tenby.edu.my/ipoh",
+      "retrieved_date": "2026-12-25",
+      "evidence": "No.16, Persiaran Meru Utama, Bandar Meru Raya, Ipoh, Perak, Malaysia.",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "location.country": {
+      "source_url": "https://www.tenby.edu.my/ipoh",
+      "retrieved_date": "2026-12-25",
+      "evidence": "No.16, Persiaran Meru Utama, Bandar Meru Raya, Ipoh, Perak, Malaysia.",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "curricula[0]": {
+      "source_url": "https://www.tenby.edu.my/ipoh",
+      "retrieved_date": "2026-12-25",
+      "evidence": "National Curriculum for England",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "curricula[1]": {
+      "source_url": "https://www.tenby.edu.my/ipoh",
+      "retrieved_date": "2026-12-25",
+      "evidence": "International Primary Curriculum",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "curricula[2]": {
+      "source_url": "https://www.tenby.edu.my/ipoh",
+      "retrieved_date": "2026-12-25",
+      "evidence": "Cambridge A Levels",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "age_range.min": {
+      "source_url": "https://www.tenby.edu.my/ipoh",
+      "retrieved_date": "2026-12-25",
+      "evidence": "Age 2 - 18 years",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "age_range.max": {
+      "source_url": "https://www.tenby.edu.my/ipoh",
+      "retrieved_date": "2026-12-25",
+      "evidence": "Age 2 - 18 years",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "accreditations[0].body": {
+      "source_url": "https://www.tenby.edu.my/ipoh",
+      "retrieved_date": "2026-12-25",
+      "evidence": "accredited by Pearson Edexcel",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "accreditations[0].status": {
+      "source_url": "https://www.tenby.edu.my/ipoh",
+      "retrieved_date": "2026-12-25",
+      "evidence": "accredited by Pearson Edexcel",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.academic_year": {
+      "source_url": "https://www.tenby.edu.my/ipoh/admissions/tuition-fees",
+      "retrieved_date": "2026-12-25",
+      "evidence": "RM12,422 per term for 2026/27",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.fee_basis": {
+      "source_url": "https://www.tenby.edu.my/ipoh/admissions/tuition-fees",
+      "retrieved_date": "2026-12-25",
+      "evidence": "Year 11 is RM18,633 per term billed in 2 terms",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[0].label": {
+      "source_url": "https://www.tenby.edu.my/ipoh/admissions/tuition-fees",
+      "retrieved_date": "2026-12-25",
+      "evidence": "2+ Toddler 3,645",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[0].tuition": {
+      "source_url": "https://www.tenby.edu.my/ipoh/admissions/tuition-fees",
+      "retrieved_date": "2026-12-25",
+      "evidence": "2+ Toddler 3,645",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[1].label": {
+      "source_url": "https://www.tenby.edu.my/ipoh/admissions/tuition-fees",
+      "retrieved_date": "2026-12-25",
+      "evidence": "3-4 Nursery 3,645",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[1].tuition": {
+      "source_url": "https://www.tenby.edu.my/ipoh/admissions/tuition-fees",
+      "retrieved_date": "2026-12-25",
+      "evidence": "3-4 Nursery 3,645",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[2].label": {
+      "source_url": "https://www.tenby.edu.my/ipoh/admissions/tuition-fees",
+      "retrieved_date": "2026-12-25",
+      "evidence": "4-5 Reception 3,645",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[2].tuition": {
+      "source_url": "https://www.tenby.edu.my/ipoh/admissions/tuition-fees",
+      "retrieved_date": "2026-12-25",
+      "evidence": "4-5 Reception 3,645",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[3].label": {
+      "source_url": "https://www.tenby.edu.my/ipoh/admissions/tuition-fees",
+      "retrieved_date": "2026-12-25",
+      "evidence": "5-6 Year 1 5,470",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[3].tuition": {
+      "source_url": "https://www.tenby.edu.my/ipoh/admissions/tuition-fees",
+      "retrieved_date": "2026-12-25",
+      "evidence": "5-6 Year 1 5,470",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[4].label": {
+      "source_url": "https://www.tenby.edu.my/ipoh/admissions/tuition-fees",
+      "retrieved_date": "2026-12-25",
+      "evidence": "6-7 Year 2 5,720",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[4].tuition": {
+      "source_url": "https://www.tenby.edu.my/ipoh/admissions/tuition-fees",
+      "retrieved_date": "2026-12-25",
+      "evidence": "6-7 Year 2 5,720",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[5].label": {
+      "source_url": "https://www.tenby.edu.my/ipoh/admissions/tuition-fees",
+      "retrieved_date": "2026-12-25",
+      "evidence": "7-8 Year 3 7,382",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[5].tuition": {
+      "source_url": "https://www.tenby.edu.my/ipoh/admissions/tuition-fees",
+      "retrieved_date": "2026-12-25",
+      "evidence": "7-8 Year 3 7,382",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[6].label": {
+      "source_url": "https://www.tenby.edu.my/ipoh/admissions/tuition-fees",
+      "retrieved_date": "2026-12-25",
+      "evidence": "8-9 Year 4 7,382",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[6].tuition": {
+      "source_url": "https://www.tenby.edu.my/ipoh/admissions/tuition-fees",
+      "retrieved_date": "2026-12-25",
+      "evidence": "8-9 Year 4 7,382",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[7].label": {
+      "source_url": "https://www.tenby.edu.my/ipoh/admissions/tuition-fees",
+      "retrieved_date": "2026-12-25",
+      "evidence": "9-10 Year 5 8,967",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[7].tuition": {
+      "source_url": "https://www.tenby.edu.my/ipoh/admissions/tuition-fees",
+      "retrieved_date": "2026-12-25",
+      "evidence": "9-10 Year 5 8,967",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[8].label": {
+      "source_url": "https://www.tenby.edu.my/ipoh/admissions/tuition-fees",
+      "retrieved_date": "2026-12-25",
+      "evidence": "10-11 Year 6 8,967",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[8].tuition": {
+      "source_url": "https://www.tenby.edu.my/ipoh/admissions/tuition-fees",
+      "retrieved_date": "2026-12-25",
+      "evidence": "10-11 Year 6 8,967",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[9].label": {
+      "source_url": "https://www.tenby.edu.my/ipoh/admissions/tuition-fees",
+      "retrieved_date": "2026-12-25",
+      "evidence": "11-12 Year 7 10,815",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[9].tuition": {
+      "source_url": "https://www.tenby.edu.my/ipoh/admissions/tuition-fees",
+      "retrieved_date": "2026-12-25",
+      "evidence": "11-12 Year 7 10,815",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[10].label": {
+      "source_url": "https://www.tenby.edu.my/ipoh/admissions/tuition-fees",
+      "retrieved_date": "2026-12-25",
+      "evidence": "12-13 Year 8 10,815",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[10].tuition": {
+      "source_url": "https://www.tenby.edu.my/ipoh/admissions/tuition-fees",
+      "retrieved_date": "2026-12-25",
+      "evidence": "12-13 Year 8 10,815",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[11].label": {
+      "source_url": "https://www.tenby.edu.my/ipoh/admissions/tuition-fees",
+      "retrieved_date": "2026-12-25",
+      "evidence": "13-14 Year 9 10,815",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[11].tuition": {
+      "source_url": "https://www.tenby.edu.my/ipoh/admissions/tuition-fees",
+      "retrieved_date": "2026-12-25",
+      "evidence": "13-14 Year 9 10,815",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[12].label": {
+      "source_url": "https://www.tenby.edu.my/ipoh/admissions/tuition-fees",
+      "retrieved_date": "2026-12-25",
+      "evidence": "14-15 Year 10 12,422",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[12].tuition": {
+      "source_url": "https://www.tenby.edu.my/ipoh/admissions/tuition-fees",
+      "retrieved_date": "2026-12-25",
+      "evidence": "14-15 Year 10 12,422",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[13].label": {
+      "source_url": "https://www.tenby.edu.my/ipoh/admissions/tuition-fees",
+      "retrieved_date": "2026-12-25",
+      "evidence": "Year 11 is RM18,633 per term billed in 2 terms",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[13].tuition": {
+      "source_url": "https://www.tenby.edu.my/ipoh/admissions/tuition-fees",
+      "retrieved_date": "2026-12-25",
+      "evidence": "Year 11 is RM18,633 per term billed in 2 terms",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[14].label": {
+      "source_url": "https://www.tenby.edu.my/ipoh/admissions/tuition-fees",
+      "retrieved_date": "2026-12-25",
+      "evidence": "16-18 Year 12-13 10,322**",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.by_year_group[14].tuition": {
+      "source_url": "https://www.tenby.edu.my/ipoh/admissions/tuition-fees",
+      "retrieved_date": "2026-12-25",
+      "evidence": "16-18 Year 12-13 10,322**",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "contact.phone": {
+      "source_url": "https://www.tenby.edu.my/ipoh",
+      "retrieved_date": "2026-12-25",
+      "evidence": "+6055252628",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "contact.email": {
+      "source_url": "https://www.tenby.edu.my/ipoh",
+      "retrieved_date": "2026-12-25",
+      "evidence": "ipoh@tenby.edu.my",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    }
+  },
+  "completeness_score": 8,
+  "indexable": true,
+  "last_verified": "2026-12-25"
+}

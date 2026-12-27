@@ -1,0 +1,25 @@
+{
+  "id": "my-ipoh-rochfords-international-school-ipoh",
+  "status": "active",
+  "fetch_log": "data/raw/malaysia/rochfords-international-school-ipoh/2026-12-27.fetch.json",
+  "output": "data/schools/malaysia/rochfords-international-school-ipoh.json",
+  "claims": [
+    {"path":"contact.website","value":"https://rochfords.edu.my/"},
+    {"path":"name","value":"Rochford's International School","source_url":"https://rochfords.edu.my/pages/contact/","retrieved_date":"2026-12-27","evidence":"Rochford's International School — Falim, Ipoh"},
+    {"path":"location.city","value":"Ipoh","source_url":"https://rochfords.edu.my/pages/contact/","retrieved_date":"2026-12-27","evidence":"B-G-7, Kompleks Falim Laluan Falim Indah 3, Taman Falim Indah 30200 Ipoh, Perak, Malaysia"},
+    {"path":"location.address","value":"B-G-7, Kompleks Falim Laluan Falim Indah 3, Taman Falim Indah 30200 Ipoh, Perak, Malaysia","source_url":"https://rochfords.edu.my/pages/contact/","retrieved_date":"2026-12-27","evidence":"B-G-7, Kompleks Falim Laluan Falim Indah 3, Taman Falim Indah 30200 Ipoh, Perak, Malaysia"},
+    {"path":"location.country","value":"Malaysia","source_url":"https://rochfords.edu.my/pages/contact/","retrieved_date":"2026-12-27","evidence":"B-G-7, Kompleks Falim Laluan Falim Indah 3, Taman Falim Indah 30200 Ipoh, Perak, Malaysia"},
+    {"path":"curricula[0]","value":"IGCSE","source_url":"https://rochfords.edu.my/","retrieved_date":"2026-12-27","evidence":"IGCSE"},
+    {"path":"curricula[1]","value":"Cambridge International AS & A Level","source_url":"https://rochfords.edu.my/","retrieved_date":"2026-12-27","evidence":"Cambridge International AS & A Level"},
+    {"path":"languages.instruction[0]","value":"English","source_url":"https://rochfords.edu.my/","retrieved_date":"2026-12-27","evidence":"All lessons are in English"},
+    {"path":"fees.fee_basis","value":"term","source_url":"https://rochfords.edu.my/","retrieved_date":"2026-12-27","evidence":"Fees are charged per term over a 4-term year"},
+    {"path":"fees.by_year_group[0].label","value":"Grade 1–5","source_url":"https://rochfords.edu.my/","retrieved_date":"2026-12-27","evidence":"RM 3,400 per term for Grade 1–5"},
+    {"path":"fees.by_year_group[0].tuition","value":"RM 3,400","source_url":"https://rochfords.edu.my/","retrieved_date":"2026-12-27","evidence":"RM 3,400 per term for Grade 1–5"},
+    {"path":"fees.by_year_group[1].label","value":"Grade 6–8","source_url":"https://rochfords.edu.my/","retrieved_date":"2026-12-27","evidence":"RM 3,900 per term for Grade 6–8"},
+    {"path":"fees.by_year_group[1].tuition","value":"RM 3,900","source_url":"https://rochfords.edu.my/","retrieved_date":"2026-12-27","evidence":"RM 3,900 per term for Grade 6–8"},
+    {"path":"fees.by_year_group[2].label","value":"Grade 9–11","source_url":"https://rochfords.edu.my/","retrieved_date":"2026-12-27","evidence":"RM 4,900 per term for Grade 9–11"},
+    {"path":"fees.by_year_group[2].tuition","value":"RM 4,900","source_url":"https://rochfords.edu.my/","retrieved_date":"2026-12-27","evidence":"RM 4,900 per term for Grade 9–11"},
+    {"path":"contact.phone","value":"+60 5-281 2806","source_url":"https://rochfords.edu.my/pages/contact/","retrieved_date":"2026-12-27","evidence":"+60 5-281 2806"},
+    {"path":"contact.email","value":"contact@rochfords.edu.my","source_url":"https://rochfords.edu.my/pages/contact/","retrieved_date":"2026-12-27","evidence":"contact@rochfords.edu.my"}
+  ]
+}

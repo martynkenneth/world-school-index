@@ -1,0 +1,189 @@
+{
+  "id": "my-ipoh-knewton-global-school-ipoh",
+  "name": "Knewton Global School - Ipoh",
+  "former_names": [],
+  "status": "active",
+  "location": {
+    "country": "Malaysia",
+    "city": "Ipoh",
+    "district": null,
+    "address": "4, Jalan Woodward, 30350 Ipoh, Perak, Malaysia.",
+    "lat": null,
+    "lng": null
+  },
+  "founded": null,
+  "school_type": null,
+  "curricula": [
+    "British National Curriculum",
+    "Cambridge International Programmes of Study",
+    "IGCSE"
+  ],
+  "age_range": {
+    "min": null,
+    "max": 16
+  },
+  "year_groups": [],
+  "accreditations": [],
+  "fees": {
+    "published": false,
+    "currency": null,
+    "academic_year": null,
+    "fee_basis": null,
+    "by_year_group": [],
+    "additional": {
+      "application": null,
+      "enrolment": null,
+      "capital_levy": null,
+      "bus": null,
+      "lunch": null,
+      "uniform": null
+    },
+    "sibling_discount": null,
+    "early_payment_discount": null
+  },
+  "enrolment": {
+    "nationalities_count": null,
+    "largest_nationality": null,
+    "largest_nationality_pct": null
+  },
+  "staffing": {
+    "avg_class_size": null,
+    "expat_teacher_pct": null
+  },
+  "languages": {
+    "instruction": [],
+    "offered": [
+      "Bahasa Malaysia",
+      "Mandarin"
+    ],
+    "eal_provision": {
+      "offered": null,
+      "model": null,
+      "additional_cost": null
+    }
+  },
+  "outcomes": {
+    "ib_average": null,
+    "ib_year": null,
+    "igcse_a_star_a_pct": null,
+    "university_destinations": []
+  },
+  "admissions": {
+    "application_deadline": null,
+    "assessment_required": null,
+    "waitlist": null
+  },
+  "facilities": [],
+  "contact": {
+    "website": "https://ipoh.knewton.edu.my/",
+    "admissions_url": null,
+    "phone": null,
+    "email": null
+  },
+  "provenance": {
+    "name": {
+      "source_url": "https://ipoh.knewton.edu.my/",
+      "retrieved_date": "2026-12-27",
+      "evidence": "Knewton Global School - Ipoh",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "location.city": {
+      "source_url": "https://ipoh.knewton.edu.my/",
+      "retrieved_date": "2026-12-27",
+      "evidence": "4, Jalan Woodward, 30350 Ipoh, Perak, Malaysia.",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "location.address": {
+      "source_url": "https://ipoh.knewton.edu.my/",
+      "retrieved_date": "2026-12-27",
+      "evidence": "4, Jalan Woodward, 30350 Ipoh, Perak, Malaysia.",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "location.country": {
+      "source_url": "https://ipoh.knewton.edu.my/",
+      "retrieved_date": "2026-12-27",
+      "evidence": "4, Jalan Woodward, 30350 Ipoh, Perak, Malaysia.",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "curricula[0]": {
+      "source_url": "https://ipoh.knewton.edu.my/",
+      "retrieved_date": "2026-12-27",
+      "evidence": "British National Curriculum",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "curricula[1]": {
+      "source_url": "https://ipoh.knewton.edu.my/",
+      "retrieved_date": "2026-12-27",
+      "evidence": "Cambridge International Programmes of Study",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "curricula[2]": {
+      "source_url": "https://ipoh.knewton.edu.my/learning/international-school/",
+      "retrieved_date": "2026-12-27",
+      "evidence": "International General Certificate of Secondary Education (IGCSE)",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "age_range.min": {
+      "source_url": "https://ipoh.knewton.edu.my/",
+      "retrieved_date": "2026-12-27",
+      "evidence": "International School (Age 5-16)",
+      "method": "conflict",
+      "conflict": true,
+      "candidates": [
+        {
+          "value": 5,
+          "source_url": "https://ipoh.knewton.edu.my/",
+          "retrieved_date": "2026-12-27",
+          "evidence": "International School (Age 5-16)"
+        },
+        {
+          "value": 6,
+          "source_url": "https://ipoh.knewton.edu.my/learning/",
+          "retrieved_date": "2026-12-27",
+          "evidence": "International School (Age 6-16)"
+        }
+      ]
+    },
+    "age_range.max": {
+      "source_url": "https://ipoh.knewton.edu.my/",
+      "retrieved_date": "2026-12-27",
+      "evidence": "International School (Age 5-16)",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "languages.offered[0]": {
+      "source_url": "https://ipoh.knewton.edu.my/learning/international-school/",
+      "retrieved_date": "2026-12-27",
+      "evidence": "students learn Bahasa Malaysia and Mandarin as foreign languages",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "languages.offered[1]": {
+      "source_url": "https://ipoh.knewton.edu.my/learning/international-school/",
+      "retrieved_date": "2026-12-27",
+      "evidence": "students learn Bahasa Malaysia and Mandarin as foreign languages",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    }
+  },
+  "completeness_score": 5,
+  "indexable": false,
+  "last_verified": "2026-12-27"
+}
