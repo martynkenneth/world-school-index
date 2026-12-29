@@ -1,7 +1,7 @@
 {
   "schemaVersion": "2.0",
-  "generatedOn": "2026-12-27",
-  "recordCount": 157,
+  "generatedOn": "2026-12-29",
+  "recordCount": 161,
   "entities": {
     "schools": [
       {
@@ -1453,6 +1453,42 @@
         "canonicalName": "Rochford's International School",
         "shortName": "Rochford's International School",
         "slug": "rochfords-international-school-ipoh",
+        "countryCode": "MY",
+        "status": "operating",
+        "ownership": "Not published by the school"
+      },
+      {
+        "id": "school:my:malacca-expatriate-school",
+        "canonicalName": "Malacca Expatriate School",
+        "shortName": "Malacca Expatriate School",
+        "slug": "malacca-expatriate-school",
+        "countryCode": "MY",
+        "status": "operating",
+        "ownership": "Not published by the school"
+      },
+      {
+        "id": "school:my:melaka-international-school",
+        "canonicalName": "Melaka International School",
+        "shortName": "Melaka International School",
+        "slug": "melaka-international-school",
+        "countryCode": "MY",
+        "status": "operating",
+        "ownership": "Not published by the school"
+      },
+      {
+        "id": "school:my:uum-international-secondary-school-melaka",
+        "canonicalName": "UUM International Secondary School Melaka",
+        "shortName": "UUM International Secondary School Melaka",
+        "slug": "uum-international-secondary-school-melaka",
+        "countryCode": "MY",
+        "status": "operating",
+        "ownership": "Not published by the school"
+      },
+      {
+        "id": "school:my:planetarium-international-school-melaka",
+        "canonicalName": "Planetarium International School Melaka",
+        "shortName": "Planetarium International School Melaka",
+        "slug": "planetarium-international-school-melaka",
         "countryCode": "MY",
         "status": "operating",
         "ownership": "Not published by the school"
@@ -3027,6 +3063,46 @@
         "city": "Ipoh",
         "citySlug": "ipoh",
         "region": "Perak",
+        "campusType": "unknown"
+      },
+      {
+        "id": "campus:my:malacca-expatriate-school:main",
+        "schoolId": "school:my:malacca-expatriate-school",
+        "name": "Malacca Expatriate School main campus",
+        "countryCode": "MY",
+        "city": "Melaka",
+        "citySlug": "melaka",
+        "region": "Melaka",
+        "campusType": "unknown"
+      },
+      {
+        "id": "campus:my:melaka-international-school:main",
+        "schoolId": "school:my:melaka-international-school",
+        "name": "Melaka International School main campus",
+        "countryCode": "MY",
+        "city": "Melaka",
+        "citySlug": "melaka",
+        "region": "Melaka",
+        "campusType": "unknown"
+      },
+      {
+        "id": "campus:my:uum-international-secondary-school-melaka:main",
+        "schoolId": "school:my:uum-international-secondary-school-melaka",
+        "name": "UUM International Secondary School Melaka main campus",
+        "countryCode": "MY",
+        "city": "Melaka",
+        "citySlug": "melaka",
+        "region": "Ayer Keroh",
+        "campusType": "unknown"
+      },
+      {
+        "id": "campus:my:planetarium-international-school-melaka:main",
+        "schoolId": "school:my:planetarium-international-school-melaka",
+        "name": "Planetarium International School Melaka main campus",
+        "countryCode": "MY",
+        "city": "Melaka",
+        "citySlug": "melaka",
+        "region": "Melaka",
         "campusType": "unknown"
       }
     ],
@@ -5263,6 +5339,69 @@
         "campusId": "campus:my:rochfords-international-school-ipoh:main",
         "programme": "Cambridge International AS & A Level",
         "sourceId": "source:my:rochfords-international-school-ipoh:official"
+      },
+      {
+        "id": "programme:my:malacca-expatriate-school:1",
+        "schoolId": "school:my:malacca-expatriate-school",
+        "campusId": "campus:my:malacca-expatriate-school:main",
+        "programme": "British International Curriculum",
+        "sourceId": "source:my:malacca-expatriate-school:official"
+      },
+      {
+        "id": "programme:my:malacca-expatriate-school:2",
+        "schoolId": "school:my:malacca-expatriate-school",
+        "campusId": "campus:my:malacca-expatriate-school:main",
+        "programme": "Cambridge Primary",
+        "sourceId": "source:my:malacca-expatriate-school:official"
+      },
+      {
+        "id": "programme:my:malacca-expatriate-school:3",
+        "schoolId": "school:my:malacca-expatriate-school",
+        "campusId": "campus:my:malacca-expatriate-school:main",
+        "programme": "Cambridge IGCSE",
+        "sourceId": "source:my:malacca-expatriate-school:official"
+      },
+      {
+        "id": "programme:my:melaka-international-school:1",
+        "schoolId": "school:my:melaka-international-school",
+        "campusId": "campus:my:melaka-international-school:main",
+        "programme": "National Curriculum for England",
+        "sourceId": "source:my:melaka-international-school:official"
+      },
+      {
+        "id": "programme:my:melaka-international-school:2",
+        "schoolId": "school:my:melaka-international-school",
+        "campusId": "campus:my:melaka-international-school:main",
+        "programme": "International Primary Curriculum",
+        "sourceId": "source:my:melaka-international-school:official"
+      },
+      {
+        "id": "programme:my:melaka-international-school:3",
+        "schoolId": "school:my:melaka-international-school",
+        "campusId": "campus:my:melaka-international-school:main",
+        "programme": "Cambridge IGCSE",
+        "sourceId": "source:my:melaka-international-school:official"
+      },
+      {
+        "id": "programme:my:uum-international-secondary-school-melaka:1",
+        "schoolId": "school:my:uum-international-secondary-school-melaka",
+        "campusId": "campus:my:uum-international-secondary-school-melaka:main",
+        "programme": "Cambridge IGCSE",
+        "sourceId": "source:my:uum-international-secondary-school-melaka:official"
+      },
+      {
+        "id": "programme:my:planetarium-international-school-melaka:1",
+        "schoolId": "school:my:planetarium-international-school-melaka",
+        "campusId": "campus:my:planetarium-international-school-melaka:main",
+        "programme": "UK national curriculum",
+        "sourceId": "source:my:planetarium-international-school-melaka:official"
+      },
+      {
+        "id": "programme:my:planetarium-international-school-melaka:2",
+        "schoolId": "school:my:planetarium-international-school-melaka",
+        "campusId": "campus:my:planetarium-international-school-melaka:main",
+        "programme": "Cambridge IGCSE",
+        "sourceId": "source:my:planetarium-international-school-melaka:official"
       }
     ],
     "accreditations": [
@@ -5943,6 +6082,27 @@
         "schoolId": "school:my:fairview-international-school-ipoh",
         "accreditation": "IB World School",
         "sourceId": "source:my:fairview-international-school-ipoh:official",
+        "status": "recorded"
+      },
+      {
+        "id": "accreditation:my:malacca-expatriate-school:1",
+        "schoolId": "school:my:malacca-expatriate-school",
+        "accreditation": "Cambridge International Examinations Centre",
+        "sourceId": "source:my:malacca-expatriate-school:official",
+        "status": "recorded"
+      },
+      {
+        "id": "accreditation:my:melaka-international-school:1",
+        "schoolId": "school:my:melaka-international-school",
+        "accreditation": "Cambridge International Examination Center",
+        "sourceId": "source:my:melaka-international-school:official",
+        "status": "recorded"
+      },
+      {
+        "id": "accreditation:my:uum-international-secondary-school-melaka:1",
+        "schoolId": "school:my:uum-international-secondary-school-melaka",
+        "accreditation": "Cambridge",
+        "sourceId": "source:my:uum-international-secondary-school-melaka:official",
         "status": "recorded"
       }
     ],
@@ -8301,6 +8461,66 @@
           "age-range",
           "language"
         ]
+      },
+      {
+        "id": "source:my:malacca-expatriate-school:official",
+        "schoolId": "school:my:malacca-expatriate-school",
+        "type": "official-school",
+        "publisher": "Malacca Expatriate School",
+        "url": "https://mes.edu.my/profile/",
+        "observedOn": "2026-12-29",
+        "supports": [
+          "identity",
+          "location",
+          "curriculum",
+          "age-range",
+          "language"
+        ]
+      },
+      {
+        "id": "source:my:melaka-international-school:official",
+        "schoolId": "school:my:melaka-international-school",
+        "type": "official-school",
+        "publisher": "Melaka International School",
+        "url": "https://mis.edu.my/about-mis/",
+        "observedOn": "2026-12-29",
+        "supports": [
+          "identity",
+          "location",
+          "curriculum",
+          "age-range",
+          "language"
+        ]
+      },
+      {
+        "id": "source:my:uum-international-secondary-school-melaka:official",
+        "schoolId": "school:my:uum-international-secondary-school-melaka",
+        "type": "official-school",
+        "publisher": "UUM International Secondary School Melaka",
+        "url": "https://uumism.edu.my/contact-us/",
+        "observedOn": "2026-12-29",
+        "supports": [
+          "identity",
+          "location",
+          "curriculum",
+          "age-range",
+          "language"
+        ]
+      },
+      {
+        "id": "source:my:planetarium-international-school-melaka:official",
+        "schoolId": "school:my:planetarium-international-school-melaka",
+        "type": "official-school",
+        "publisher": "Planetarium International School Melaka",
+        "url": "https://www.pism.edu.my/about-us/",
+        "observedOn": "2026-12-29",
+        "supports": [
+          "identity",
+          "location",
+          "curriculum",
+          "age-range",
+          "language"
+        ]
       }
     ],
     "verifications": [
@@ -9715,6 +9935,42 @@
         "verifiedOn": "2026-12-27",
         "sourceIds": [
           "source:my:rochfords-international-school-ipoh:official"
+        ]
+      },
+      {
+        "id": "verification:my:malacca-expatriate-school:2026-12-29",
+        "schoolId": "school:my:malacca-expatriate-school",
+        "level": "core",
+        "verifiedOn": "2026-12-29",
+        "sourceIds": [
+          "source:my:malacca-expatriate-school:official"
+        ]
+      },
+      {
+        "id": "verification:my:melaka-international-school:2026-12-29",
+        "schoolId": "school:my:melaka-international-school",
+        "level": "core",
+        "verifiedOn": "2026-12-29",
+        "sourceIds": [
+          "source:my:melaka-international-school:official"
+        ]
+      },
+      {
+        "id": "verification:my:uum-international-secondary-school-melaka:2026-12-29",
+        "schoolId": "school:my:uum-international-secondary-school-melaka",
+        "level": "core",
+        "verifiedOn": "2026-12-29",
+        "sourceIds": [
+          "source:my:uum-international-secondary-school-melaka:official"
+        ]
+      },
+      {
+        "id": "verification:my:planetarium-international-school-melaka:2026-12-29",
+        "schoolId": "school:my:planetarium-international-school-melaka",
+        "level": "core",
+        "verifiedOn": "2026-12-29",
+        "sourceIds": [
+          "source:my:planetarium-international-school-melaka:official"
         ]
       }
     ]
@@ -13626,6 +13882,109 @@
       "website": "https://rochfords.edu.my/",
       "sourceUrl": "https://rochfords.edu.my/",
       "verifiedOn": "2026-12-27",
+      "indexable": false
+    },
+    {
+      "name": "Malacca Expatriate School",
+      "shortName": "Malacca Expatriate School",
+      "slug": "malacca-expatriate-school",
+      "country": "Malaysia",
+      "countrySlug": "malaysia",
+      "countryCode": "MY",
+      "city": "Melaka",
+      "citySlug": "melaka",
+      "region": "Melaka",
+      "curricula": [
+        "British International Curriculum",
+        "Cambridge Primary",
+        "Cambridge IGCSE"
+      ],
+      "ageRange": "Not published by the school",
+      "language": "Not published by the school",
+      "schoolType": "Not published by the school",
+      "ownership": "Not published by the school",
+      "accreditation": [
+        "Cambridge International Examinations Centre"
+      ],
+      "website": "https://mes.edu.my/",
+      "sourceUrl": "https://mes.edu.my/profile/",
+      "verifiedOn": "2026-12-29",
+      "indexable": false
+    },
+    {
+      "name": "Melaka International School",
+      "shortName": "Melaka International School",
+      "slug": "melaka-international-school",
+      "country": "Malaysia",
+      "countrySlug": "malaysia",
+      "countryCode": "MY",
+      "city": "Melaka",
+      "citySlug": "melaka",
+      "region": "Melaka",
+      "curricula": [
+        "National Curriculum for England",
+        "International Primary Curriculum",
+        "Cambridge IGCSE"
+      ],
+      "ageRange": "4–18",
+      "language": "Not published by the school",
+      "schoolType": "Not published by the school",
+      "ownership": "Not published by the school",
+      "accreditation": [
+        "Cambridge International Examination Center"
+      ],
+      "website": "https://mis.edu.my/",
+      "sourceUrl": "https://mis.edu.my/about-mis/",
+      "verifiedOn": "2026-12-29",
+      "indexable": false
+    },
+    {
+      "name": "UUM International Secondary School Melaka",
+      "shortName": "UUM International Secondary School Melaka",
+      "slug": "uum-international-secondary-school-melaka",
+      "country": "Malaysia",
+      "countrySlug": "malaysia",
+      "countryCode": "MY",
+      "city": "Melaka",
+      "citySlug": "melaka",
+      "region": "Ayer Keroh",
+      "curricula": [
+        "Cambridge IGCSE"
+      ],
+      "ageRange": "Not published by the school",
+      "language": "Not published by the school",
+      "schoolType": "Not published by the school",
+      "ownership": "Not published by the school",
+      "accreditation": [
+        "Cambridge"
+      ],
+      "website": "https://uumism.edu.my/",
+      "sourceUrl": "https://uumism.edu.my/contact-us/",
+      "verifiedOn": "2026-12-29",
+      "indexable": false
+    },
+    {
+      "name": "Planetarium International School Melaka",
+      "shortName": "Planetarium International School Melaka",
+      "slug": "planetarium-international-school-melaka",
+      "country": "Malaysia",
+      "countrySlug": "malaysia",
+      "countryCode": "MY",
+      "city": "Melaka",
+      "citySlug": "melaka",
+      "region": "Melaka",
+      "curricula": [
+        "UK national curriculum",
+        "Cambridge IGCSE"
+      ],
+      "ageRange": "Not published by the school",
+      "language": "English",
+      "schoolType": "Not published by the school",
+      "ownership": "Not published by the school",
+      "accreditation": [],
+      "website": "https://www.pism.edu.my/",
+      "sourceUrl": "https://www.pism.edu.my/about-us/",
+      "verifiedOn": "2026-12-29",
       "indexable": false
     }
   ]

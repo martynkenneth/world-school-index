@@ -1,0 +1,20 @@
+{
+  "id": "my-melaka-malacca-expatriate-school",
+  "status": "active",
+  "fetch_log": "data/raw/malaysia/malacca-expatriate-school/2026-12-29-combined.fetch.json",
+  "output": "data/schools/malaysia/malacca-expatriate-school.json",
+  "claims": [
+    {"path":"contact.website","value":"https://mes.edu.my/"},
+    {"path":"name","value":"Malacca Expatriate School","source_url":"https://mes.edu.my/profile/","retrieved_date":"2026-12-29","evidence":"Malacca Expatriate School"},
+    {"path":"location.city","value":"Melaka","source_url":"https://mes.edu.my/profile/","retrieved_date":"2026-12-29","evidence":"community in Melaka, Malaysia"},
+    {"path":"location.country","value":"Malaysia","source_url":"https://mes.edu.my/profile/","retrieved_date":"2026-12-29","evidence":"community in Melaka, Malaysia"},
+    {"path":"location.address","value":"No. 2, 12, Jalan Siakap 1A, Taman Permatang Pasir Perdana, 75460 Malacca","source_url":"https://mes.edu.my/","retrieved_date":"2026-12-29","evidence":"No. 2, 12, Jalan Siakap 1A, Taman Permatang Pasir Perdana, 75460 Malacca"},
+    {"path":"founded","value":1980,"source_url":"https://mes.edu.my/profile/","retrieved_date":"2026-12-29","evidence":"Established in 1980, MES"},
+    {"path":"curricula[0]","value":"British International Curriculum","source_url":"https://mes.edu.my/profile/","retrieved_date":"2026-12-29","evidence":"British International Curriculum"},
+    {"path":"curricula[1]","value":"Cambridge Primary","source_url":"https://mes.edu.my/primary-curriculum/","retrieved_date":"2026-12-29","evidence":"follows the Cambridge Primary education programme"},
+    {"path":"curricula[2]","value":"Cambridge IGCSE","source_url":"https://mes.edu.my/secondary-curriculum/","retrieved_date":"2026-12-29","evidence":"University of Cambridge IGCSE"},
+    {"path":"accreditations[0].body","value":"Cambridge International Examinations Centre","source_url":"https://mes.edu.my/profile/","retrieved_date":"2026-12-29","evidence":"Cambridge International Examinations Centre"},
+    {"path":"contact.phone","value":"+606-269 3300","source_url":"https://mes.edu.my/","retrieved_date":"2026-12-29","evidence":"+606-269 3300"},
+    {"path":"contact.email","value":"info@mes.edu.my","source_url":"https://mes.edu.my/","retrieved_date":"2026-12-29","evidence":"info@mes.edu.my"}
+  ]
+}

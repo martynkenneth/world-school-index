@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-29",
   "selection_order": [
     "Vietnam",
     "Thailand",
@@ -1571,6 +1571,169 @@
       "sheet_claims_imported": 0,
       "sheet_claims_blocked": 0,
       "next_action": "Start Melaka with a source-backed candidate inventory. Keep the SMIPS register access gap, the two entry-age conflicts, Wesley’s campus country and fees, and the EdQuest naming lead in the Ipoh re-verification backlog. Knewton’s fetched fee table covers 2025/2026 promotional fees; confirm a current schedule. Tenby bills Year 11 in two terms and charges five terms over Years 12–13."
+    },
+    {
+      "country": "Malaysia",
+      "city": "Melaka",
+      "city_slug": "melaka",
+      "status": "complete",
+      "coverage_scope": "International K–12 school campuses in Melaka state, including the city and Ayer Keroh. Inventory compiled from school and operator sites, screened against the accessible Cambridge directory. The Ministry’s private education register was inaccessible. The KYS International School lead is unresolved.",
+      "schools_discovered": 5,
+      "schools_processed": 5,
+      "school_ids": [
+        "school:my:malacca-expatriate-school",
+        "school:my:melaka-international-school",
+        "school:my:uum-international-secondary-school-melaka",
+        "school:my:planetarium-international-school-melaka",
+        "school:my:kys-international-school-melaka"
+      ],
+      "school_results": [
+        {
+          "school_id": "school:my:malacca-expatriate-school",
+          "result": "strict_provisional_profile_added",
+          "completeness_score": 6,
+          "indexable": false,
+          "unresolved_fields": [
+            "age_range",
+            "fees.by_year_group",
+            "languages.instruction"
+          ]
+        },
+        {
+          "school_id": "school:my:melaka-international-school",
+          "result": "strict_provisional_profile_added",
+          "completeness_score": 7,
+          "indexable": false,
+          "unresolved_fields": [
+            "fees.by_year_group",
+            "languages.instruction"
+          ]
+        },
+        {
+          "school_id": "school:my:uum-international-secondary-school-melaka",
+          "result": "strict_provisional_profile_added_with_open_conflict",
+          "completeness_score": 6,
+          "indexable": false,
+          "unresolved_fields": [
+            "age_range.max",
+            "fees.by_year_group",
+            "languages.instruction"
+          ]
+        },
+        {
+          "school_id": "school:my:planetarium-international-school-melaka",
+          "result": "strict_provisional_profile_added_with_open_conflict",
+          "completeness_score": 5,
+          "indexable": false,
+          "unresolved_fields": [
+            "location.address",
+            "age_range.min",
+            "accreditations",
+            "fees.by_year_group"
+          ]
+        },
+        {
+          "school_id": "school:my:kys-international-school-melaka",
+          "result": "current_international_school_unverified_no_profile",
+          "unresolved_fields": [
+            "name",
+            "status",
+            "curricula",
+            "location.address"
+          ]
+        }
+      ],
+      "source_urls": [
+        "https://mes.edu.my/",
+        "https://mes.edu.my/profile/",
+        "https://mes.edu.my/admissions-enquiry/",
+        "https://mes.edu.my/admissions/",
+        "https://mes.edu.my/secondary-fee-structure/",
+        "https://mes.edu.my/primary-fee-structure/",
+        "https://mes.edu.my/early-years-fee-structure/",
+        "https://mis.edu.my/",
+        "https://mis.edu.my/old/about.html",
+        "https://mis.edu.my/old/new_application.html",
+        "https://uumism.edu.my/",
+        "https://uumism.edu.my/school-admission/",
+        "https://uumism.edu.my/contact-us/",
+        "https://uumism.edu.my/who-we-are/",
+        "https://www.pism.edu.my/",
+        "https://www.pism.edu.my/about-us/",
+        "https://www.pism.edu.my/contact-us/",
+        "https://www.pism.edu.my/admissions/",
+        "https://mes.edu.my/primary-curriculum/",
+        "https://mes.edu.my/secondary-curriculum/",
+        "https://mes.edu.my/wp-content/uploads/2026/08/fee_structure.png",
+        "https://mis.edu.my/about-mis/",
+        "https://mis.edu.my/school-life/",
+        "https://mis.edu.my/admission/",
+        "https://mis.edu.my/melaka-international-school-fees-fee-structure-payment-details/",
+        "https://www.pism.edu.my/contact/",
+        "https://www.pism.edu.my/admission-process/",
+        "https://www.pism.edu.my/primary-school-programme/",
+        "https://www.pism.edu.my/secondary-school-programme/",
+        "https://www.pism.edu.my/early-years-programme/",
+        "https://www.pism.edu.my/discover/",
+        "https://www.pism.edu.my/wp-content/uploads/2025/01/Planetarium_sep_fee_structure.pdf",
+        "https://pism.edupage.org/contact/",
+        "https://smips.moe.gov.my/",
+        "https://www.moe.gov.my/semakan-sekolah-2",
+        "https://www.cambridgeinternational.org/why-choose-us/find-a-cambridge-school/?City=Melaka&Location=Malaysia",
+        "https://kysm.edu.my/about-us/",
+        "https://admission.kysm.edu.my/home",
+        "https://international-schools.org/school/malaysia/kys-international-school/"
+      ],
+      "last_run_date": "2026-12-29",
+      "unresolved_conflicts": [
+        {
+          "school_id": "school:my:uum-international-secondary-school-melaka",
+          "field": "age_range.max",
+          "reason": "The official homepage gives an institution-wide upper age of 19; the official admissions page gives 18. Both claims remain in strict provenance."
+        },
+        {
+          "school_id": "school:my:planetarium-international-school-melaka",
+          "field": "age_range.min",
+          "reason": "The official programme and About pages start Early Years at 3; the official contact form offers an Early Years option starting at 2. Both values remain in strict provenance."
+        },
+        {
+          "school_id": "school:my:planetarium-international-school-melaka",
+          "field": "location.address",
+          "reason": "The official site and school portal place the number 5 differently in the postal address. Both strings remain in strict provenance pending confirmation of the street and building number."
+        }
+      ],
+      "source_access_blocks": [
+        {
+          "school_id": null,
+          "source_url": "https://smips.moe.gov.my/",
+          "reason": "SMIPS returned no robots.txt response. The Ministry lookup landing page’s robots.txt returned HTTP 403. The permitted Cambridge directory returned HTTP 200 but its cached response contained no Melaka or Malacca school listings."
+        },
+        {
+          "school_id": "school:my:kys-international-school-melaka",
+          "source_url": "https://kysm.edu.my/about-us/",
+          "reason": "The operator’s About page and alternate admissions subdomain both failed closed at robots.txt with no HTTP response. The permitted Cambridge directory did not surface KYS for Melaka. The third-party lead could not establish an active standalone international school."
+        },
+        {
+          "school_id": "school:my:malacca-expatriate-school",
+          "source_url": "https://mes.edu.my/secondary-fee-structure/",
+          "reason": "The 2026–27 fee page embeds a PNG. The crawler reached the image but the HTML extraction pipeline rejected image/png. The primary and early-years fee paths returned HTTP 404."
+        },
+        {
+          "school_id": "school:my:melaka-international-school",
+          "source_url": "https://mis.edu.my/melaka-international-school-fees-fee-structure-payment-details/",
+          "reason": "The fetched fees page links only a 2024–25 PDF. Current tuition remains unverified."
+        },
+        {
+          "school_id": "school:my:planetarium-international-school-melaka",
+          "source_url": "https://www.pism.edu.my/wp-content/uploads/2025/01/Planetarium_sep_fee_structure.pdf",
+          "reason": "The admissions page links a PDF; the HTML extraction pipeline rejected application/pdf. Alternate HTML programme pages supplied the recorded curriculum and language fields. The generic contact and admissions URLs returned HTTP 404; the canonical pages succeeded."
+        }
+      ],
+      "pending_candidates": [],
+      "sheet_claims_ready": 0,
+      "sheet_claims_imported": 0,
+      "sheet_claims_blocked": 0,
+      "next_action": "Start Kuching, Malaysia, with a source-backed candidate inventory. Retain the Melaka registration and KYS identity gaps, the age and address conflicts, and the current tuition evidence gaps for manual verification."
     }
   ]
 }

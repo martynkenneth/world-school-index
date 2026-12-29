@@ -1,0 +1,21 @@
+{
+  "id": "my-melaka-uum-international-secondary-school-melaka",
+  "status": "active",
+  "fetch_log": "data/raw/malaysia/uum-international-secondary-school-melaka/2026-12-29.fetch.json",
+  "output": "data/schools/malaysia/uum-international-secondary-school-melaka.json",
+  "claims": [
+    {"path":"contact.website","value":"https://uumism.edu.my/"},
+    {"path":"name","value":"UUM International Secondary School Melaka","source_url":"https://uumism.edu.my/","retrieved_date":"2026-12-29","evidence":"Established in 2018, UUM International Secondary School Melaka"},
+    {"path":"location.city","value":"Melaka","source_url":"https://uumism.edu.my/contact-us/","retrieved_date":"2026-12-29","evidence":"KM 14.5, Jalan Tasik, Ayer Keroh Country Club, 75450 Melaka"},
+    {"path":"location.country","value":"Malaysia","source_url":"https://uumism.edu.my/","retrieved_date":"2026-12-29","evidence":"first International School in Malaysia"},
+    {"path":"location.address","value":"KM 14.5, Jalan Tasik, Ayer Keroh Country Club, 75450 Melaka","source_url":"https://uumism.edu.my/contact-us/","retrieved_date":"2026-12-29","evidence":"KM 14.5, Jalan Tasik, Ayer Keroh Country Club, 75450 Melaka"},
+    {"path":"founded","value":2018,"source_url":"https://uumism.edu.my/","retrieved_date":"2026-12-29","evidence":"Established in 2018, UUM International Secondary School Melaka"},
+    {"path":"curricula[0]","value":"Cambridge IGCSE","source_url":"https://uumism.edu.my/school-admission/","retrieved_date":"2026-12-29","evidence":"Cambridge IGCSE"},
+    {"path":"age_range.min","value":11,"source_url":"https://uumism.edu.my/","retrieved_date":"2026-12-29","evidence":"students aged 11 to 19"},
+    {"path":"age_range.max","value":null,"source_url":"https://uumism.edu.my/","retrieved_date":"2026-12-29","evidence":"students aged 11 to 19","method":"conflict","conflict":true,"candidates":[{"value":19,"source_url":"https://uumism.edu.my/","retrieved_date":"2026-12-29","evidence":"students aged 11 to 19"},{"value":18,"source_url":"https://uumism.edu.my/school-admission/","retrieved_date":"2026-12-29","evidence":"children aged 11 to 18 years old"}]},
+    {"path":"accreditations[0].body","value":"Cambridge","source_url":"https://uumism.edu.my/school-admission/","retrieved_date":"2026-12-29","evidence":"Cambridge Registered School (MY509)"},
+    {"path":"accreditations[0].status","value":"Registered School","source_url":"https://uumism.edu.my/school-admission/","retrieved_date":"2026-12-29","evidence":"Cambridge Registered School (MY509)"},
+    {"path":"contact.phone","value":"(+606) 2320 872","source_url":"https://uumism.edu.my/contact-us/","retrieved_date":"2026-12-29","evidence":"(+606) 2320 872"},
+    {"path":"contact.email","value":"info@uumism.edu.my","source_url":"https://uumism.edu.my/school-admission/","retrieved_date":"2026-12-29","evidence":"info@uumism.edu.my"}
+  ]
+}

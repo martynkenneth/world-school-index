@@ -1,0 +1,199 @@
+{
+  "id": "my-melaka-uum-international-secondary-school-melaka",
+  "name": "UUM International Secondary School Melaka",
+  "former_names": [],
+  "status": "active",
+  "location": {
+    "country": "Malaysia",
+    "city": "Melaka",
+    "district": null,
+    "address": "KM 14.5, Jalan Tasik, Ayer Keroh Country Club, 75450 Melaka",
+    "lat": null,
+    "lng": null
+  },
+  "founded": 2018,
+  "school_type": null,
+  "curricula": [
+    "Cambridge IGCSE"
+  ],
+  "age_range": {
+    "min": 11,
+    "max": null
+  },
+  "year_groups": [],
+  "accreditations": [
+    {
+      "body": "Cambridge",
+      "status": "Registered School",
+      "granted": null,
+      "expires": null
+    }
+  ],
+  "fees": {
+    "published": false,
+    "currency": null,
+    "academic_year": null,
+    "fee_basis": null,
+    "by_year_group": [],
+    "additional": {
+      "application": null,
+      "enrolment": null,
+      "capital_levy": null,
+      "bus": null,
+      "lunch": null,
+      "uniform": null
+    },
+    "sibling_discount": null,
+    "early_payment_discount": null
+  },
+  "enrolment": {
+    "nationalities_count": null,
+    "largest_nationality": null,
+    "largest_nationality_pct": null
+  },
+  "staffing": {
+    "avg_class_size": null,
+    "expat_teacher_pct": null
+  },
+  "languages": {
+    "instruction": [],
+    "offered": [],
+    "eal_provision": {
+      "offered": null,
+      "model": null,
+      "additional_cost": null
+    }
+  },
+  "outcomes": {
+    "ib_average": null,
+    "ib_year": null,
+    "igcse_a_star_a_pct": null,
+    "university_destinations": []
+  },
+  "admissions": {
+    "application_deadline": null,
+    "assessment_required": null,
+    "waitlist": null
+  },
+  "facilities": [],
+  "contact": {
+    "website": "https://uumism.edu.my/",
+    "admissions_url": null,
+    "phone": "(+606) 2320 872",
+    "email": "info@uumism.edu.my"
+  },
+  "provenance": {
+    "name": {
+      "source_url": "https://uumism.edu.my/",
+      "retrieved_date": "2026-12-29",
+      "evidence": "Established in 2018, UUM International Secondary School Melaka",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "location.city": {
+      "source_url": "https://uumism.edu.my/contact-us/",
+      "retrieved_date": "2026-12-29",
+      "evidence": "KM 14.5, Jalan Tasik, Ayer Keroh Country Club, 75450 Melaka",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "location.country": {
+      "source_url": "https://uumism.edu.my/",
+      "retrieved_date": "2026-12-29",
+      "evidence": "first International School in Malaysia",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "location.address": {
+      "source_url": "https://uumism.edu.my/contact-us/",
+      "retrieved_date": "2026-12-29",
+      "evidence": "KM 14.5, Jalan Tasik, Ayer Keroh Country Club, 75450 Melaka",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "founded": {
+      "source_url": "https://uumism.edu.my/",
+      "retrieved_date": "2026-12-29",
+      "evidence": "Established in 2018, UUM International Secondary School Melaka",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "curricula[0]": {
+      "source_url": "https://uumism.edu.my/school-admission/",
+      "retrieved_date": "2026-12-29",
+      "evidence": "Cambridge IGCSE",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "age_range.min": {
+      "source_url": "https://uumism.edu.my/",
+      "retrieved_date": "2026-12-29",
+      "evidence": "students aged 11 to 19",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "age_range.max": {
+      "source_url": "https://uumism.edu.my/",
+      "retrieved_date": "2026-12-29",
+      "evidence": "students aged 11 to 19",
+      "method": "conflict",
+      "conflict": true,
+      "candidates": [
+        {
+          "value": 19,
+          "source_url": "https://uumism.edu.my/",
+          "retrieved_date": "2026-12-29",
+          "evidence": "students aged 11 to 19"
+        },
+        {
+          "value": 18,
+          "source_url": "https://uumism.edu.my/school-admission/",
+          "retrieved_date": "2026-12-29",
+          "evidence": "children aged 11 to 18 years old"
+        }
+      ]
+    },
+    "accreditations[0].body": {
+      "source_url": "https://uumism.edu.my/school-admission/",
+      "retrieved_date": "2026-12-29",
+      "evidence": "Cambridge Registered School (MY509)",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "accreditations[0].status": {
+      "source_url": "https://uumism.edu.my/school-admission/",
+      "retrieved_date": "2026-12-29",
+      "evidence": "Cambridge Registered School (MY509)",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "contact.phone": {
+      "source_url": "https://uumism.edu.my/contact-us/",
+      "retrieved_date": "2026-12-29",
+      "evidence": "(+606) 2320 872",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "contact.email": {
+      "source_url": "https://uumism.edu.my/school-admission/",
+      "retrieved_date": "2026-12-29",
+      "evidence": "info@uumism.edu.my",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    }
+  },
+  "completeness_score": 6,
+  "indexable": false,
+  "last_verified": "2026-12-29"
+}

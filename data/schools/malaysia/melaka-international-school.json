@@ -1,0 +1,204 @@
+{
+  "id": "my-melaka-melaka-international-school",
+  "name": "Melaka International School",
+  "former_names": [],
+  "status": "active",
+  "location": {
+    "country": "Malaysia",
+    "city": "Melaka",
+    "district": null,
+    "address": "No. 550G, K.B.3, Kampung Lapan, 75200 Melaka, Malaysia",
+    "lat": null,
+    "lng": null
+  },
+  "founded": 1993,
+  "school_type": null,
+  "curricula": [
+    "National Curriculum for England",
+    "International Primary Curriculum",
+    "Cambridge IGCSE"
+  ],
+  "age_range": {
+    "min": 4,
+    "max": 18
+  },
+  "year_groups": [],
+  "accreditations": [
+    {
+      "body": "Cambridge International Examination Center",
+      "status": "approved",
+      "granted": null,
+      "expires": null
+    }
+  ],
+  "fees": {
+    "published": false,
+    "currency": null,
+    "academic_year": null,
+    "fee_basis": null,
+    "by_year_group": [],
+    "additional": {
+      "application": null,
+      "enrolment": null,
+      "capital_levy": null,
+      "bus": null,
+      "lunch": null,
+      "uniform": null
+    },
+    "sibling_discount": null,
+    "early_payment_discount": null
+  },
+  "enrolment": {
+    "nationalities_count": null,
+    "largest_nationality": null,
+    "largest_nationality_pct": null
+  },
+  "staffing": {
+    "avg_class_size": null,
+    "expat_teacher_pct": null
+  },
+  "languages": {
+    "instruction": [],
+    "offered": [],
+    "eal_provision": {
+      "offered": null,
+      "model": null,
+      "additional_cost": null
+    }
+  },
+  "outcomes": {
+    "ib_average": null,
+    "ib_year": null,
+    "igcse_a_star_a_pct": null,
+    "university_destinations": []
+  },
+  "admissions": {
+    "application_deadline": null,
+    "assessment_required": null,
+    "waitlist": null
+  },
+  "facilities": [],
+  "contact": {
+    "website": "https://mis.edu.my/",
+    "admissions_url": null,
+    "phone": "+60 12-652 0274",
+    "email": "info@mis.edu.my"
+  },
+  "provenance": {
+    "name": {
+      "source_url": "https://mis.edu.my/",
+      "retrieved_date": "2026-12-29",
+      "evidence": "Melaka International School",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "location.city": {
+      "source_url": "https://mis.edu.my/",
+      "retrieved_date": "2026-12-29",
+      "evidence": "No. 550G, K.B.3, Kampung Lapan, 75200 Melaka, Malaysia",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "location.country": {
+      "source_url": "https://mis.edu.my/",
+      "retrieved_date": "2026-12-29",
+      "evidence": "No. 550G, K.B.3, Kampung Lapan, 75200 Melaka, Malaysia",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "location.address": {
+      "source_url": "https://mis.edu.my/",
+      "retrieved_date": "2026-12-29",
+      "evidence": "No. 550G, K.B.3, Kampung Lapan, 75200 Melaka, Malaysia",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "founded": {
+      "source_url": "https://mis.edu.my/about-mis/",
+      "retrieved_date": "2026-12-29",
+      "evidence": "Operating since 1993, Melaka International School",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "curricula[0]": {
+      "source_url": "https://mis.edu.my/school-life/",
+      "retrieved_date": "2026-12-29",
+      "evidence": "National Curriculum for England",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "curricula[1]": {
+      "source_url": "https://mis.edu.my/school-life/",
+      "retrieved_date": "2026-12-29",
+      "evidence": "International Primary Curriculum",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "curricula[2]": {
+      "source_url": "https://mis.edu.my/school-life/",
+      "retrieved_date": "2026-12-29",
+      "evidence": "Cambridge IGCSE",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "age_range.min": {
+      "source_url": "https://mis.edu.my/about-mis/",
+      "retrieved_date": "2026-12-29",
+      "evidence": "students aged 4 to 18",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "age_range.max": {
+      "source_url": "https://mis.edu.my/about-mis/",
+      "retrieved_date": "2026-12-29",
+      "evidence": "students aged 4 to 18",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "accreditations[0].body": {
+      "source_url": "https://mis.edu.my/about-mis/",
+      "retrieved_date": "2026-12-29",
+      "evidence": "Cambridge International Examination Center",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "accreditations[0].status": {
+      "source_url": "https://mis.edu.my/about-mis/",
+      "retrieved_date": "2026-12-29",
+      "evidence": "approved Cambridge International Examination Center",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "contact.phone": {
+      "source_url": "https://mis.edu.my/",
+      "retrieved_date": "2026-12-29",
+      "evidence": "+60 12-652 0274",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "contact.email": {
+      "source_url": "https://mis.edu.my/",
+      "retrieved_date": "2026-12-29",
+      "evidence": "info@mis.edu.my",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    }
+  },
+  "completeness_score": 7,
+  "indexable": false,
+  "last_verified": "2026-12-29"
+}

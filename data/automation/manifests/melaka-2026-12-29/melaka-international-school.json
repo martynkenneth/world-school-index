@@ -1,0 +1,23 @@
+{
+  "id": "my-melaka-melaka-international-school",
+  "status": "active",
+  "fetch_log": "data/raw/malaysia/melaka-international-school/2026-12-29-combined.fetch.json",
+  "output": "data/schools/malaysia/melaka-international-school.json",
+  "claims": [
+    {"path":"contact.website","value":"https://mis.edu.my/"},
+    {"path":"name","value":"Melaka International School","source_url":"https://mis.edu.my/","retrieved_date":"2026-12-29","evidence":"Melaka International School"},
+    {"path":"location.city","value":"Melaka","source_url":"https://mis.edu.my/","retrieved_date":"2026-12-29","evidence":"No. 550G, K.B.3, Kampung Lapan, 75200 Melaka, Malaysia"},
+    {"path":"location.country","value":"Malaysia","source_url":"https://mis.edu.my/","retrieved_date":"2026-12-29","evidence":"No. 550G, K.B.3, Kampung Lapan, 75200 Melaka, Malaysia"},
+    {"path":"location.address","value":"No. 550G, K.B.3, Kampung Lapan, 75200 Melaka, Malaysia","source_url":"https://mis.edu.my/","retrieved_date":"2026-12-29","evidence":"No. 550G, K.B.3, Kampung Lapan, 75200 Melaka, Malaysia"},
+    {"path":"founded","value":1993,"source_url":"https://mis.edu.my/about-mis/","retrieved_date":"2026-12-29","evidence":"Operating since 1993, Melaka International School"},
+    {"path":"curricula[0]","value":"National Curriculum for England","source_url":"https://mis.edu.my/school-life/","retrieved_date":"2026-12-29","evidence":"National Curriculum for England"},
+    {"path":"curricula[1]","value":"International Primary Curriculum","source_url":"https://mis.edu.my/school-life/","retrieved_date":"2026-12-29","evidence":"International Primary Curriculum"},
+    {"path":"curricula[2]","value":"Cambridge IGCSE","source_url":"https://mis.edu.my/school-life/","retrieved_date":"2026-12-29","evidence":"Cambridge IGCSE"},
+    {"path":"age_range.min","value":4,"source_url":"https://mis.edu.my/about-mis/","retrieved_date":"2026-12-29","evidence":"students aged 4 to 18"},
+    {"path":"age_range.max","value":18,"source_url":"https://mis.edu.my/about-mis/","retrieved_date":"2026-12-29","evidence":"students aged 4 to 18"},
+    {"path":"accreditations[0].body","value":"Cambridge International Examination Center","source_url":"https://mis.edu.my/about-mis/","retrieved_date":"2026-12-29","evidence":"Cambridge International Examination Center"},
+    {"path":"accreditations[0].status","value":"approved","source_url":"https://mis.edu.my/about-mis/","retrieved_date":"2026-12-29","evidence":"approved Cambridge International Examination Center"},
+    {"path":"contact.phone","value":"+60 12-652 0274","source_url":"https://mis.edu.my/","retrieved_date":"2026-12-29","evidence":"+60 12-652 0274"},
+    {"path":"contact.email","value":"info@mis.edu.my","source_url":"https://mis.edu.my/","retrieved_date":"2026-12-29","evidence":"info@mis.edu.my"}
+  ]
+}

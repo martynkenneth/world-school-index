@@ -426,8 +426,8 @@ test("exports and renders the Malaysia city collections without indexing thin re
     render("/schools/real-international-school-johor-bahru"),
   ]);
   assert.equal(dataExport.schemaVersion, "2.0");
-  assert.equal(dataExport.recordCount, 39);
-  assert.equal(dataExport.entities.schools.length, 39);
+  assert.equal(dataExport.recordCount, 43);
+  assert.equal(dataExport.entities.schools.length, 43);
   assert.equal(countryResponse.status, 200);
   assert.equal(cityResponse.status, 200);
   assert.equal(penangResponse.status, 200);
@@ -446,7 +446,7 @@ test("exports and renders the Malaysia city collections without indexing thin re
   const johorSchoolHtml = await johorSchoolResponse.text();
   const realHtml = await realResponse.text();
   assert.match(countryHtml, /International Schools in Malaysia/);
-  assert.match(countryHtml, /39<\/strong><span>school profiles/);
+  assert.match(countryHtml, /43<\/strong><span>school profiles/);
   assert.match(countryHtml, /href="\/data\/malaysia-schools\.json"/);
   assert.match(schoolHtml, /Cempaka Damansara Heights/);
   assert.match(schoolHtml, /name="robots" content="noindex,\s*follow"/);
@@ -490,6 +490,33 @@ test("publishes the Ipoh hub and applies the school index gate", async () => {
   assert.match(tenbyHtml, /name="robots" content="index,\s*follow"/);
   assert.match(tenbyHtml, />18,633<\/td>/);
   assert.match(fairviewHtml, /name="robots" content="noindex,\s*follow"/);
+});
+
+test("publishes the Melaka hub and keeps all four provisional schools out of the sitemap", async () => {
+  const slugs = [
+    "malacca-expatriate-school",
+    "melaka-international-school",
+    "uum-international-secondary-school-melaka",
+    "planetarium-international-school-melaka",
+  ];
+  const [city, sitemap, ...schools] = await Promise.all([
+    render("/cities/melaka"),
+    render("/sitemap.xml"),
+    ...slugs.map((slug) => render("/schools/" + slug)),
+  ]);
+  assert.equal(city.status, 200);
+  assert.equal(sitemap.status, 200);
+  const cityHtml = await city.text();
+  const sitemapXml = await sitemap.text();
+  assert.match(cityHtml, /International Schools in Melaka/);
+  assert.match(cityHtml, /4<!-- --> official-source-linked profiles/);
+  assert.match(cityHtml, /name="robots" content="index,\s*follow"/);
+  for (const [index, slug] of slugs.entries()) {
+    assert.ok(cityHtml.includes('href="/schools/' + slug + '"'), slug);
+    assert.equal(schools[index].status, 200, slug);
+    assert.match(await schools[index].text(), /name="robots" content="noindex,\s*follow"/, slug);
+    assert.ok(!sitemapXml.includes("/schools/" + slug), slug);
+  }
 });
 
 test("surfaces the source-backed Bangkok fee answer on the existing city hub", async () => {

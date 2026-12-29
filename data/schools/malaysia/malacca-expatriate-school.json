@@ -1,0 +1,180 @@
+{
+  "id": "my-melaka-malacca-expatriate-school",
+  "name": "Malacca Expatriate School",
+  "former_names": [],
+  "status": "active",
+  "location": {
+    "country": "Malaysia",
+    "city": "Melaka",
+    "district": null,
+    "address": "No. 2, 12, Jalan Siakap 1A, Taman Permatang Pasir Perdana, 75460 Malacca",
+    "lat": null,
+    "lng": null
+  },
+  "founded": 1980,
+  "school_type": null,
+  "curricula": [
+    "British International Curriculum",
+    "Cambridge Primary",
+    "Cambridge IGCSE"
+  ],
+  "age_range": {
+    "min": null,
+    "max": null
+  },
+  "year_groups": [],
+  "accreditations": [
+    {
+      "body": "Cambridge International Examinations Centre",
+      "status": null,
+      "granted": null,
+      "expires": null
+    }
+  ],
+  "fees": {
+    "published": false,
+    "currency": null,
+    "academic_year": null,
+    "fee_basis": null,
+    "by_year_group": [],
+    "additional": {
+      "application": null,
+      "enrolment": null,
+      "capital_levy": null,
+      "bus": null,
+      "lunch": null,
+      "uniform": null
+    },
+    "sibling_discount": null,
+    "early_payment_discount": null
+  },
+  "enrolment": {
+    "nationalities_count": null,
+    "largest_nationality": null,
+    "largest_nationality_pct": null
+  },
+  "staffing": {
+    "avg_class_size": null,
+    "expat_teacher_pct": null
+  },
+  "languages": {
+    "instruction": [],
+    "offered": [],
+    "eal_provision": {
+      "offered": null,
+      "model": null,
+      "additional_cost": null
+    }
+  },
+  "outcomes": {
+    "ib_average": null,
+    "ib_year": null,
+    "igcse_a_star_a_pct": null,
+    "university_destinations": []
+  },
+  "admissions": {
+    "application_deadline": null,
+    "assessment_required": null,
+    "waitlist": null
+  },
+  "facilities": [],
+  "contact": {
+    "website": "https://mes.edu.my/",
+    "admissions_url": null,
+    "phone": "+606-269 3300",
+    "email": "info@mes.edu.my"
+  },
+  "provenance": {
+    "name": {
+      "source_url": "https://mes.edu.my/profile/",
+      "retrieved_date": "2026-12-29",
+      "evidence": "Malacca Expatriate School",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "location.city": {
+      "source_url": "https://mes.edu.my/profile/",
+      "retrieved_date": "2026-12-29",
+      "evidence": "community in Melaka, Malaysia",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "location.country": {
+      "source_url": "https://mes.edu.my/profile/",
+      "retrieved_date": "2026-12-29",
+      "evidence": "community in Melaka, Malaysia",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "location.address": {
+      "source_url": "https://mes.edu.my/",
+      "retrieved_date": "2026-12-29",
+      "evidence": "No. 2, 12, Jalan Siakap 1A, Taman Permatang Pasir Perdana, 75460 Malacca",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "founded": {
+      "source_url": "https://mes.edu.my/profile/",
+      "retrieved_date": "2026-12-29",
+      "evidence": "Established in 1980, MES",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "curricula[0]": {
+      "source_url": "https://mes.edu.my/profile/",
+      "retrieved_date": "2026-12-29",
+      "evidence": "British International Curriculum",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "curricula[1]": {
+      "source_url": "https://mes.edu.my/primary-curriculum/",
+      "retrieved_date": "2026-12-29",
+      "evidence": "follows the Cambridge Primary education programme",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "curricula[2]": {
+      "source_url": "https://mes.edu.my/secondary-curriculum/",
+      "retrieved_date": "2026-12-29",
+      "evidence": "University of Cambridge IGCSE",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "accreditations[0].body": {
+      "source_url": "https://mes.edu.my/profile/",
+      "retrieved_date": "2026-12-29",
+      "evidence": "Cambridge International Examinations Centre",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "contact.phone": {
+      "source_url": "https://mes.edu.my/",
+      "retrieved_date": "2026-12-29",
+      "evidence": "+606-269 3300",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "contact.email": {
+      "source_url": "https://mes.edu.my/",
+      "retrieved_date": "2026-12-29",
+      "evidence": "info@mes.edu.my",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    }
+  },
+  "completeness_score": 6,
+  "indexable": false,
+  "last_verified": "2026-12-29"
+}

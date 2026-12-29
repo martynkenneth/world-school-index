@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedOn": "2026-12-27",
+  "generatedOn": "2026-12-29",
   "countries": [
     {
       "name": "Vietnam",
@@ -39,7 +39,7 @@
       "region": "Southeast Asia",
       "stage": "published",
       "stageLabel": "Published · expanding",
-      "nextStep": "Start the Melaka candidate inventory and retain the recorded Malaysia access and evidence gaps.",
+      "nextStep": "Start the Kuching candidate inventory and retain the recorded Melaka access and evidence gaps.",
       "wave": 2
     },
     {

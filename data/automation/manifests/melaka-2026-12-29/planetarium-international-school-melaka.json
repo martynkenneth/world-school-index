@@ -1,0 +1,22 @@
+{
+  "id": "my-melaka-planetarium-international-school-melaka",
+  "status": "active",
+  "fetch_log": "data/raw/malaysia/planetarium-international-school-melaka/2026-12-29-combined.fetch.json",
+  "output": "data/schools/malaysia/planetarium-international-school-melaka.json",
+  "claims": [
+    {"path":"contact.website","value":"https://www.pism.edu.my/"},
+    {"path":"name","value":"Planetarium International School Melaka","source_url":"https://pism.edupage.org/contact/","retrieved_date":"2026-12-29","evidence":"Planetarium International School Melaka"},
+    {"path":"location.city","value":"Melaka","source_url":"https://pism.edupage.org/contact/","retrieved_date":"2026-12-29","evidence":"No.1, Jalan Pandan Indah 5, Taman Pandan Indah 75250 Melaka Malaysia"},
+    {"path":"location.country","value":"Malaysia","source_url":"https://pism.edupage.org/contact/","retrieved_date":"2026-12-29","evidence":"No.1, Jalan Pandan Indah 5, Taman Pandan Indah 75250 Melaka Malaysia"},
+    {"path":"location.address","value":null,"source_url":"https://pism.edupage.org/contact/","retrieved_date":"2026-12-29","evidence":"No.1, Jalan Pandan Indah 5, Taman Pandan Indah 75250 Melaka Malaysia","method":"conflict","conflict":true,"candidates":[{"value":"No.1, Jalan Pandan Indah 5, Taman Pandan Indah 75250 Melaka Malaysia","source_url":"https://pism.edupage.org/contact/","retrieved_date":"2026-12-29","evidence":"No.1, Jalan Pandan Indah 5, Taman Pandan Indah 75250 Melaka Malaysia"},{"value":"NO 1, 5, Jalan Pandan Indah, Taman Pandan Indah, 75250 Melaka","source_url":"https://www.pism.edu.my/contact/","retrieved_date":"2026-12-29","evidence":"NO 1, 5, Jalan Pandan Indah, Taman Pandan Indah, 75250 Melaka"}]},
+    {"path":"curricula[0]","value":"UK national curriculum","source_url":"https://www.pism.edu.my/about-us/","retrieved_date":"2026-12-29","evidence":"UK national curriculum"},
+    {"path":"curricula[1]","value":"Cambridge IGCSE","source_url":"https://www.pism.edu.my/about-us/","retrieved_date":"2026-12-29","evidence":"Cambridge IGCSE"},
+    {"path":"age_range.min","value":null,"source_url":"https://www.pism.edu.my/about-us/","retrieved_date":"2026-12-29","evidence":"aged 3 to 18 years","method":"conflict","conflict":true,"candidates":[{"value":3,"source_url":"https://www.pism.edu.my/about-us/","retrieved_date":"2026-12-29","evidence":"aged 3 to 18 years"},{"value":2,"source_url":"https://www.pism.edu.my/contact/","retrieved_date":"2026-12-29","evidence":"Early Years Program (2 - 4 years old)"}]},
+    {"path":"age_range.max","value":18,"source_url":"https://www.pism.edu.my/about-us/","retrieved_date":"2026-12-29","evidence":"aged 3 to 18 years"},
+    {"path":"languages.instruction[0]","value":"English","source_url":"https://www.pism.edu.my/primary-school-programme/","retrieved_date":"2026-12-29","evidence":"English (medium of instruction)"},
+    {"path":"languages.offered[0]","value":"Bahasa Malaysia","source_url":"https://www.pism.edu.my/primary-school-programme/","retrieved_date":"2026-12-29","evidence":"English (medium of instruction) Bahasa Malaysia Mandarin"},
+    {"path":"languages.offered[1]","value":"Mandarin","source_url":"https://www.pism.edu.my/primary-school-programme/","retrieved_date":"2026-12-29","evidence":"English (medium of instruction) Bahasa Malaysia Mandarin"},
+    {"path":"contact.phone","value":"+60 14-341 0929","source_url":"https://www.pism.edu.my/contact/","retrieved_date":"2026-12-29","evidence":"+60 14-341 0929"},
+    {"path":"contact.email","value":"enquiry@pism.edu.my","source_url":"https://www.pism.edu.my/contact/","retrieved_date":"2026-12-29","evidence":"enquiry@pism.edu.my"}
+  ]
+}

@@ -1,0 +1,219 @@
+{
+  "id": "my-melaka-planetarium-international-school-melaka",
+  "name": "Planetarium International School Melaka",
+  "former_names": [],
+  "status": "active",
+  "location": {
+    "country": "Malaysia",
+    "city": "Melaka",
+    "district": null,
+    "address": null,
+    "lat": null,
+    "lng": null
+  },
+  "founded": null,
+  "school_type": null,
+  "curricula": [
+    "UK national curriculum",
+    "Cambridge IGCSE"
+  ],
+  "age_range": {
+    "min": null,
+    "max": 18
+  },
+  "year_groups": [],
+  "accreditations": [],
+  "fees": {
+    "published": false,
+    "currency": null,
+    "academic_year": null,
+    "fee_basis": null,
+    "by_year_group": [],
+    "additional": {
+      "application": null,
+      "enrolment": null,
+      "capital_levy": null,
+      "bus": null,
+      "lunch": null,
+      "uniform": null
+    },
+    "sibling_discount": null,
+    "early_payment_discount": null
+  },
+  "enrolment": {
+    "nationalities_count": null,
+    "largest_nationality": null,
+    "largest_nationality_pct": null
+  },
+  "staffing": {
+    "avg_class_size": null,
+    "expat_teacher_pct": null
+  },
+  "languages": {
+    "instruction": [
+      "English"
+    ],
+    "offered": [
+      "Bahasa Malaysia",
+      "Mandarin"
+    ],
+    "eal_provision": {
+      "offered": null,
+      "model": null,
+      "additional_cost": null
+    }
+  },
+  "outcomes": {
+    "ib_average": null,
+    "ib_year": null,
+    "igcse_a_star_a_pct": null,
+    "university_destinations": []
+  },
+  "admissions": {
+    "application_deadline": null,
+    "assessment_required": null,
+    "waitlist": null
+  },
+  "facilities": [],
+  "contact": {
+    "website": "https://www.pism.edu.my/",
+    "admissions_url": null,
+    "phone": "+60 14-341 0929",
+    "email": "enquiry@pism.edu.my"
+  },
+  "provenance": {
+    "name": {
+      "source_url": "https://pism.edupage.org/contact/",
+      "retrieved_date": "2026-12-29",
+      "evidence": "Planetarium International School Melaka",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "location.city": {
+      "source_url": "https://pism.edupage.org/contact/",
+      "retrieved_date": "2026-12-29",
+      "evidence": "No.1, Jalan Pandan Indah 5, Taman Pandan Indah 75250 Melaka Malaysia",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "location.country": {
+      "source_url": "https://pism.edupage.org/contact/",
+      "retrieved_date": "2026-12-29",
+      "evidence": "No.1, Jalan Pandan Indah 5, Taman Pandan Indah 75250 Melaka Malaysia",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "location.address": {
+      "source_url": "https://pism.edupage.org/contact/",
+      "retrieved_date": "2026-12-29",
+      "evidence": "No.1, Jalan Pandan Indah 5, Taman Pandan Indah 75250 Melaka Malaysia",
+      "method": "conflict",
+      "conflict": true,
+      "candidates": [
+        {
+          "value": "No.1, Jalan Pandan Indah 5, Taman Pandan Indah 75250 Melaka Malaysia",
+          "source_url": "https://pism.edupage.org/contact/",
+          "retrieved_date": "2026-12-29",
+          "evidence": "No.1, Jalan Pandan Indah 5, Taman Pandan Indah 75250 Melaka Malaysia"
+        },
+        {
+          "value": "NO 1, 5, Jalan Pandan Indah, Taman Pandan Indah, 75250 Melaka",
+          "source_url": "https://www.pism.edu.my/contact/",
+          "retrieved_date": "2026-12-29",
+          "evidence": "NO 1, 5, Jalan Pandan Indah, Taman Pandan Indah, 75250 Melaka"
+        }
+      ]
+    },
+    "curricula[0]": {
+      "source_url": "https://www.pism.edu.my/about-us/",
+      "retrieved_date": "2026-12-29",
+      "evidence": "UK national curriculum",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "curricula[1]": {
+      "source_url": "https://www.pism.edu.my/about-us/",
+      "retrieved_date": "2026-12-29",
+      "evidence": "Cambridge IGCSE",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "age_range.min": {
+      "source_url": "https://www.pism.edu.my/about-us/",
+      "retrieved_date": "2026-12-29",
+      "evidence": "aged 3 to 18 years",
+      "method": "conflict",
+      "conflict": true,
+      "candidates": [
+        {
+          "value": 3,
+          "source_url": "https://www.pism.edu.my/about-us/",
+          "retrieved_date": "2026-12-29",
+          "evidence": "aged 3 to 18 years"
+        },
+        {
+          "value": 2,
+          "source_url": "https://www.pism.edu.my/contact/",
+          "retrieved_date": "2026-12-29",
+          "evidence": "Early Years Program (2 - 4 years old)"
+        }
+      ]
+    },
+    "age_range.max": {
+      "source_url": "https://www.pism.edu.my/about-us/",
+      "retrieved_date": "2026-12-29",
+      "evidence": "aged 3 to 18 years",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "languages.instruction[0]": {
+      "source_url": "https://www.pism.edu.my/primary-school-programme/",
+      "retrieved_date": "2026-12-29",
+      "evidence": "English (medium of instruction)",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "languages.offered[0]": {
+      "source_url": "https://www.pism.edu.my/primary-school-programme/",
+      "retrieved_date": "2026-12-29",
+      "evidence": "English (medium of instruction) Bahasa Malaysia Mandarin",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "languages.offered[1]": {
+      "source_url": "https://www.pism.edu.my/primary-school-programme/",
+      "retrieved_date": "2026-12-29",
+      "evidence": "English (medium of instruction) Bahasa Malaysia Mandarin",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "contact.phone": {
+      "source_url": "https://www.pism.edu.my/contact/",
+      "retrieved_date": "2026-12-29",
+      "evidence": "+60 14-341 0929",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "contact.email": {
+      "source_url": "https://www.pism.edu.my/contact/",
+      "retrieved_date": "2026-12-29",
+      "evidence": "enquiry@pism.edu.my",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    }
+  },
+  "completeness_score": 5,
+  "indexable": false,
+  "last_verified": "2026-12-29"
+}
