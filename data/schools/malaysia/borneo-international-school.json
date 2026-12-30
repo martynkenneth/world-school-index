@@ -1,0 +1,214 @@
+{
+  "id": "my-kuching-borneo-international-school",
+  "name": "Borneo International School",
+  "former_names": [],
+  "status": "active",
+  "location": {
+    "country": "Malaysia",
+    "city": "Kuching",
+    "district": null,
+    "address": "LORONG SARADISE 5 SARADISE , 93350 KUCHING, SARAWAK, MALAYSIA",
+    "lat": null,
+    "lng": null
+  },
+  "founded": 2017,
+  "school_type": null,
+  "curricula": [
+    "Cambridge Primary",
+    "Cambridge Secondary",
+    "Cambridge Advanced Level"
+  ],
+  "age_range": {
+    "min": 6,
+    "max": 19
+  },
+  "year_groups": [],
+  "accreditations": [
+    {
+      "body": "Cambridge University International Examinations (CIE)",
+      "status": null,
+      "granted": null,
+      "expires": null
+    }
+  ],
+  "fees": {
+    "published": true,
+    "currency": null,
+    "academic_year": null,
+    "fee_basis": null,
+    "by_year_group": [],
+    "additional": {
+      "application": "200.00",
+      "enrolment": null,
+      "capital_levy": null,
+      "bus": null,
+      "lunch": null,
+      "uniform": null
+    },
+    "sibling_discount": null,
+    "early_payment_discount": null
+  },
+  "enrolment": {
+    "nationalities_count": null,
+    "largest_nationality": null,
+    "largest_nationality_pct": null
+  },
+  "staffing": {
+    "avg_class_size": null,
+    "expat_teacher_pct": null
+  },
+  "languages": {
+    "instruction": [
+      "English"
+    ],
+    "offered": [],
+    "eal_provision": {
+      "offered": null,
+      "model": null,
+      "additional_cost": null
+    }
+  },
+  "outcomes": {
+    "ib_average": null,
+    "ib_year": null,
+    "igcse_a_star_a_pct": null,
+    "university_destinations": []
+  },
+  "admissions": {
+    "application_deadline": null,
+    "assessment_required": null,
+    "waitlist": null
+  },
+  "facilities": [],
+  "contact": {
+    "website": "https://www.borneo.edu.my/",
+    "admissions_url": null,
+    "phone": "+60 82 455900",
+    "email": "enquiry@borneo.edu.my"
+  },
+  "provenance": {
+    "name": {
+      "source_url": "https://www.borneo.edu.my/?pg=about",
+      "retrieved_date": "2026-12-30",
+      "evidence": "Borneo International School",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "location.country": {
+      "source_url": "https://www.borneo.edu.my/?pg=about",
+      "retrieved_date": "2026-12-30",
+      "evidence": "located in Kuching, Sarawak, Malaysia.",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "location.address": {
+      "source_url": "https://www.borneo.edu.my/?pg=contact",
+      "retrieved_date": "2026-12-30",
+      "evidence": "LORONG SARADISE 5 SARADISE , 93350 KUCHING, SARAWAK, MALAYSIA",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "location.city": {
+      "source_url": "https://www.borneo.edu.my/?pg=about",
+      "retrieved_date": "2026-12-30",
+      "evidence": "located in Kuching, Sarawak, Malaysia.",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "founded": {
+      "source_url": "https://www.borneo.edu.my/?pg=about",
+      "retrieved_date": "2026-12-30",
+      "evidence": "Established in 2017, Borneo International School",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "curricula[0]": {
+      "source_url": "https://www.borneo.edu.my/?pg=acade",
+      "retrieved_date": "2026-12-30",
+      "evidence": "Cambridge Primary",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "curricula[1]": {
+      "source_url": "https://www.borneo.edu.my/?pg=acade",
+      "retrieved_date": "2026-12-30",
+      "evidence": "Cambridge Secondary",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "curricula[2]": {
+      "source_url": "https://www.borneo.edu.my/?pg=acade",
+      "retrieved_date": "2026-12-30",
+      "evidence": "Cambridge Advanced Level",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "age_range.min": {
+      "source_url": "https://www.borneo.edu.my/?pg=faq",
+      "retrieved_date": "2026-12-30",
+      "evidence": "Children aged 6-11 years will be enrolled in the Cambridge Primary Programme",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "age_range.max": {
+      "source_url": "https://www.borneo.edu.my/?pg=acade",
+      "retrieved_date": "2026-12-30",
+      "evidence": "Cambridge Advanced Level is for students aged 16 to 19 years",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "accreditations[0].body": {
+      "source_url": "https://www.borneo.edu.my/?pg=faq",
+      "retrieved_date": "2026-12-30",
+      "evidence": "Cambridge University International Examinations (CIE), for which we are an accredited examination center.",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "languages.instruction[0]": {
+      "source_url": "https://www.borneo.edu.my/?pg=faq",
+      "retrieved_date": "2026-12-30",
+      "evidence": "All subjects will be taught in English except for the Bahasa Malaysia",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "fees.additional.application": {
+      "source_url": "https://www.borneo.edu.my/?pg=admiss",
+      "retrieved_date": "2026-12-30",
+      "evidence": "Application Fee: RM 200.00.",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "contact.email": {
+      "source_url": "https://www.borneo.edu.my/?pg=contact",
+      "retrieved_date": "2026-12-30",
+      "evidence": "enquiry@borneo.edu.my",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "contact.phone": {
+      "source_url": "https://www.borneo.edu.my/?pg=contact",
+      "retrieved_date": "2026-12-30",
+      "evidence": "+60 82 455900",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    }
+  },
+  "completeness_score": 8,
+  "indexable": true,
+  "last_verified": "2026-12-30"
+}

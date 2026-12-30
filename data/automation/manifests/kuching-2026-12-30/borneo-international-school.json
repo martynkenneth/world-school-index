@@ -1,0 +1,24 @@
+{
+  "id": "my-kuching-borneo-international-school",
+  "status": "active",
+  "fetch_log": "data/raw/malaysia/kuching-2026-12-30/2026-12-30-combined.fetch.json",
+  "output": "data/schools/malaysia/borneo-international-school.json",
+  "claims": [
+    {"path":"contact.website","value":"https://www.borneo.edu.my/"},
+    {"path":"name","value":"Borneo International School","source_url":"https://www.borneo.edu.my/?pg=about","retrieved_date":"2026-12-30","evidence":"Borneo International School"},
+    {"path":"location.country","value":"Malaysia","source_url":"https://www.borneo.edu.my/?pg=about","retrieved_date":"2026-12-30","evidence":"located in Kuching, Sarawak, Malaysia."},
+    {"path":"location.address","value":"LORONG SARADISE 5 SARADISE , 93350 KUCHING, SARAWAK, MALAYSIA","source_url":"https://www.borneo.edu.my/?pg=contact","retrieved_date":"2026-12-30","evidence":"LORONG SARADISE 5 SARADISE , 93350 KUCHING, SARAWAK, MALAYSIA"},
+    {"path":"location.city","value":"Kuching","source_url":"https://www.borneo.edu.my/?pg=about","retrieved_date":"2026-12-30","evidence":"located in Kuching, Sarawak, Malaysia."},
+    {"path":"founded","value":2017,"source_url":"https://www.borneo.edu.my/?pg=about","retrieved_date":"2026-12-30","evidence":"Established in 2017, Borneo International School"},
+    {"path":"curricula[0]","value":"Cambridge Primary","source_url":"https://www.borneo.edu.my/?pg=acade","retrieved_date":"2026-12-30","evidence":"Cambridge Primary"},
+    {"path":"curricula[1]","value":"Cambridge Secondary","source_url":"https://www.borneo.edu.my/?pg=acade","retrieved_date":"2026-12-30","evidence":"Cambridge Secondary"},
+    {"path":"curricula[2]","value":"Cambridge Advanced Level","source_url":"https://www.borneo.edu.my/?pg=acade","retrieved_date":"2026-12-30","evidence":"Cambridge Advanced Level"},
+    {"path":"age_range.min","value":6,"source_url":"https://www.borneo.edu.my/?pg=faq","retrieved_date":"2026-12-30","evidence":"Children aged 6-11 years will be enrolled in the Cambridge Primary Programme"},
+    {"path":"age_range.max","value":19,"source_url":"https://www.borneo.edu.my/?pg=acade","retrieved_date":"2026-12-30","evidence":"Cambridge Advanced Level is for students aged 16 to 19 years"},
+    {"path":"accreditations[0].body","value":"Cambridge University International Examinations (CIE)","source_url":"https://www.borneo.edu.my/?pg=faq","retrieved_date":"2026-12-30","evidence":"Cambridge University International Examinations (CIE), for which we are an accredited examination center."},
+    {"path":"languages.instruction[0]","value":"English","source_url":"https://www.borneo.edu.my/?pg=faq","retrieved_date":"2026-12-30","evidence":"All subjects will be taught in English except for the Bahasa Malaysia"},
+    {"path":"fees.additional.application","value":"200.00","source_url":"https://www.borneo.edu.my/?pg=admiss","retrieved_date":"2026-12-30","evidence":"Application Fee: RM 200.00."},
+    {"path":"contact.email","value":"enquiry@borneo.edu.my","source_url":"https://www.borneo.edu.my/?pg=contact","retrieved_date":"2026-12-30","evidence":"enquiry@borneo.edu.my"},
+    {"path":"contact.phone","value":"+60 82 455900","source_url":"https://www.borneo.edu.my/?pg=contact","retrieved_date":"2026-12-30","evidence":"+60 82 455900"}
+  ]
+}

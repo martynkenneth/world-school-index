@@ -1,0 +1,148 @@
+{
+  "id": "my-kuching-ysiss-kuching-12th-mile",
+  "name": "YSISS Kuching (12th Mile Campus)",
+  "former_names": [],
+  "status": "active",
+  "location": {
+    "country": "Malaysia",
+    "city": "Kuching",
+    "district": null,
+    "address": "Lot 2441, Block 3, Sentah-Segu Land District, 93250 Kuching, Sarawak, Malaysia",
+    "lat": null,
+    "lng": null
+  },
+  "founded": null,
+  "school_type": null,
+  "curricula": [
+    "Cambridge Lower Secondary",
+    "Cambridge IGCSE"
+  ],
+  "age_range": {
+    "min": null,
+    "max": null
+  },
+  "year_groups": [],
+  "accreditations": [],
+  "fees": {
+    "published": false,
+    "currency": null,
+    "academic_year": null,
+    "fee_basis": null,
+    "by_year_group": [],
+    "additional": {
+      "application": null,
+      "enrolment": null,
+      "capital_levy": null,
+      "bus": null,
+      "lunch": null,
+      "uniform": null
+    },
+    "sibling_discount": null,
+    "early_payment_discount": null
+  },
+  "enrolment": {
+    "nationalities_count": null,
+    "largest_nationality": null,
+    "largest_nationality_pct": null
+  },
+  "staffing": {
+    "avg_class_size": null,
+    "expat_teacher_pct": null
+  },
+  "languages": {
+    "instruction": [],
+    "offered": [],
+    "eal_provision": {
+      "offered": null,
+      "model": null,
+      "additional_cost": null
+    }
+  },
+  "outcomes": {
+    "ib_average": null,
+    "ib_year": null,
+    "igcse_a_star_a_pct": null,
+    "university_destinations": []
+  },
+  "admissions": {
+    "application_deadline": null,
+    "assessment_required": null,
+    "waitlist": null
+  },
+  "facilities": [],
+  "contact": {
+    "website": "https://ysiss.edu.my/",
+    "admissions_url": null,
+    "phone": "016-816 2441",
+    "email": "enquiry@ysiss.edu.my"
+  },
+  "provenance": {
+    "name": {
+      "source_url": "https://ysiss.edu.my/contact-us/",
+      "retrieved_date": "2026-12-30",
+      "evidence": "YSISS Kuching (12th Mile Campus)",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "location.city": {
+      "source_url": "https://ysiss.edu.my/contact-us/",
+      "retrieved_date": "2026-12-30",
+      "evidence": "Lot 2441, Block 3, Sentah-Segu Land District, 93250 Kuching, Sarawak, Malaysia",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "location.address": {
+      "source_url": "https://ysiss.edu.my/contact-us/",
+      "retrieved_date": "2026-12-30",
+      "evidence": "Lot 2441, Block 3, Sentah-Segu Land District, 93250 Kuching, Sarawak, Malaysia",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "location.country": {
+      "source_url": "https://ysiss.edu.my/contact-us/",
+      "retrieved_date": "2026-12-30",
+      "evidence": "Lot 2441, Block 3, Sentah-Segu Land District, 93250 Kuching, Sarawak, Malaysia",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "curricula[0]": {
+      "source_url": "https://ysiss.edu.my/curriculum/",
+      "retrieved_date": "2026-12-30",
+      "evidence": "Cambridge Lower Secondary",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "curricula[1]": {
+      "source_url": "https://ysiss.edu.my/curriculum/",
+      "retrieved_date": "2026-12-30",
+      "evidence": "Cambridge IGCSE",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "contact.phone": {
+      "source_url": "https://ysiss.edu.my/contact-us/",
+      "retrieved_date": "2026-12-30",
+      "evidence": "016-816 2441",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "contact.email": {
+      "source_url": "https://ysiss.edu.my/contact-us/",
+      "retrieved_date": "2026-12-30",
+      "evidence": "enquiry@ysiss.edu.my",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    }
+  },
+  "completeness_score": 5,
+  "indexable": false,
+  "last_verified": "2026-12-30"
+}

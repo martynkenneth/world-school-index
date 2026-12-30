@@ -134,6 +134,12 @@ import malaccaExpatriateSchool from "./schools/malaysia/malacca-expatriate-schoo
 import melakaInternationalSchool from "./schools/malaysia/melaka-international-school.json";
 import uumInternationalSecondarySchoolMelaka from "./schools/malaysia/uum-international-secondary-school-melaka.json";
 import planetariumInternationalSchoolMelaka from "./schools/malaysia/planetarium-international-school-melaka.json";
+import borneoInternationalSchool from "./schools/malaysia/borneo-international-school.json";
+import lodgeInternationalSchool from "./schools/malaysia/lodge-international-school.json";
+import stJosephsInternationalSchoolKuching from "./schools/malaysia/st-josephs-international-school-kuching.json";
+import tunkuPutraHelpSchool from "./schools/malaysia/tunku-putra-help-school.json";
+import ysissPetraJaya from "./schools/malaysia/ysiss-petra-jaya.json";
+import ysissKuching12thMile from "./schools/malaysia/ysiss-kuching-12th-mile.json";
 
 type ProvenanceEntry = {
   conflict: boolean;
@@ -303,6 +309,12 @@ const strictRecords: Record<string, StrictSchoolRecord> = {
   "melaka-international-school": melakaInternationalSchool as StrictSchoolRecord,
   "uum-international-secondary-school-melaka": uumInternationalSecondarySchoolMelaka as StrictSchoolRecord,
   "planetarium-international-school-melaka": planetariumInternationalSchoolMelaka as StrictSchoolRecord,
+  "borneo-international-school": borneoInternationalSchool as StrictSchoolRecord,
+  "lodge-international-school": lodgeInternationalSchool as StrictSchoolRecord,
+  "st-josephs-international-school-kuching": stJosephsInternationalSchoolKuching as StrictSchoolRecord,
+  "tunku-putra-help-school": tunkuPutraHelpSchool as StrictSchoolRecord,
+  "ysiss-petra-jaya": ysissPetraJaya as StrictSchoolRecord,
+  "ysiss-kuching-12th-mile": ysissKuching12thMile as StrictSchoolRecord,
 };
 
 export function getStrictRecord(slug: string) {

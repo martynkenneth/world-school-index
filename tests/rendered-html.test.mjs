@@ -426,8 +426,8 @@ test("exports and renders the Malaysia city collections without indexing thin re
     render("/schools/real-international-school-johor-bahru"),
   ]);
   assert.equal(dataExport.schemaVersion, "2.0");
-  assert.equal(dataExport.recordCount, 43);
-  assert.equal(dataExport.entities.schools.length, 43);
+  assert.equal(dataExport.recordCount, 49);
+  assert.equal(dataExport.entities.schools.length, 49);
   assert.equal(countryResponse.status, 200);
   assert.equal(cityResponse.status, 200);
   assert.equal(penangResponse.status, 200);
@@ -446,7 +446,7 @@ test("exports and renders the Malaysia city collections without indexing thin re
   const johorSchoolHtml = await johorSchoolResponse.text();
   const realHtml = await realResponse.text();
   assert.match(countryHtml, /International Schools in Malaysia/);
-  assert.match(countryHtml, /43<\/strong><span>school profiles/);
+  assert.match(countryHtml, /49<\/strong><span>school profiles/);
   assert.match(countryHtml, /href="\/data\/malaysia-schools\.json"/);
   assert.match(schoolHtml, /Cempaka Damansara Heights/);
   assert.match(schoolHtml, /name="robots" content="noindex,\s*follow"/);
@@ -517,6 +517,34 @@ test("publishes the Melaka hub and keeps all four provisional schools out of the
     assert.match(await schools[index].text(), /name="robots" content="noindex,\s*follow"/, slug);
     assert.ok(!sitemapXml.includes("/schools/" + slug), slug);
   }
+});
+
+test("publishes the Kuching hub and keeps its two Yayasan campuses distinct", async () => {
+  const [city, sitemap, borneo, petraJaya, twelfthMile] = await Promise.all([
+    render("/cities/kuching"),
+    render("/sitemap.xml"),
+    render("/schools/borneo-international-school"),
+    render("/schools/ysiss-petra-jaya"),
+    render("/schools/ysiss-kuching-12th-mile"),
+  ]);
+  for (const response of [city, sitemap, borneo, petraJaya, twelfthMile]) {
+    assert.equal(response.status, 200);
+  }
+  const cityHtml = await city.text();
+  const sitemapXml = await sitemap.text();
+  assert.match(cityHtml, /International Schools in Kuching/);
+  assert.match(cityHtml, /6<!-- --> official-source-linked profiles/);
+  assert.match(await borneo.text(), /name="robots" content="index, *follow"/);
+  const petraJayaHtml = await petraJaya.text();
+  const twelfthMileHtml = await twelfthMile.text();
+  assert.match(petraJayaHtml, /<h1>YSISS Petra Jaya<\/h1>/);
+  assert.match(twelfthMileHtml, /<h1>YSISS Kuching \(12th Mile Campus\)<\/h1>/);
+  for (const html of [petraJayaHtml, twelfthMileHtml]) {
+    assert.match(html, /name="robots" content="noindex, *follow"/);
+  }
+  assert.ok(sitemapXml.includes("/schools/borneo-international-school"));
+  assert.ok(!sitemapXml.includes("/schools/ysiss-petra-jaya"));
+  assert.ok(!sitemapXml.includes("/schools/ysiss-kuching-12th-mile"));
 });
 
 test("surfaces the source-backed Bangkok fee answer on the existing city hub", async () => {

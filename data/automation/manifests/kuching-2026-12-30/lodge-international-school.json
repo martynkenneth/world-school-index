@@ -1,0 +1,20 @@
+{
+  "id": "my-kuching-lodge-international-school",
+  "status": "active",
+  "fetch_log": "data/raw/malaysia/kuching-2026-12-30/2026-12-30-combined.fetch.json",
+  "output": "data/schools/malaysia/lodge-international-school.json",
+  "claims": [
+    {"path":"contact.website","value":"https://lodgeschool.edu.my/"},
+    {"path":"name","value":"Lodge International School","source_url":"https://lodgeschool.edu.my/international/","retrieved_date":"2026-12-30","evidence":"Lodge International School"},
+    {"path":"location.city","value":"Kuching","source_url":"https://lodgeschool.edu.my/international/","retrieved_date":"2026-12-30","evidence":"Lorong Keranji 4E, Jalan Keranji 4, Tabuan Desa, 93350 Kuching, Sarawak, Malaysia"},
+    {"path":"location.address","value":"Lorong Keranji 4E, Jalan Keranji 4, Tabuan Desa, 93350 Kuching, Sarawak, Malaysia","source_url":"https://lodgeschool.edu.my/international/","retrieved_date":"2026-12-30","evidence":"Lorong Keranji 4E, Jalan Keranji 4, Tabuan Desa, 93350 Kuching, Sarawak, Malaysia"},
+    {"path":"location.country","value":"Malaysia","source_url":"https://lodgeschool.edu.my/international/","retrieved_date":"2026-12-30","evidence":"Lorong Keranji 4E, Jalan Keranji 4, Tabuan Desa, 93350 Kuching, Sarawak, Malaysia"},
+    {"path":"curricula[0]","value":"Cambridge Primary","source_url":"https://lodgeschool.edu.my/international/","retrieved_date":"2026-12-30","evidence":"Cambridge Primary"},
+    {"path":"curricula[1]","value":"Cambridge Lower Secondary","source_url":"https://lodgeschool.edu.my/international/","retrieved_date":"2026-12-30","evidence":"Cambridge Lower Secondary"},
+    {"path":"curricula[2]","value":"Cambridge IGCSE","source_url":"https://lodgeschool.edu.my/international/","retrieved_date":"2026-12-30","evidence":"Cambridge IGCSE"},
+    {"path":"curricula[3]","value":"Cambridge International A-Levels","source_url":"https://lodgeschool.edu.my/international/","retrieved_date":"2026-12-30","evidence":"Cambridge International A-Levels"},
+    {"path":"accreditations[0].body","value":"University of Cambridge","source_url":"https://lodgeschool.edu.my/international/","retrieved_date":"2026-12-30","evidence":"accredited by the University of Cambridge as an International Examination Centre (MY011) since February 2000."},
+    {"path":"contact.phone","value":"+6082-363554","source_url":"https://lodgeschool.edu.my/contact-us/","retrieved_date":"2026-12-30","evidence":"+6082-363554"},
+    {"path":"contact.email","value":"info@lodgeschool.edu.my","source_url":"https://lodgeschool.edu.my/contact-us/","retrieved_date":"2026-12-30","evidence":"info@lodgeschool.edu.my"}
+  ]
+}

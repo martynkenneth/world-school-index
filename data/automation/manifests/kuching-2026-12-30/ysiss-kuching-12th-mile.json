@@ -1,0 +1,17 @@
+{
+  "id": "my-kuching-ysiss-kuching-12th-mile",
+  "status": "active",
+  "fetch_log": "data/raw/malaysia/kuching-2026-12-30/2026-12-30-combined.fetch.json",
+  "output": "data/schools/malaysia/ysiss-kuching-12th-mile.json",
+  "claims": [
+    {"path":"contact.website","value":"https://ysiss.edu.my/"},
+    {"path":"name","value":"YSISS Kuching (12th Mile Campus)","source_url":"https://ysiss.edu.my/contact-us/","retrieved_date":"2026-12-30","evidence":"YSISS Kuching (12th Mile Campus)"},
+    {"path":"location.city","value":"Kuching","source_url":"https://ysiss.edu.my/contact-us/","retrieved_date":"2026-12-30","evidence":"Lot 2441, Block 3, Sentah-Segu Land District, 93250 Kuching, Sarawak, Malaysia"},
+    {"path":"location.address","value":"Lot 2441, Block 3, Sentah-Segu Land District, 93250 Kuching, Sarawak, Malaysia","source_url":"https://ysiss.edu.my/contact-us/","retrieved_date":"2026-12-30","evidence":"Lot 2441, Block 3, Sentah-Segu Land District, 93250 Kuching, Sarawak, Malaysia"},
+    {"path":"location.country","value":"Malaysia","source_url":"https://ysiss.edu.my/contact-us/","retrieved_date":"2026-12-30","evidence":"Lot 2441, Block 3, Sentah-Segu Land District, 93250 Kuching, Sarawak, Malaysia"},
+    {"path":"curricula[0]","value":"Cambridge Lower Secondary","source_url":"https://ysiss.edu.my/curriculum/","retrieved_date":"2026-12-30","evidence":"Cambridge Lower Secondary"},
+    {"path":"curricula[1]","value":"Cambridge IGCSE","source_url":"https://ysiss.edu.my/curriculum/","retrieved_date":"2026-12-30","evidence":"Cambridge IGCSE"},
+    {"path":"contact.phone","value":"016-816 2441","source_url":"https://ysiss.edu.my/contact-us/","retrieved_date":"2026-12-30","evidence":"016-816 2441"},
+    {"path":"contact.email","value":"enquiry@ysiss.edu.my","source_url":"https://ysiss.edu.my/contact-us/","retrieved_date":"2026-12-30","evidence":"enquiry@ysiss.edu.my"}
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-29",
+  "updated_at": "2026-12-30",
   "selection_order": [
     "Vietnam",
     "Thailand",
@@ -1734,6 +1734,183 @@
       "sheet_claims_imported": 0,
       "sheet_claims_blocked": 0,
       "next_action": "Start Kuching, Malaysia, with a source-backed candidate inventory. Retain the Melaka registration and KYS identity gaps, the age and address conflicts, and the current tuition evidence gaps for manual verification."
+    },
+    {
+      "country": "Malaysia",
+      "city": "Kuching",
+      "city_slug": "kuching",
+      "status": "complete",
+      "coverage_scope": "International K–12 school campuses with Kuching addresses, including Petra Jaya and the 12th Mile campus. Inventory compiled from operator and school pages, the Kuching district education office, and a screening attempt against Cambridge International and the Ministry register. The Ministry register was inaccessible. The two Yayasan Sarawak campuses are recorded separately; the operator requires a Sarawakian pupil or parent.",
+      "schools_discovered": 6,
+      "schools_processed": 6,
+      "school_ids": [
+        "school:my:borneo-international-school",
+        "school:my:lodge-international-school",
+        "school:my:st-josephs-international-school-kuching",
+        "school:my:tunku-putra-help-school",
+        "school:my:ysiss-petra-jaya",
+        "school:my:ysiss-kuching-12th-mile"
+      ],
+      "school_results": [
+        {
+          "school_id": "school:my:borneo-international-school",
+          "result": "strict_indexable_profile_added",
+          "completeness_score": 8,
+          "indexable": true,
+          "unresolved_fields": [
+            "fees.by_year_group"
+          ]
+        },
+        {
+          "school_id": "school:my:lodge-international-school",
+          "result": "strict_provisional_profile_added",
+          "completeness_score": 6,
+          "indexable": false,
+          "unresolved_fields": [
+            "age_range",
+            "fees.by_year_group",
+            "languages.instruction"
+          ]
+        },
+        {
+          "school_id": "school:my:st-josephs-international-school-kuching",
+          "result": "strict_provisional_profile_added",
+          "completeness_score": 7,
+          "indexable": false,
+          "unresolved_fields": [
+            "accreditations",
+            "fees.by_year_group"
+          ]
+        },
+        {
+          "school_id": "school:my:tunku-putra-help-school",
+          "result": "strict_provisional_profile_added",
+          "completeness_score": 6,
+          "indexable": false,
+          "unresolved_fields": [
+            "age_range.min",
+            "fees.by_year_group",
+            "languages.instruction"
+          ]
+        },
+        {
+          "school_id": "school:my:ysiss-petra-jaya",
+          "result": "strict_provisional_profile_added",
+          "completeness_score": 5,
+          "indexable": false,
+          "unresolved_fields": [
+            "age_range",
+            "accreditations",
+            "fees.by_year_group",
+            "languages.instruction"
+          ]
+        },
+        {
+          "school_id": "school:my:ysiss-kuching-12th-mile",
+          "result": "strict_provisional_profile_added",
+          "completeness_score": 5,
+          "indexable": false,
+          "unresolved_fields": [
+            "age_range",
+            "accreditations",
+            "fees.by_year_group",
+            "languages.instruction"
+          ]
+        }
+      ],
+      "source_urls": [
+        "https://www.borneo.edu.my/",
+        "https://www.borneo.edu.my/?pg=about",
+        "https://www.borneo.edu.my/?pg=contact",
+        "https://www.borneo.edu.my/?pg=admiss",
+        "https://www.borneo.edu.my/?pg=acade",
+        "https://www.borneo.edu.my/?pg=faq",
+        "https://lodgeschool.edu.my/international/",
+        "https://lodgeschool.edu.my/contact-us/",
+        "https://lodgeschool.edu.my/admission/",
+        "https://lodgeschool.edu.my/wp-content/uploads/2025/07/FeesScheduleEffective01Jan2026.pdf",
+        "https://stjosephkuching.edu.my/international/",
+        "https://stjosephkuching.edu.my/contact-us/",
+        "https://stjosephkuching.edu.my/international/curriculum/",
+        "https://stjosephkuching.edu.my/admissions/fees/",
+        "https://stjosephkuching.edu.my/staff/",
+        "https://tphs.edu.my/",
+        "https://tphs.edu.my/admission/",
+        "https://tphs.edu.my/curriculum/international-primary/",
+        "https://tphs.edu.my/curriculum/international-secondary/",
+        "https://ysiss.edu.my/",
+        "https://library.ysiss.edu.my/cgi-bin/koha/opac-library.pl?branchcode=YSISSSBW",
+        "https://ysiss.edupage.org/privacy/?eqa=ZXBzbT1pbXByZXN1bQ%3D%3D",
+        "https://ukas.sarawak.gov.my/web/subpage/news_view/33196",
+        "https://sites.google.com/moe-dl.edu.my/spsppdkuching2023/swasta/yayasan-sarawak-international-secondary-school",
+        "https://www.cambridgeinternational.org/why-choose-us/find-a-cambridge-school/?City=Kuching&Location=Malaysia",
+        "https://smips.moe.gov.my/",
+        "https://ysiss.edu.my/contact-us/",
+        "https://ysiss.edu.my/admission/",
+        "https://ysiss.edu.my/fee-structure/",
+        "https://lodgeschool.edu.my/wp-content/uploads/2026/07/FeesScheduleEffective01Jan2027.pdf",
+        "https://www.moe.gov.my/semakan-sekolah-2",
+        "https://tphs.edu.my/curriculum/international-a-level/",
+        "https://tphs.edu.my/who-we-are/",
+        "https://tphs.edu.my/career/",
+        "https://ysiss.edu.my/curriculum/",
+        "https://stjosephkuching.edu.my/admissions/how-to-apply/",
+        "https://drive.google.com/file/d/1MSf2jzDENa0lmrCDZvSnhM93qLyPiFsH/view?usp=sharing"
+      ],
+      "last_run_date": "2026-12-30",
+      "unresolved_conflicts": [],
+      "source_access_blocks": [
+        {
+          "school_id": null,
+          "source_url": "https://smips.moe.gov.my/",
+          "reason": "SMIPS returned no robots.txt response; the Ministry private-education lookup returned HTTP 403 on robots.txt. The permitted Cambridge directory did not expose matching school rows in the cached HTML."
+        },
+        {
+          "school_id": null,
+          "source_url": "https://ukas.sarawak.gov.my/web/subpage/news_view/33196",
+          "reason": "The state communications site returned an HTTP 302 for robots.txt. The school operator’s permitted contact and curriculum pages and the Kuching district education listing supplied alternative campus evidence."
+        },
+        {
+          "school_id": null,
+          "source_url": "https://library.ysiss.edu.my/cgi-bin/koha/opac-library.pl?branchcode=YSISSSBW",
+          "reason": "The operator’s library disallowed the catalog route. The operator’s permitted contact page confirmed both distinct Kuching addresses."
+        },
+        {
+          "school_id": "school:my:borneo-international-school",
+          "source_url": "https://www.borneo.edu.my/?pg=admiss",
+          "reason": "The official 2027 table lists different Malaysian and non-Malaysian rates. The tuition schema has no residency field, so the rates remain in the source rather than appearing without eligibility labels. The visible fee table ends at Year 11; the A-Level pricing is inside an HTML comment."
+        },
+        {
+          "school_id": "school:my:lodge-international-school",
+          "source_url": "https://lodgeschool.edu.my/wp-content/uploads/2026/07/FeesScheduleEffective01Jan2027.pdf",
+          "reason": "The admissions page links the fee schedule effective January 2027. The crawler reached it, but the HTML pipeline rejected application/pdf. The permitted admissions HTML did not provide tuition rates."
+        },
+        {
+          "school_id": "school:my:st-josephs-international-school-kuching",
+          "source_url": "https://stjosephkuching.edu.my/admissions/fees/",
+          "reason": "The school links its fees through Drive. The permitted viewer returned a document title and loading screen without extractable amounts. The school’s permitted admissions HTML gives registration and assessment charges but no tuition schedule."
+        },
+        {
+          "school_id": "school:my:tunku-putra-help-school",
+          "source_url": "https://tphs.edu.my/curriculum/international-primary/",
+          "reason": "The official primary and secondary tables are labelled 2026 and include published rates and bursaries for different student groups. Confirm a dated 2027 schedule and keep student categories explicit."
+        },
+        {
+          "school_id": "school:my:ysiss-petra-jaya",
+          "source_url": "https://ysiss.edu.my/fee-structure/",
+          "reason": "The operator lists household-income bundles covering tuition, meals and textbooks, with no year-group tuition breakdown. Its admissions page also states that the pupil or at least one parent must be Sarawakian."
+        },
+        {
+          "school_id": "school:my:ysiss-kuching-12th-mile",
+          "source_url": "https://ysiss.edu.my/fee-structure/",
+          "reason": "The operator lists household-income bundles covering tuition, meals and textbooks, with no year-group tuition breakdown. Its admissions page also states that the pupil or at least one parent must be Sarawakian."
+        }
+      ],
+      "pending_candidates": [],
+      "sheet_claims_ready": 0,
+      "sheet_claims_imported": 0,
+      "sheet_claims_blocked": 0,
+      "next_action": "Start Miri, Malaysia, with a source-backed campus inventory. Keep the Kuching registration, residency-specific tuition, fee-document and 2027 schedule gaps in the verification backlog."
     }
   ]
 }

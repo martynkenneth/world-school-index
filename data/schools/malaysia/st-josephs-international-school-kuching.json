@@ -1,0 +1,174 @@
+{
+  "id": "my-kuching-st-josephs-international-school-kuching",
+  "name": "St Joseph’s International School Kuching",
+  "former_names": [],
+  "status": "active",
+  "location": {
+    "country": "Malaysia",
+    "city": "Kuching",
+    "district": null,
+    "address": "Lot 419, Section 58, KTLD, Jalan Tan Sri Datuk William Tan, 93450 Kuching, Sarawak, Malaysia",
+    "lat": null,
+    "lng": null
+  },
+  "founded": null,
+  "school_type": null,
+  "curricula": [
+    "Cambridge IGCSE",
+    "A-levels"
+  ],
+  "age_range": {
+    "min": 13,
+    "max": 19
+  },
+  "year_groups": [],
+  "accreditations": [],
+  "fees": {
+    "published": false,
+    "currency": null,
+    "academic_year": null,
+    "fee_basis": null,
+    "by_year_group": [],
+    "additional": {
+      "application": null,
+      "enrolment": null,
+      "capital_levy": null,
+      "bus": null,
+      "lunch": null,
+      "uniform": null
+    },
+    "sibling_discount": null,
+    "early_payment_discount": null
+  },
+  "enrolment": {
+    "nationalities_count": null,
+    "largest_nationality": null,
+    "largest_nationality_pct": null
+  },
+  "staffing": {
+    "avg_class_size": null,
+    "expat_teacher_pct": null
+  },
+  "languages": {
+    "instruction": [
+      "English"
+    ],
+    "offered": [],
+    "eal_provision": {
+      "offered": null,
+      "model": null,
+      "additional_cost": null
+    }
+  },
+  "outcomes": {
+    "ib_average": null,
+    "ib_year": null,
+    "igcse_a_star_a_pct": null,
+    "university_destinations": []
+  },
+  "admissions": {
+    "application_deadline": null,
+    "assessment_required": null,
+    "waitlist": null
+  },
+  "facilities": [],
+  "contact": {
+    "website": "https://stjosephkuching.edu.my/international/",
+    "admissions_url": null,
+    "phone": "+6013-857 3821",
+    "email": "international@stjosephkuching.edu.my"
+  },
+  "provenance": {
+    "name": {
+      "source_url": "https://stjosephkuching.edu.my/contact-us/",
+      "retrieved_date": "2026-12-30",
+      "evidence": "St Joseph’s International School Kuching",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "location.city": {
+      "source_url": "https://stjosephkuching.edu.my/contact-us/",
+      "retrieved_date": "2026-12-30",
+      "evidence": "Lot 419, Section 58, KTLD, Jalan Tan Sri Datuk William Tan, 93450 Kuching, Sarawak, Malaysia",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "location.address": {
+      "source_url": "https://stjosephkuching.edu.my/contact-us/",
+      "retrieved_date": "2026-12-30",
+      "evidence": "Lot 419, Section 58, KTLD, Jalan Tan Sri Datuk William Tan, 93450 Kuching, Sarawak, Malaysia",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "location.country": {
+      "source_url": "https://stjosephkuching.edu.my/contact-us/",
+      "retrieved_date": "2026-12-30",
+      "evidence": "Lot 419, Section 58, KTLD, Jalan Tan Sri Datuk William Tan, 93450 Kuching, Sarawak, Malaysia",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "curricula[0]": {
+      "source_url": "https://stjosephkuching.edu.my/international/",
+      "retrieved_date": "2026-12-30",
+      "evidence": "Cambridge IGCSE",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "curricula[1]": {
+      "source_url": "https://stjosephkuching.edu.my/international/",
+      "retrieved_date": "2026-12-30",
+      "evidence": "A-levels",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "age_range.min": {
+      "source_url": "https://stjosephkuching.edu.my/staff/",
+      "retrieved_date": "2026-12-30",
+      "evidence": "St Joseph’s International School Kuching (For students ages 13 to 19).",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "age_range.max": {
+      "source_url": "https://stjosephkuching.edu.my/staff/",
+      "retrieved_date": "2026-12-30",
+      "evidence": "St Joseph’s International School Kuching (For students ages 13 to 19).",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "languages.instruction[0]": {
+      "source_url": "https://stjosephkuching.edu.my/international/",
+      "retrieved_date": "2026-12-30",
+      "evidence": "All subjects will be taught using English as the medium of instruction.",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "contact.phone": {
+      "source_url": "https://stjosephkuching.edu.my/contact-us/",
+      "retrieved_date": "2026-12-30",
+      "evidence": "+6013-857 3821",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "contact.email": {
+      "source_url": "https://stjosephkuching.edu.my/contact-us/",
+      "retrieved_date": "2026-12-30",
+      "evidence": "international@stjosephkuching.edu.my",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    }
+  },
+  "completeness_score": 7,
+  "indexable": false,
+  "last_verified": "2026-12-30"
+}

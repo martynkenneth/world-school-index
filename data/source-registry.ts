@@ -135,4 +135,13 @@ export const globalSourceRegistry: DiscoverySource[] = [
     useFor: ["candidate discovery","operator and campus identity screening"],
     reviewCadenceDays: 90,
   },
+  {
+    id: "kuching-district-education-ysiss",
+    name: "Kuching District Education Office private school listing",
+    url: "https://sites.google.com/moe-dl.edu.my/spsppdkuching2023/swasta/yayasan-sarawak-international-secondary-school",
+    authority: "government",
+    geographicScope: "Kuching, Malaysia",
+    useFor: ["campus identity verification", "campus location screening"],
+    reviewCadenceDays: 90,
+  },
 ];

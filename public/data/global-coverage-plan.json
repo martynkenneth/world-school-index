@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedOn": "2026-12-29",
+  "generatedOn": "2026-12-30",
   "countries": [
     {
       "name": "Vietnam",
@@ -39,7 +39,7 @@
       "region": "Southeast Asia",
       "stage": "published",
       "stageLabel": "Published · expanding",
-      "nextStep": "Start the Kuching candidate inventory and retain the recorded Melaka access and evidence gaps.",
+      "nextStep": "Start the Miri candidate inventory and retain the recorded Kuching registration and tuition evidence gaps.",
       "wave": 2
     },
     {
@@ -278,6 +278,18 @@
       "useFor": [
         "candidate discovery",
         "operator and campus identity screening"
+      ],
+      "reviewCadenceDays": 90
+    },
+    {
+      "id": "kuching-district-education-ysiss",
+      "name": "Kuching District Education Office private school listing",
+      "url": "https://sites.google.com/moe-dl.edu.my/spsppdkuching2023/swasta/yayasan-sarawak-international-secondary-school",
+      "authority": "government",
+      "geographicScope": "Kuching, Malaysia",
+      "useFor": [
+        "campus identity verification",
+        "campus location screening"
       ],
       "reviewCadenceDays": 90
     }

@@ -1,8 +1,8 @@
 {
   "schemaVersion": "2.0",
-  "generatedOn": "2026-12-29",
+  "generatedOn": "2026-12-30",
   "country": "Malaysia",
-  "recordCount": 43,
+  "recordCount": 49,
   "coverage": {
     "name": "Malaysia",
     "slug": "malaysia",
@@ -10,7 +10,7 @@
     "region": "Southeast Asia",
     "stage": "published",
     "stageLabel": "Published · expanding",
-    "nextStep": "Start the Kuching candidate inventory and retain the recorded Melaka access and evidence gaps.",
+    "nextStep": "Start the Miri candidate inventory and retain the recorded Kuching registration and tuition evidence gaps.",
     "wave": 2
   },
   "entities": {
@@ -398,6 +398,60 @@
         "canonicalName": "Planetarium International School Melaka",
         "shortName": "Planetarium International School Melaka",
         "slug": "planetarium-international-school-melaka",
+        "countryCode": "MY",
+        "status": "operating",
+        "ownership": "Not published by the school"
+      },
+      {
+        "id": "school:my:borneo-international-school",
+        "canonicalName": "Borneo International School",
+        "shortName": "Borneo International School",
+        "slug": "borneo-international-school",
+        "countryCode": "MY",
+        "status": "operating",
+        "ownership": "Not published by the school"
+      },
+      {
+        "id": "school:my:lodge-international-school",
+        "canonicalName": "Lodge International School",
+        "shortName": "Lodge International School",
+        "slug": "lodge-international-school",
+        "countryCode": "MY",
+        "status": "operating",
+        "ownership": "Not published by the school"
+      },
+      {
+        "id": "school:my:st-josephs-international-school-kuching",
+        "canonicalName": "St Joseph’s International School Kuching",
+        "shortName": "St Joseph’s International School Kuching",
+        "slug": "st-josephs-international-school-kuching",
+        "countryCode": "MY",
+        "status": "operating",
+        "ownership": "Not published by the school"
+      },
+      {
+        "id": "school:my:tunku-putra-help-school",
+        "canonicalName": "Tunku Putra-HELP School",
+        "shortName": "Tunku Putra-HELP School",
+        "slug": "tunku-putra-help-school",
+        "countryCode": "MY",
+        "status": "operating",
+        "ownership": "Not published by the school"
+      },
+      {
+        "id": "school:my:ysiss-petra-jaya",
+        "canonicalName": "YSISS Petra Jaya",
+        "shortName": "YSISS Petra Jaya",
+        "slug": "ysiss-petra-jaya",
+        "countryCode": "MY",
+        "status": "operating",
+        "ownership": "Not published by the school"
+      },
+      {
+        "id": "school:my:ysiss-kuching-12th-mile",
+        "canonicalName": "YSISS Kuching (12th Mile Campus)",
+        "shortName": "YSISS Kuching (12th Mile Campus)",
+        "slug": "ysiss-kuching-12th-mile",
         "countryCode": "MY",
         "status": "operating",
         "ownership": "Not published by the school"
@@ -832,6 +886,66 @@
         "city": "Melaka",
         "citySlug": "melaka",
         "region": "Melaka",
+        "campusType": "unknown"
+      },
+      {
+        "id": "campus:my:borneo-international-school:main",
+        "schoolId": "school:my:borneo-international-school",
+        "name": "Borneo International School main campus",
+        "countryCode": "MY",
+        "city": "Kuching",
+        "citySlug": "kuching",
+        "region": "Sarawak",
+        "campusType": "unknown"
+      },
+      {
+        "id": "campus:my:lodge-international-school:main",
+        "schoolId": "school:my:lodge-international-school",
+        "name": "Lodge International School main campus",
+        "countryCode": "MY",
+        "city": "Kuching",
+        "citySlug": "kuching",
+        "region": "Sarawak",
+        "campusType": "unknown"
+      },
+      {
+        "id": "campus:my:st-josephs-international-school-kuching:main",
+        "schoolId": "school:my:st-josephs-international-school-kuching",
+        "name": "St Joseph’s International School Kuching main campus",
+        "countryCode": "MY",
+        "city": "Kuching",
+        "citySlug": "kuching",
+        "region": "Sarawak",
+        "campusType": "unknown"
+      },
+      {
+        "id": "campus:my:tunku-putra-help-school:main",
+        "schoolId": "school:my:tunku-putra-help-school",
+        "name": "Tunku Putra-HELP School main campus",
+        "countryCode": "MY",
+        "city": "Kuching",
+        "citySlug": "kuching",
+        "region": "Sarawak",
+        "campusType": "unknown"
+      },
+      {
+        "id": "campus:my:ysiss-petra-jaya:main",
+        "schoolId": "school:my:ysiss-petra-jaya",
+        "name": "YSISS Petra Jaya main campus",
+        "countryCode": "MY",
+        "city": "Kuching",
+        "citySlug": "kuching",
+        "region": "Sarawak",
+        "campusType": "unknown"
+      },
+      {
+        "id": "campus:my:ysiss-kuching-12th-mile:main",
+        "schoolId": "school:my:ysiss-kuching-12th-mile",
+        "name": "YSISS Kuching (12th Mile Campus) main campus",
+        "countryCode": "MY",
+        "city": "Kuching",
+        "citySlug": "kuching",
+        "region": "Sarawak",
         "campusType": "unknown"
       }
     ],
@@ -1381,6 +1495,118 @@
         "campusId": "campus:my:planetarium-international-school-melaka:main",
         "programme": "Cambridge IGCSE",
         "sourceId": "source:my:planetarium-international-school-melaka:official"
+      },
+      {
+        "id": "programme:my:borneo-international-school:1",
+        "schoolId": "school:my:borneo-international-school",
+        "campusId": "campus:my:borneo-international-school:main",
+        "programme": "Cambridge Primary",
+        "sourceId": "source:my:borneo-international-school:official"
+      },
+      {
+        "id": "programme:my:borneo-international-school:2",
+        "schoolId": "school:my:borneo-international-school",
+        "campusId": "campus:my:borneo-international-school:main",
+        "programme": "Cambridge Secondary",
+        "sourceId": "source:my:borneo-international-school:official"
+      },
+      {
+        "id": "programme:my:borneo-international-school:3",
+        "schoolId": "school:my:borneo-international-school",
+        "campusId": "campus:my:borneo-international-school:main",
+        "programme": "Cambridge Advanced Level",
+        "sourceId": "source:my:borneo-international-school:official"
+      },
+      {
+        "id": "programme:my:lodge-international-school:1",
+        "schoolId": "school:my:lodge-international-school",
+        "campusId": "campus:my:lodge-international-school:main",
+        "programme": "Cambridge Primary",
+        "sourceId": "source:my:lodge-international-school:official"
+      },
+      {
+        "id": "programme:my:lodge-international-school:2",
+        "schoolId": "school:my:lodge-international-school",
+        "campusId": "campus:my:lodge-international-school:main",
+        "programme": "Cambridge Lower Secondary",
+        "sourceId": "source:my:lodge-international-school:official"
+      },
+      {
+        "id": "programme:my:lodge-international-school:3",
+        "schoolId": "school:my:lodge-international-school",
+        "campusId": "campus:my:lodge-international-school:main",
+        "programme": "Cambridge IGCSE",
+        "sourceId": "source:my:lodge-international-school:official"
+      },
+      {
+        "id": "programme:my:lodge-international-school:4",
+        "schoolId": "school:my:lodge-international-school",
+        "campusId": "campus:my:lodge-international-school:main",
+        "programme": "Cambridge International A-Levels",
+        "sourceId": "source:my:lodge-international-school:official"
+      },
+      {
+        "id": "programme:my:st-josephs-international-school-kuching:1",
+        "schoolId": "school:my:st-josephs-international-school-kuching",
+        "campusId": "campus:my:st-josephs-international-school-kuching:main",
+        "programme": "Cambridge IGCSE",
+        "sourceId": "source:my:st-josephs-international-school-kuching:official"
+      },
+      {
+        "id": "programme:my:st-josephs-international-school-kuching:2",
+        "schoolId": "school:my:st-josephs-international-school-kuching",
+        "campusId": "campus:my:st-josephs-international-school-kuching:main",
+        "programme": "A-levels",
+        "sourceId": "source:my:st-josephs-international-school-kuching:official"
+      },
+      {
+        "id": "programme:my:tunku-putra-help-school:1",
+        "schoolId": "school:my:tunku-putra-help-school",
+        "campusId": "campus:my:tunku-putra-help-school:main",
+        "programme": "Cambridge Curriculum",
+        "sourceId": "source:my:tunku-putra-help-school:official"
+      },
+      {
+        "id": "programme:my:tunku-putra-help-school:2",
+        "schoolId": "school:my:tunku-putra-help-school",
+        "campusId": "campus:my:tunku-putra-help-school:main",
+        "programme": "International Primary Curriculum (IPC)",
+        "sourceId": "source:my:tunku-putra-help-school:official"
+      },
+      {
+        "id": "programme:my:tunku-putra-help-school:3",
+        "schoolId": "school:my:tunku-putra-help-school",
+        "campusId": "campus:my:tunku-putra-help-school:main",
+        "programme": "International General Certificate of Secondary Education (IGCSE)",
+        "sourceId": "source:my:tunku-putra-help-school:official"
+      },
+      {
+        "id": "programme:my:ysiss-petra-jaya:1",
+        "schoolId": "school:my:ysiss-petra-jaya",
+        "campusId": "campus:my:ysiss-petra-jaya:main",
+        "programme": "Cambridge Lower Secondary",
+        "sourceId": "source:my:ysiss-petra-jaya:official"
+      },
+      {
+        "id": "programme:my:ysiss-petra-jaya:2",
+        "schoolId": "school:my:ysiss-petra-jaya",
+        "campusId": "campus:my:ysiss-petra-jaya:main",
+        "programme": "Cambridge IGCSE",
+        "sourceId": "source:my:ysiss-petra-jaya:official"
+      },
+      {
+        "id": "programme:my:ysiss-kuching-12th-mile:1",
+        "schoolId": "school:my:ysiss-kuching-12th-mile",
+        "campusId": "campus:my:ysiss-kuching-12th-mile:main",
+        "programme": "Cambridge Lower Secondary",
+        "sourceId": "source:my:ysiss-kuching-12th-mile:official"
+      },
+      {
+        "id": "programme:my:ysiss-kuching-12th-mile:2",
+        "schoolId": "school:my:ysiss-kuching-12th-mile",
+        "campusId": "campus:my:ysiss-kuching-12th-mile:main",
+        "programme": "Cambridge IGCSE",
+        "sourceId": "source:my:ysiss-kuching-12th-mile:official"
       }
     ],
     "accreditations": [
@@ -1473,6 +1699,27 @@
         "schoolId": "school:my:uum-international-secondary-school-melaka",
         "accreditation": "Cambridge",
         "sourceId": "source:my:uum-international-secondary-school-melaka:official",
+        "status": "recorded"
+      },
+      {
+        "id": "accreditation:my:borneo-international-school:1",
+        "schoolId": "school:my:borneo-international-school",
+        "accreditation": "Cambridge University International Examinations (CIE)",
+        "sourceId": "source:my:borneo-international-school:official",
+        "status": "recorded"
+      },
+      {
+        "id": "accreditation:my:lodge-international-school:1",
+        "schoolId": "school:my:lodge-international-school",
+        "accreditation": "University of Cambridge",
+        "sourceId": "source:my:lodge-international-school:official",
+        "status": "recorded"
+      },
+      {
+        "id": "accreditation:my:tunku-putra-help-school:1",
+        "schoolId": "school:my:tunku-putra-help-school",
+        "accreditation": "IPC",
+        "sourceId": "source:my:tunku-putra-help-school:official",
         "status": "recorded"
       }
     ],
@@ -2121,6 +2368,96 @@
           "age-range",
           "language"
         ]
+      },
+      {
+        "id": "source:my:borneo-international-school:official",
+        "schoolId": "school:my:borneo-international-school",
+        "type": "official-school",
+        "publisher": "Borneo International School",
+        "url": "https://www.borneo.edu.my/?pg=about",
+        "observedOn": "2026-12-30",
+        "supports": [
+          "identity",
+          "location",
+          "curriculum",
+          "age-range",
+          "language"
+        ]
+      },
+      {
+        "id": "source:my:lodge-international-school:official",
+        "schoolId": "school:my:lodge-international-school",
+        "type": "official-school",
+        "publisher": "Lodge International School",
+        "url": "https://lodgeschool.edu.my/international/",
+        "observedOn": "2026-12-30",
+        "supports": [
+          "identity",
+          "location",
+          "curriculum",
+          "age-range",
+          "language"
+        ]
+      },
+      {
+        "id": "source:my:st-josephs-international-school-kuching:official",
+        "schoolId": "school:my:st-josephs-international-school-kuching",
+        "type": "official-school",
+        "publisher": "St Joseph’s International School Kuching",
+        "url": "https://stjosephkuching.edu.my/contact-us/",
+        "observedOn": "2026-12-30",
+        "supports": [
+          "identity",
+          "location",
+          "curriculum",
+          "age-range",
+          "language"
+        ]
+      },
+      {
+        "id": "source:my:tunku-putra-help-school:official",
+        "schoolId": "school:my:tunku-putra-help-school",
+        "type": "official-school",
+        "publisher": "Tunku Putra-HELP School",
+        "url": "https://tphs.edu.my/",
+        "observedOn": "2026-12-30",
+        "supports": [
+          "identity",
+          "location",
+          "curriculum",
+          "age-range",
+          "language"
+        ]
+      },
+      {
+        "id": "source:my:ysiss-petra-jaya:official",
+        "schoolId": "school:my:ysiss-petra-jaya",
+        "type": "official-school",
+        "publisher": "YSISS Petra Jaya",
+        "url": "https://ysiss.edu.my/contact-us/",
+        "observedOn": "2026-12-30",
+        "supports": [
+          "identity",
+          "location",
+          "curriculum",
+          "age-range",
+          "language"
+        ]
+      },
+      {
+        "id": "source:my:ysiss-kuching-12th-mile:official",
+        "schoolId": "school:my:ysiss-kuching-12th-mile",
+        "type": "official-school",
+        "publisher": "YSISS Kuching (12th Mile Campus)",
+        "url": "https://ysiss.edu.my/contact-us/",
+        "observedOn": "2026-12-30",
+        "supports": [
+          "identity",
+          "location",
+          "curriculum",
+          "age-range",
+          "language"
+        ]
       }
     ],
     "verifications": [
@@ -2509,6 +2846,60 @@
         "verifiedOn": "2026-12-29",
         "sourceIds": [
           "source:my:planetarium-international-school-melaka:official"
+        ]
+      },
+      {
+        "id": "verification:my:borneo-international-school:2026-12-30",
+        "schoolId": "school:my:borneo-international-school",
+        "level": "core",
+        "verifiedOn": "2026-12-30",
+        "sourceIds": [
+          "source:my:borneo-international-school:official"
+        ]
+      },
+      {
+        "id": "verification:my:lodge-international-school:2026-12-30",
+        "schoolId": "school:my:lodge-international-school",
+        "level": "core",
+        "verifiedOn": "2026-12-30",
+        "sourceIds": [
+          "source:my:lodge-international-school:official"
+        ]
+      },
+      {
+        "id": "verification:my:st-josephs-international-school-kuching:2026-12-30",
+        "schoolId": "school:my:st-josephs-international-school-kuching",
+        "level": "core",
+        "verifiedOn": "2026-12-30",
+        "sourceIds": [
+          "source:my:st-josephs-international-school-kuching:official"
+        ]
+      },
+      {
+        "id": "verification:my:tunku-putra-help-school:2026-12-30",
+        "schoolId": "school:my:tunku-putra-help-school",
+        "level": "core",
+        "verifiedOn": "2026-12-30",
+        "sourceIds": [
+          "source:my:tunku-putra-help-school:official"
+        ]
+      },
+      {
+        "id": "verification:my:ysiss-petra-jaya:2026-12-30",
+        "schoolId": "school:my:ysiss-petra-jaya",
+        "level": "core",
+        "verifiedOn": "2026-12-30",
+        "sourceIds": [
+          "source:my:ysiss-petra-jaya:official"
+        ]
+      },
+      {
+        "id": "verification:my:ysiss-kuching-12th-mile:2026-12-30",
+        "schoolId": "school:my:ysiss-kuching-12th-mile",
+        "level": "core",
+        "verifiedOn": "2026-12-30",
+        "sourceIds": [
+          "source:my:ysiss-kuching-12th-mile:official"
         ]
       }
     ]
@@ -3562,6 +3953,160 @@
       "website": "https://www.pism.edu.my/",
       "sourceUrl": "https://www.pism.edu.my/about-us/",
       "verifiedOn": "2026-12-29",
+      "indexable": false
+    },
+    {
+      "name": "Borneo International School",
+      "shortName": "Borneo International School",
+      "slug": "borneo-international-school",
+      "country": "Malaysia",
+      "countrySlug": "malaysia",
+      "countryCode": "MY",
+      "city": "Kuching",
+      "citySlug": "kuching",
+      "region": "Sarawak",
+      "curricula": [
+        "Cambridge Primary",
+        "Cambridge Secondary",
+        "Cambridge Advanced Level"
+      ],
+      "ageRange": "6–19",
+      "language": "English",
+      "schoolType": "Not published by the school",
+      "ownership": "Not published by the school",
+      "accreditation": [
+        "Cambridge University International Examinations (CIE)"
+      ],
+      "website": "https://www.borneo.edu.my/",
+      "sourceUrl": "https://www.borneo.edu.my/?pg=about",
+      "verifiedOn": "2026-12-30",
+      "indexable": true
+    },
+    {
+      "name": "Lodge International School",
+      "shortName": "Lodge International School",
+      "slug": "lodge-international-school",
+      "country": "Malaysia",
+      "countrySlug": "malaysia",
+      "countryCode": "MY",
+      "city": "Kuching",
+      "citySlug": "kuching",
+      "region": "Sarawak",
+      "curricula": [
+        "Cambridge Primary",
+        "Cambridge Lower Secondary",
+        "Cambridge IGCSE",
+        "Cambridge International A-Levels"
+      ],
+      "ageRange": "Not published by the school",
+      "language": "Not published by the school",
+      "schoolType": "Not published by the school",
+      "ownership": "Not published by the school",
+      "accreditation": [
+        "University of Cambridge"
+      ],
+      "website": "https://lodgeschool.edu.my/",
+      "sourceUrl": "https://lodgeschool.edu.my/international/",
+      "verifiedOn": "2026-12-30",
+      "indexable": false
+    },
+    {
+      "name": "St Joseph’s International School Kuching",
+      "shortName": "St Joseph’s International School Kuching",
+      "slug": "st-josephs-international-school-kuching",
+      "country": "Malaysia",
+      "countrySlug": "malaysia",
+      "countryCode": "MY",
+      "city": "Kuching",
+      "citySlug": "kuching",
+      "region": "Sarawak",
+      "curricula": [
+        "Cambridge IGCSE",
+        "A-levels"
+      ],
+      "ageRange": "13–19",
+      "language": "English",
+      "schoolType": "Not published by the school",
+      "ownership": "Not published by the school",
+      "accreditation": [],
+      "website": "https://stjosephkuching.edu.my/international/",
+      "sourceUrl": "https://stjosephkuching.edu.my/contact-us/",
+      "verifiedOn": "2026-12-30",
+      "indexable": false
+    },
+    {
+      "name": "Tunku Putra-HELP School",
+      "shortName": "Tunku Putra-HELP School",
+      "slug": "tunku-putra-help-school",
+      "country": "Malaysia",
+      "countrySlug": "malaysia",
+      "countryCode": "MY",
+      "city": "Kuching",
+      "citySlug": "kuching",
+      "region": "Sarawak",
+      "curricula": [
+        "Cambridge Curriculum",
+        "International Primary Curriculum (IPC)",
+        "International General Certificate of Secondary Education (IGCSE)"
+      ],
+      "ageRange": "Not published by the school",
+      "language": "Not published by the school",
+      "schoolType": "Not published by the school",
+      "ownership": "Not published by the school",
+      "accreditation": [
+        "IPC"
+      ],
+      "website": "https://tphs.edu.my/",
+      "sourceUrl": "https://tphs.edu.my/",
+      "verifiedOn": "2026-12-30",
+      "indexable": false
+    },
+    {
+      "name": "YSISS Petra Jaya",
+      "shortName": "YSISS Petra Jaya",
+      "slug": "ysiss-petra-jaya",
+      "country": "Malaysia",
+      "countrySlug": "malaysia",
+      "countryCode": "MY",
+      "city": "Kuching",
+      "citySlug": "kuching",
+      "region": "Sarawak",
+      "curricula": [
+        "Cambridge Lower Secondary",
+        "Cambridge IGCSE"
+      ],
+      "ageRange": "Not published by the school",
+      "language": "Not published by the school",
+      "schoolType": "Not published by the school",
+      "ownership": "Not published by the school",
+      "accreditation": [],
+      "website": "https://ysiss.edu.my/",
+      "sourceUrl": "https://ysiss.edu.my/contact-us/",
+      "verifiedOn": "2026-12-30",
+      "indexable": false
+    },
+    {
+      "name": "YSISS Kuching (12th Mile Campus)",
+      "shortName": "YSISS Kuching (12th Mile Campus)",
+      "slug": "ysiss-kuching-12th-mile",
+      "country": "Malaysia",
+      "countrySlug": "malaysia",
+      "countryCode": "MY",
+      "city": "Kuching",
+      "citySlug": "kuching",
+      "region": "Sarawak",
+      "curricula": [
+        "Cambridge Lower Secondary",
+        "Cambridge IGCSE"
+      ],
+      "ageRange": "Not published by the school",
+      "language": "Not published by the school",
+      "schoolType": "Not published by the school",
+      "ownership": "Not published by the school",
+      "accreditation": [],
+      "website": "https://ysiss.edu.my/",
+      "sourceUrl": "https://ysiss.edu.my/contact-us/",
+      "verifiedOn": "2026-12-30",
       "indexable": false
     }
   ]

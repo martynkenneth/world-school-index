@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-29",
+  "updated_at": "2026-12-30",
   "topic_rotation": [
     "living-in-the-city-orientation",
     "culture-and-etiquette",
@@ -169,6 +169,14 @@
       "country": "Malaysia",
       "city": "Melaka",
       "city_slug": "melaka",
+      "completed_articles": [],
+      "unresolved_questions": [],
+      "next_recommended_topic": "living-in-the-city-orientation"
+    },
+    {
+      "country": "Malaysia",
+      "city": "Kuching",
+      "city_slug": "kuching",
       "completed_articles": [],
       "unresolved_questions": [],
       "next_recommended_topic": "living-in-the-city-orientation"

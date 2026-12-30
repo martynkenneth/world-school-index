@@ -1,0 +1,20 @@
+{
+  "id": "my-kuching-tunku-putra-help-school",
+  "status": "active",
+  "fetch_log": "data/raw/malaysia/kuching-2026-12-30/2026-12-30-combined.fetch.json",
+  "output": "data/schools/malaysia/tunku-putra-help-school.json",
+  "claims": [
+    {"path":"contact.website","value":"https://tphs.edu.my/"},
+    {"path":"name","value":"Tunku Putra-HELP School","source_url":"https://tphs.edu.my/who-we-are/","retrieved_date":"2026-12-30","evidence":"Tunku Putra-HELP School"},
+    {"path":"location.city","value":"Kuching","source_url":"https://tphs.edu.my/","retrieved_date":"2026-12-30","evidence":"The NorthBank, Kuching-Samarahan Expressway Tabuan Jaya Kuching, Sarawak"},
+    {"path":"location.address","value":"The NorthBank, Kuching-Samarahan Expressway Tabuan Jaya Kuching, Sarawak","source_url":"https://tphs.edu.my/","retrieved_date":"2026-12-30","evidence":"The NorthBank, Kuching-Samarahan Expressway Tabuan Jaya Kuching, Sarawak"},
+    {"path":"location.country","value":"Malaysia","source_url":"https://tphs.edu.my/career/","retrieved_date":"2026-12-30","evidence":"Living in Kuching, Malaysia"},
+    {"path":"curricula[0]","value":"Cambridge Curriculum","source_url":"https://tphs.edu.my/curriculum/international-primary/","retrieved_date":"2026-12-30","evidence":"Cambridge Curriculum"},
+    {"path":"curricula[1]","value":"International Primary Curriculum (IPC)","source_url":"https://tphs.edu.my/curriculum/international-primary/","retrieved_date":"2026-12-30","evidence":"International Primary Curriculum (IPC)"},
+    {"path":"curricula[2]","value":"International General Certificate of Secondary Education (IGCSE)","source_url":"https://tphs.edu.my/curriculum/international-secondary/","retrieved_date":"2026-12-30","evidence":"International General Certificate of Secondary Education (IGCSE)"},
+    {"path":"age_range.max","value":19,"source_url":"https://tphs.edu.my/","retrieved_date":"2026-12-30","evidence":"International A Level 17 - 19 Years Old"},
+    {"path":"accreditations[0].body","value":"IPC","source_url":"https://tphs.edu.my/curriculum/international-primary/","retrieved_date":"2026-12-30","evidence":"first and only school in Borneo to receive IPC esteemed accreditation."},
+    {"path":"contact.phone","value":"+6082 539 799","source_url":"https://tphs.edu.my/","retrieved_date":"2026-12-30","evidence":"+6082 539 799"},
+    {"path":"contact.email","value":"enquiry@tphs.edu.my","source_url":"https://tphs.edu.my/","retrieved_date":"2026-12-30","evidence":"enquiry@tphs.edu.my"}
+  ]
+}
