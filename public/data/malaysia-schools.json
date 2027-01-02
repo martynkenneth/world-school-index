@@ -1,8 +1,8 @@
 {
   "schemaVersion": "2.0",
-  "generatedOn": "2026-12-30",
+  "generatedOn": "2026-12-31",
   "country": "Malaysia",
-  "recordCount": 49,
+  "recordCount": 51,
   "coverage": {
     "name": "Malaysia",
     "slug": "malaysia",
@@ -10,7 +10,7 @@
     "region": "Southeast Asia",
     "stage": "published",
     "stageLabel": "Published · expanding",
-    "nextStep": "Start the Miri candidate inventory and retain the recorded Kuching registration and tuition evidence gaps.",
+    "nextStep": "Start the Sibu candidate inventory and retain the Miri registration, tuition, entry-age and planned-campus evidence gaps.",
     "wave": 2
   },
   "entities": {
@@ -452,6 +452,24 @@
         "canonicalName": "YSISS Kuching (12th Mile Campus)",
         "shortName": "YSISS Kuching (12th Mile Campus)",
         "slug": "ysiss-kuching-12th-mile",
+        "countryCode": "MY",
+        "status": "operating",
+        "ownership": "Not published by the school"
+      },
+      {
+        "id": "school:my:knewton-global-schools-miri",
+        "canonicalName": "Knewton Global Schools, Miri",
+        "shortName": "Knewton Global Schools, Miri",
+        "slug": "knewton-global-schools-miri",
+        "countryCode": "MY",
+        "status": "operating",
+        "ownership": "Not published by the school"
+      },
+      {
+        "id": "school:my:riam-hill-international-secondary-school",
+        "canonicalName": "Riam Hill International Secondary School",
+        "shortName": "Riam Hill International Secondary School",
+        "slug": "riam-hill-international-secondary-school",
         "countryCode": "MY",
         "status": "operating",
         "ownership": "Not published by the school"
@@ -945,6 +963,26 @@
         "countryCode": "MY",
         "city": "Kuching",
         "citySlug": "kuching",
+        "region": "Sarawak",
+        "campusType": "unknown"
+      },
+      {
+        "id": "campus:my:knewton-global-schools-miri:main",
+        "schoolId": "school:my:knewton-global-schools-miri",
+        "name": "Knewton Global Schools, Miri main campus",
+        "countryCode": "MY",
+        "city": "Miri",
+        "citySlug": "miri",
+        "region": "Sarawak",
+        "campusType": "unknown"
+      },
+      {
+        "id": "campus:my:riam-hill-international-secondary-school:main",
+        "schoolId": "school:my:riam-hill-international-secondary-school",
+        "name": "Riam Hill International Secondary School main campus",
+        "countryCode": "MY",
+        "city": "Miri",
+        "citySlug": "miri",
         "region": "Sarawak",
         "campusType": "unknown"
       }
@@ -1607,6 +1645,41 @@
         "campusId": "campus:my:ysiss-kuching-12th-mile:main",
         "programme": "Cambridge IGCSE",
         "sourceId": "source:my:ysiss-kuching-12th-mile:official"
+      },
+      {
+        "id": "programme:my:knewton-global-schools-miri:1",
+        "schoolId": "school:my:knewton-global-schools-miri",
+        "campusId": "campus:my:knewton-global-schools-miri:main",
+        "programme": "English National Curriculum",
+        "sourceId": "source:my:knewton-global-schools-miri:official"
+      },
+      {
+        "id": "programme:my:knewton-global-schools-miri:2",
+        "schoolId": "school:my:knewton-global-schools-miri",
+        "campusId": "campus:my:knewton-global-schools-miri:main",
+        "programme": "International Primary Curriculum (IPC)",
+        "sourceId": "source:my:knewton-global-schools-miri:official"
+      },
+      {
+        "id": "programme:my:knewton-global-schools-miri:3",
+        "schoolId": "school:my:knewton-global-schools-miri",
+        "campusId": "campus:my:knewton-global-schools-miri:main",
+        "programme": "International General Certificate of Secondary Education (IGCSE)",
+        "sourceId": "source:my:knewton-global-schools-miri:official"
+      },
+      {
+        "id": "programme:my:riam-hill-international-secondary-school:1",
+        "schoolId": "school:my:riam-hill-international-secondary-school",
+        "campusId": "campus:my:riam-hill-international-secondary-school:main",
+        "programme": "Cambridge Lower Secondary",
+        "sourceId": "source:my:riam-hill-international-secondary-school:official"
+      },
+      {
+        "id": "programme:my:riam-hill-international-secondary-school:2",
+        "schoolId": "school:my:riam-hill-international-secondary-school",
+        "campusId": "campus:my:riam-hill-international-secondary-school:main",
+        "programme": "Cambridge International General Certificate of Secondary Education (IGCSE)",
+        "sourceId": "source:my:riam-hill-international-secondary-school:official"
       }
     ],
     "accreditations": [
@@ -1720,6 +1793,20 @@
         "schoolId": "school:my:tunku-putra-help-school",
         "accreditation": "IPC",
         "sourceId": "source:my:tunku-putra-help-school:official",
+        "status": "recorded"
+      },
+      {
+        "id": "accreditation:my:knewton-global-schools-miri:1",
+        "schoolId": "school:my:knewton-global-schools-miri",
+        "accreditation": "Cambridge",
+        "sourceId": "source:my:knewton-global-schools-miri:official",
+        "status": "recorded"
+      },
+      {
+        "id": "accreditation:my:riam-hill-international-secondary-school:1",
+        "schoolId": "school:my:riam-hill-international-secondary-school",
+        "accreditation": "Cambridge Assessment International Education",
+        "sourceId": "source:my:riam-hill-international-secondary-school:official",
         "status": "recorded"
       }
     ],
@@ -2458,6 +2545,36 @@
           "age-range",
           "language"
         ]
+      },
+      {
+        "id": "source:my:knewton-global-schools-miri:official",
+        "schoolId": "school:my:knewton-global-schools-miri",
+        "type": "official-school",
+        "publisher": "Knewton Global Schools, Miri",
+        "url": "https://mir.knewton.edu.my/contact-us/",
+        "observedOn": "2026-12-31",
+        "supports": [
+          "identity",
+          "location",
+          "curriculum",
+          "age-range",
+          "language"
+        ]
+      },
+      {
+        "id": "source:my:riam-hill-international-secondary-school:official",
+        "schoolId": "school:my:riam-hill-international-secondary-school",
+        "type": "official-school",
+        "publisher": "Riam Hill International Secondary School",
+        "url": "https://rhiss.edu.my/contact/",
+        "observedOn": "2026-12-31",
+        "supports": [
+          "identity",
+          "location",
+          "curriculum",
+          "age-range",
+          "language"
+        ]
       }
     ],
     "verifications": [
@@ -2900,6 +3017,24 @@
         "verifiedOn": "2026-12-30",
         "sourceIds": [
           "source:my:ysiss-kuching-12th-mile:official"
+        ]
+      },
+      {
+        "id": "verification:my:knewton-global-schools-miri:2026-12-31",
+        "schoolId": "school:my:knewton-global-schools-miri",
+        "level": "core",
+        "verifiedOn": "2026-12-31",
+        "sourceIds": [
+          "source:my:knewton-global-schools-miri:official"
+        ]
+      },
+      {
+        "id": "verification:my:riam-hill-international-secondary-school:2026-12-31",
+        "schoolId": "school:my:riam-hill-international-secondary-school",
+        "level": "core",
+        "verifiedOn": "2026-12-31",
+        "sourceIds": [
+          "source:my:riam-hill-international-secondary-school:official"
         ]
       }
     ]
@@ -4107,6 +4242,59 @@
       "website": "https://ysiss.edu.my/",
       "sourceUrl": "https://ysiss.edu.my/contact-us/",
       "verifiedOn": "2026-12-30",
+      "indexable": false
+    },
+    {
+      "name": "Knewton Global Schools, Miri",
+      "shortName": "Knewton Global Schools, Miri",
+      "slug": "knewton-global-schools-miri",
+      "country": "Malaysia",
+      "countrySlug": "malaysia",
+      "countryCode": "MY",
+      "city": "Miri",
+      "citySlug": "miri",
+      "region": "Sarawak",
+      "curricula": [
+        "English National Curriculum",
+        "International Primary Curriculum (IPC)",
+        "International General Certificate of Secondary Education (IGCSE)"
+      ],
+      "ageRange": "Not published by the school",
+      "language": "English",
+      "schoolType": "Not published by the school",
+      "ownership": "Not published by the school",
+      "accreditation": [
+        "Cambridge"
+      ],
+      "website": "https://mir.knewton.edu.my/",
+      "sourceUrl": "https://mir.knewton.edu.my/contact-us/",
+      "verifiedOn": "2026-12-31",
+      "indexable": false
+    },
+    {
+      "name": "Riam Hill International Secondary School",
+      "shortName": "Riam Hill International Secondary School",
+      "slug": "riam-hill-international-secondary-school",
+      "country": "Malaysia",
+      "countrySlug": "malaysia",
+      "countryCode": "MY",
+      "city": "Miri",
+      "citySlug": "miri",
+      "region": "Sarawak",
+      "curricula": [
+        "Cambridge Lower Secondary",
+        "Cambridge International General Certificate of Secondary Education (IGCSE)"
+      ],
+      "ageRange": "Not published by the school",
+      "language": "Not published by the school",
+      "schoolType": "Not published by the school",
+      "ownership": "Not published by the school",
+      "accreditation": [
+        "Cambridge Assessment International Education"
+      ],
+      "website": "https://rhiss.edu.my/",
+      "sourceUrl": "https://rhiss.edu.my/contact/",
+      "verifiedOn": "2026-12-31",
       "indexable": false
     }
   ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedOn": "2026-12-30",
+  "generatedOn": "2026-12-31",
   "countries": [
     {
       "name": "Vietnam",
@@ -39,7 +39,7 @@
       "region": "Southeast Asia",
       "stage": "published",
       "stageLabel": "Published · expanding",
-      "nextStep": "Start the Miri candidate inventory and retain the recorded Kuching registration and tuition evidence gaps.",
+      "nextStep": "Start the Sibu candidate inventory and retain the Miri registration, tuition, entry-age and planned-campus evidence gaps.",
       "wave": 2
     },
     {

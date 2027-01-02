@@ -1,0 +1,238 @@
+{
+  "id": "my-miri-knewton-global-schools-miri",
+  "name": "Knewton Global Schools, Miri",
+  "former_names": [
+    "Piasau Primary School",
+    "Tenby Schools Miri"
+  ],
+  "status": "active",
+  "location": {
+    "country": "Malaysia",
+    "city": "Miri",
+    "district": null,
+    "address": "Lot 10700, Block 5, Jalan Desa Senadin, Kuala Baram Land District, 98000 Miri, Sarawak, Malaysia",
+    "lat": null,
+    "lng": null
+  },
+  "founded": null,
+  "school_type": null,
+  "curricula": [
+    "English National Curriculum",
+    "International Primary Curriculum (IPC)",
+    "International General Certificate of Secondary Education (IGCSE)"
+  ],
+  "age_range": {
+    "min": null,
+    "max": 16
+  },
+  "year_groups": [],
+  "accreditations": [
+    {
+      "body": "Cambridge",
+      "status": "authorised Cambridge examination centre",
+      "granted": null,
+      "expires": null
+    }
+  ],
+  "fees": {
+    "published": false,
+    "currency": null,
+    "academic_year": null,
+    "fee_basis": null,
+    "by_year_group": [],
+    "additional": {
+      "application": null,
+      "enrolment": null,
+      "capital_levy": null,
+      "bus": null,
+      "lunch": null,
+      "uniform": null
+    },
+    "sibling_discount": null,
+    "early_payment_discount": null
+  },
+  "enrolment": {
+    "nationalities_count": null,
+    "largest_nationality": null,
+    "largest_nationality_pct": null
+  },
+  "staffing": {
+    "avg_class_size": null,
+    "expat_teacher_pct": null
+  },
+  "languages": {
+    "instruction": [
+      "English"
+    ],
+    "offered": [],
+    "eal_provision": {
+      "offered": null,
+      "model": null,
+      "additional_cost": null
+    }
+  },
+  "outcomes": {
+    "ib_average": null,
+    "ib_year": null,
+    "igcse_a_star_a_pct": null,
+    "university_destinations": []
+  },
+  "admissions": {
+    "application_deadline": null,
+    "assessment_required": null,
+    "waitlist": null
+  },
+  "facilities": [],
+  "contact": {
+    "website": "https://mir.knewton.edu.my/",
+    "admissions_url": null,
+    "phone": "+6085-491 526",
+    "email": "miri@knewton.edu.my"
+  },
+  "provenance": {
+    "name": {
+      "source_url": "https://mir.knewton.edu.my/igcse-exam-centre/",
+      "retrieved_date": "2026-12-31",
+      "evidence": "our centre: Knewton Global Schools, Miri",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "former_names[0]": {
+      "source_url": "https://mir.knewton.edu.my/about-us/",
+      "retrieved_date": "2026-12-31",
+      "evidence": "Originally known as Piasau Primary School",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "former_names[1]": {
+      "source_url": "https://mir.knewton.edu.my/about-us/",
+      "retrieved_date": "2026-12-31",
+      "evidence": "In 2011, it became Tenby Schools Miri",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "location.country": {
+      "source_url": "https://mir.knewton.edu.my/contact-us/",
+      "retrieved_date": "2026-12-31",
+      "evidence": "98000 Miri, Sarawak, Malaysia.",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "location.city": {
+      "source_url": "https://mir.knewton.edu.my/contact-us/",
+      "retrieved_date": "2026-12-31",
+      "evidence": "98000 Miri, Sarawak, Malaysia.",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "location.address": {
+      "source_url": "https://mir.knewton.edu.my/contact-us/",
+      "retrieved_date": "2026-12-31",
+      "evidence": "Lot 10700, Block 5, Jalan Desa Senadin, Kuala Baram Land District, 98000 Miri, Sarawak, Malaysia",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "curricula[0]": {
+      "source_url": "https://mir.knewton.edu.my/learning/international-school/",
+      "retrieved_date": "2026-12-31",
+      "evidence": "Our International School follows the standards of the English National Curriculum",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "curricula[1]": {
+      "source_url": "https://mir.knewton.edu.my/learning/international-school/",
+      "retrieved_date": "2026-12-31",
+      "evidence": "International Primary Curriculum (IPC) for all other subjects.",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "curricula[2]": {
+      "source_url": "https://mir.knewton.edu.my/learning/international-school/",
+      "retrieved_date": "2026-12-31",
+      "evidence": "ready for International General Certificate of Secondary Education (IGCSE) exams.",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "age_range.min": {
+      "source_url": "https://mir.knewton.edu.my/",
+      "retrieved_date": "2026-12-31",
+      "evidence": "International School (Ages 5-16)",
+      "method": "conflict",
+      "conflict": true,
+      "candidates": [
+        {
+          "value": 5,
+          "source_url": "https://mir.knewton.edu.my/",
+          "retrieved_date": "2026-12-31",
+          "evidence": "International School (Ages 5-16)"
+        },
+        {
+          "value": 6,
+          "source_url": "https://mir.knewton.edu.my/learning/international-school/",
+          "retrieved_date": "2026-12-31",
+          "evidence": "INTERNATIONAL PRIMARY (6-11 Years Old)"
+        }
+      ]
+    },
+    "age_range.max": {
+      "source_url": "https://mir.knewton.edu.my/",
+      "retrieved_date": "2026-12-31",
+      "evidence": "International School (Ages 5-16)",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "accreditations[0].body": {
+      "source_url": "https://mir.knewton.edu.my/igcse-exam-centre/",
+      "retrieved_date": "2026-12-31",
+      "evidence": "Knewton International School, Miri is an authorised Cambridge examination centre",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "accreditations[0].status": {
+      "source_url": "https://mir.knewton.edu.my/igcse-exam-centre/",
+      "retrieved_date": "2026-12-31",
+      "evidence": "Knewton International School, Miri is an authorised Cambridge examination centre",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "languages.instruction[0]": {
+      "source_url": "https://mir.knewton.edu.my/learning/international-school/",
+      "retrieved_date": "2026-12-31",
+      "evidence": "Apart from languages, all teaching is conducted in English",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "contact.phone": {
+      "source_url": "https://mir.knewton.edu.my/contact-us/",
+      "retrieved_date": "2026-12-31",
+      "evidence": "P: +6085-491 526",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    },
+    "contact.email": {
+      "source_url": "https://mir.knewton.edu.my/contact-us/",
+      "retrieved_date": "2026-12-31",
+      "evidence": "E: miri@knewton.edu.my",
+      "method": "published",
+      "conflict": false,
+      "candidates": []
+    }
+  },
+  "completeness_score": 7,
+  "indexable": false,
+  "last_verified": "2026-12-31"
+}

@@ -426,8 +426,8 @@ test("exports and renders the Malaysia city collections without indexing thin re
     render("/schools/real-international-school-johor-bahru"),
   ]);
   assert.equal(dataExport.schemaVersion, "2.0");
-  assert.equal(dataExport.recordCount, 49);
-  assert.equal(dataExport.entities.schools.length, 49);
+  assert.equal(dataExport.recordCount, 51);
+  assert.equal(dataExport.entities.schools.length, 51);
   assert.equal(countryResponse.status, 200);
   assert.equal(cityResponse.status, 200);
   assert.equal(penangResponse.status, 200);
@@ -446,7 +446,7 @@ test("exports and renders the Malaysia city collections without indexing thin re
   const johorSchoolHtml = await johorSchoolResponse.text();
   const realHtml = await realResponse.text();
   assert.match(countryHtml, /International Schools in Malaysia/);
-  assert.match(countryHtml, /49<\/strong><span>school profiles/);
+  assert.match(countryHtml, /51<\/strong><span>school profiles/);
   assert.match(countryHtml, /href="\/data\/malaysia-schools\.json"/);
   assert.match(schoolHtml, /Cempaka Damansara Heights/);
   assert.match(schoolHtml, /name="robots" content="noindex,\s*follow"/);
@@ -513,6 +513,31 @@ test("publishes the Melaka hub and keeps all four provisional schools out of the
   assert.match(cityHtml, /name="robots" content="index,\s*follow"/);
   for (const [index, slug] of slugs.entries()) {
     assert.ok(cityHtml.includes('href="/schools/' + slug + '"'), slug);
+    assert.equal(schools[index].status, 200, slug);
+    assert.match(await schools[index].text(), /name="robots" content="noindex,\s*follow"/, slug);
+    assert.ok(!sitemapXml.includes("/schools/" + slug), slug);
+  }
+});
+
+test("renders the Miri hub and keeps its provisional schools out of the sitemap", async () => {
+  const slugs = [
+    "knewton-global-schools-miri",
+    "riam-hill-international-secondary-school",
+  ];
+  const [city, sitemap, ...schools] = await Promise.all([
+    render("/cities/miri"),
+    render("/sitemap.xml"),
+    ...slugs.map((slug) => render("/schools/" + slug)),
+  ]);
+  assert.equal(city.status, 200);
+  assert.equal(sitemap.status, 200);
+  const cityHtml = await city.text();
+  const sitemapXml = await sitemap.text();
+  assert.match(cityHtml, /International Schools in Miri/);
+  assert.match(cityHtml, /2<!-- --> official-source-linked profiles/);
+  assert.ok(!cityHtml.includes("/schools/ysiss-miri"));
+  for (const [index, slug] of slugs.entries()) {
+    assert.ok(cityHtml.includes("/schools/" + slug), slug);
     assert.equal(schools[index].status, 200, slug);
     assert.match(await schools[index].text(), /name="robots" content="noindex,\s*follow"/, slug);
     assert.ok(!sitemapXml.includes("/schools/" + slug), slug);

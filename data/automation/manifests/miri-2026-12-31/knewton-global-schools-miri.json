@@ -1,0 +1,25 @@
+{
+  "id": "my-miri-knewton-global-schools-miri",
+  "status": "active",
+  "fetch_log": "data/raw/malaysia/miri-2026-12-31/2026-12-31-combined.fetch.json",
+  "output": "data/schools/malaysia/knewton-global-schools-miri.json",
+  "claims": [
+    {"path":"contact.website","value":"https://mir.knewton.edu.my/"},
+    {"path":"name","value":"Knewton Global Schools, Miri","source_url":"https://mir.knewton.edu.my/igcse-exam-centre/","retrieved_date":"2026-12-31","evidence":"our centre: Knewton Global Schools, Miri"},
+    {"path":"former_names[0]","value":"Piasau Primary School","source_url":"https://mir.knewton.edu.my/about-us/","retrieved_date":"2026-12-31","evidence":"Originally known as Piasau Primary School"},
+    {"path":"former_names[1]","value":"Tenby Schools Miri","source_url":"https://mir.knewton.edu.my/about-us/","retrieved_date":"2026-12-31","evidence":"In 2011, it became Tenby Schools Miri"},
+    {"path":"location.country","value":"Malaysia","source_url":"https://mir.knewton.edu.my/contact-us/","retrieved_date":"2026-12-31","evidence":"98000 Miri, Sarawak, Malaysia."},
+    {"path":"location.city","value":"Miri","source_url":"https://mir.knewton.edu.my/contact-us/","retrieved_date":"2026-12-31","evidence":"98000 Miri, Sarawak, Malaysia."},
+    {"path":"location.address","value":"Lot 10700, Block 5, Jalan Desa Senadin, Kuala Baram Land District, 98000 Miri, Sarawak, Malaysia","source_url":"https://mir.knewton.edu.my/contact-us/","retrieved_date":"2026-12-31","evidence":"Lot 10700, Block 5, Jalan Desa Senadin, Kuala Baram Land District, 98000 Miri, Sarawak, Malaysia"},
+    {"path":"curricula[0]","value":"English National Curriculum","source_url":"https://mir.knewton.edu.my/learning/international-school/","retrieved_date":"2026-12-31","evidence":"Our International School follows the standards of the English National Curriculum"},
+    {"path":"curricula[1]","value":"International Primary Curriculum (IPC)","source_url":"https://mir.knewton.edu.my/learning/international-school/","retrieved_date":"2026-12-31","evidence":"International Primary Curriculum (IPC) for all other subjects."},
+    {"path":"curricula[2]","value":"International General Certificate of Secondary Education (IGCSE)","source_url":"https://mir.knewton.edu.my/learning/international-school/","retrieved_date":"2026-12-31","evidence":"ready for International General Certificate of Secondary Education (IGCSE) exams."},
+    {"path":"age_range.min","value":null,"source_url":"https://mir.knewton.edu.my/","retrieved_date":"2026-12-31","evidence":"International School (Ages 5-16)","method":"conflict","conflict":true,"candidates":[{"value":5,"source_url":"https://mir.knewton.edu.my/","retrieved_date":"2026-12-31","evidence":"International School (Ages 5-16)"},{"value":6,"source_url":"https://mir.knewton.edu.my/learning/international-school/","retrieved_date":"2026-12-31","evidence":"INTERNATIONAL PRIMARY (6-11 Years Old)"}]},
+    {"path":"age_range.max","value":16,"source_url":"https://mir.knewton.edu.my/","retrieved_date":"2026-12-31","evidence":"International School (Ages 5-16)"},
+    {"path":"accreditations[0].body","value":"Cambridge","source_url":"https://mir.knewton.edu.my/igcse-exam-centre/","retrieved_date":"2026-12-31","evidence":"Knewton International School, Miri is an authorised Cambridge examination centre"},
+    {"path":"accreditations[0].status","value":"authorised Cambridge examination centre","source_url":"https://mir.knewton.edu.my/igcse-exam-centre/","retrieved_date":"2026-12-31","evidence":"Knewton International School, Miri is an authorised Cambridge examination centre"},
+    {"path":"languages.instruction[0]","value":"English","source_url":"https://mir.knewton.edu.my/learning/international-school/","retrieved_date":"2026-12-31","evidence":"Apart from languages, all teaching is conducted in English"},
+    {"path":"contact.phone","value":"+6085-491 526","source_url":"https://mir.knewton.edu.my/contact-us/","retrieved_date":"2026-12-31","evidence":"P: +6085-491 526"},
+    {"path":"contact.email","value":"miri@knewton.edu.my","source_url":"https://mir.knewton.edu.my/contact-us/","retrieved_date":"2026-12-31","evidence":"E: miri@knewton.edu.my"}
+  ]
+}

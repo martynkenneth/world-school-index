@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "selection_order": [
     "Vietnam",
     "Thailand",
@@ -1911,6 +1911,122 @@
       "sheet_claims_imported": 0,
       "sheet_claims_blocked": 0,
       "next_action": "Start Miri, Malaysia, with a source-backed campus inventory. Keep the Kuching registration, residency-specific tuition, fee-document and 2027 schedule gaps in the verification backlog."
+    },
+    {
+      "country": "Malaysia",
+      "city": "Miri",
+      "city_slug": "miri",
+      "status": "complete",
+      "coverage_scope": "International K–12 school programmes with a Miri address, based on school and operator pages, Cambridge International directory screening, and a search for planned campuses. The inventory found two operating schools and one planned campus. The Ministry register and city council listing were inaccessible. Knewton's former Piasau and Tenby names refer to its Miri campus.",
+      "schools_discovered": 3,
+      "schools_processed": 3,
+      "school_ids": [
+        "school:my:knewton-global-schools-miri",
+        "school:my:riam-hill-international-secondary-school",
+        "school:my:ysiss-miri"
+      ],
+      "school_results": [
+        {
+          "school_id": "school:my:knewton-global-schools-miri",
+          "result": "strict_provisional_profile_added",
+          "completeness_score": 7,
+          "indexable": false,
+          "unresolved_fields": [
+            "age_range.min",
+            "fees.academic_year",
+            "fees.by_year_group"
+          ]
+        },
+        {
+          "school_id": "school:my:riam-hill-international-secondary-school",
+          "result": "strict_provisional_profile_added",
+          "completeness_score": 6,
+          "indexable": false,
+          "unresolved_fields": [
+            "age_range",
+            "fees.by_year_group",
+            "languages.instruction"
+          ]
+        },
+        {
+          "school_id": "school:my:ysiss-miri",
+          "result": "planned_campus_no_profile",
+          "source_url": "https://www.sarawaktribune.com/two-new-international-school-campuses-in-the-pipeline-for-bintulu-miri/"
+        }
+      ],
+      "source_urls": [
+        "https://mir.knewton.edu.my/",
+        "https://mir.knewton.edu.my/about-us/",
+        "https://mir.knewton.edu.my/contact-us/",
+        "https://mir.knewton.edu.my/learning/international-school/",
+        "https://mir.knewton.edu.my/admissions/",
+        "https://mir.knewton.edu.my/school-fees/",
+        "https://mir.knewton.edu.my/faq/",
+        "https://rhiss.edu.my/",
+        "https://rhiss.edu.my/about-us/",
+        "https://rhiss.edu.my/admissions/",
+        "https://rhiss.edu.my/curriculum/",
+        "https://rhiss.edu.my/contact-us/",
+        "https://www.cambridgeinternational.org/why-choose-us/find-a-cambridge-school/?City=Miri&Location=Malaysia",
+        "https://smips.moe.gov.my/",
+        "https://www.moe.gov.my/semakan-sekolah-2",
+        "https://miricouncil.gov.my/web/subpage/webpage_view/107",
+        "https://ysiss.edu.my/contact-us/",
+        "https://ukas.sarawak.gov.my/web/subpage/news_view/49713",
+        "https://www.sarawaktribune.com/two-new-international-school-campuses-in-the-pipeline-for-bintulu-miri/",
+        "https://rhiss.edu.my/cambridge-secondary-and-igcse/",
+        "https://rhiss.edu.my/contact/",
+        "https://rhiss.edu.my/admission/",
+        "https://rhiss.edu.my/school-fees/",
+        "https://rhiss.edu.my/student-registration/",
+        "https://rhiss.edu.my/exam/",
+        "https://mir.knewton.edu.my/igcse-exam-centre/"
+      ],
+      "last_run_date": "2026-12-31",
+      "unresolved_conflicts": [
+        {
+          "school_id": "school:my:knewton-global-schools-miri",
+          "field": "age_range.min",
+          "reason": "The international school homepage labels its programme ages 5–16, while its International Primary page starts at age 6. Both minimum ages remain in strict provenance."
+        },
+        {
+          "school_id": "school:my:knewton-global-schools-miri",
+          "field": "fees.academic_year",
+          "reason": "The official fees page is headed 2025/2026, but the international tuition table labels ages at 1 September 2026. The admissions page's separate 2026/2027 calendar does not identify the table's academic year. Confirm the fee schedule's effective year."
+        }
+      ],
+      "source_access_blocks": [
+        {
+          "school_id": null,
+          "source_url": "https://smips.moe.gov.my/",
+          "reason": "The register failed closed without a robots.txt response and the official Ministry lookup returned HTTP 403 at robots.txt. The permitted Cambridge directory response did not expose either Miri school in its cached HTML; campus evidence came from the schools."
+        },
+        {
+          "school_id": null,
+          "source_url": "https://miricouncil.gov.my/web/subpage/webpage_view/107",
+          "reason": "The city council listing failed closed without a robots.txt response. The permitted campus contact pages confirmed both operating Miri addresses."
+        },
+        {
+          "school_id": "school:my:ysiss-miri",
+          "source_url": "https://ysiss.edu.my/contact-us/",
+          "reason": "The operator contact page failed closed without a robots.txt response and state communications returned HTTP 302 at robots.txt. The permitted Sarawak Tribune budget report identifies Miri as a planned campus. Confirm an opening through the operator before publishing a profile."
+        },
+        {
+          "school_id": "school:my:knewton-global-schools-miri",
+          "source_url": "https://mir.knewton.edu.my/school-fees/",
+          "reason": "The official term table uses conflicting academic-year dates and prints RM. No tuition or currency was populated pending confirmation of the effective schedule."
+        },
+        {
+          "school_id": "school:my:riam-hill-international-secondary-school",
+          "source_url": "https://rhiss.edu.my/school-fees/",
+          "reason": "The 2023-dated fee page embeds a fee image and provides no text tuition figures or effective school year. The alternate admissions page labels its image 2022–2023. Confirm a current schedule before publishing tuition."
+        }
+      ],
+      "pending_candidates": [],
+      "sheet_claims_ready": 0,
+      "sheet_claims_imported": 0,
+      "sheet_claims_blocked": 0,
+      "next_action": "Start the Sibu candidate inventory and retain the Miri registration, tuition, entry-age and planned-campus evidence gaps."
     }
   ]
 }
